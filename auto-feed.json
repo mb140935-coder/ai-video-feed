@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-28T03:56:03.436Z",
+ "updated": "2026-11-29T03:04:59.137Z",
  "items": [
   {
    "key": "youtube:lCtMq8jegvo",
@@ -18,7 +18,8 @@
    "found": "2026-11-28",
    "kind": "method",
    "sports": false,
-   "field": "none"
+   "field": "none",
+   "highlight": "Gabe Greenberg（G2i创始人）在AI Engineer CODE上与swyx对话，探讨了前沿AI实验室如何采购训练数据、评估数据价值以及构建内部数据运营团队等话题。"
   },
   {
    "key": "youtube:TbKkN1cesTo",
@@ -37,7 +38,8 @@
    "found": "2026-11-28",
    "kind": "judgment",
    "sports": false,
-   "field": "none"
+   "field": "none",
+   "highlight": "Ege Erdil和Daniel Kokotajlo在Dwarkesh Podcast中探讨了AI发展的现状与未来预测。双方讨论了智能爆发的时间线、AGI对人类文明的影响以及2027年的预测。"
   },
   {
    "key": "youtube:ALc_6FxvKxQ",
@@ -58,7 +60,8 @@
    "via": "person",
    "kind": "judgment",
    "sports": false,
-   "field": "none"
+   "field": "none",
+   "highlight": "Eli the Computer Guy讨论了关于NVIDIA CEO Jensen Huang的相关传闻。"
   },
   {
    "key": "youtube:qjPcaZf_plo",
@@ -7227,90 +7230,91 @@
  "people": {
   "王坚": {
    "keywords": "阿里云 城市大脑 院士 之江实验室 阿里巴巴 云栖",
-   "searched": "2026-11-28",
+   "searched": "2026-11-29",
    "backfill": 2,
    "youtube": "ok",
    "bilibili": "ok"
   },
   "徐新": {
    "keywords": "今日资本 投资 京东 美团 网易严选",
-   "searched": "2026-11-28",
+   "searched": "2026-11-29",
    "backfill": 2,
    "youtube": "ok",
    "bilibili": "ok"
   },
   "何超琼": {
    "keywords": "",
-   "searched": "2026-11-28",
+   "searched": "2026-11-29",
    "backfill": 2,
    "youtube": "ok",
    "bilibili": "ok"
   },
   "施一公": {
    "keywords": "",
-   "searched": "2026-11-28",
+   "searched": "2026-11-29",
    "backfill": 2,
    "youtube": "ok",
    "bilibili": "ok"
   },
   "Warren Buffett": {
    "keywords": "",
-   "searched": "2026-11-28",
+   "searched": "2026-11-29",
    "backfill": 2,
    "youtube": "ok",
    "bilibili": "ok"
   },
   "Charlie Munger": {
    "keywords": "",
-   "searched": "2026-11-28",
+   "searched": "2026-11-29",
    "backfill": 2,
    "youtube": "ok",
    "bilibili": "ok"
   },
   "姚明": {
    "keywords": "",
-   "searched": "2026-11-28",
+   "searched": "2026-11-29",
    "backfill": 2,
    "youtube": "ok",
    "bilibili": "ok"
   },
   "邓亚萍": {
    "keywords": "",
-   "searched": "2026-11-28",
+   "searched": "2026-11-29",
    "backfill": 2,
    "youtube": "ok",
    "bilibili": "ok"
   },
   "杨振宁": {
    "keywords": "",
-   "searched": "2026-11-28",
+   "searched": "2026-11-29",
    "backfill": 2,
    "youtube": "ok",
    "bilibili": "ok"
   },
   "奥尼尔": {
    "keywords": "NBA",
-   "searched": "2026-11-28",
+   "searched": "2026-11-29",
    "backfill": 2,
    "youtube": "ok",
    "bilibili": "ok"
   },
   "刘晓庆": {
    "keywords": "",
-   "searched": "2026-11-28",
+   "searched": "2026-11-29",
    "backfill": 2,
    "youtube": "ok",
    "bilibili": "ok"
   },
   "张雪": {
    "keywords": "机车 摩托车",
-   "searched": "2026-11-28",
+   "searched": "2026-11-29",
    "backfill": 2,
    "youtube": "ok",
    "bilibili": "ok"
   }
  },
  "peopleRejected": [
+  "youtube:BHfANJga8MY",
   "youtube:mvn09AoXFLY",
   "youtube:OTNonXk1wE8",
   "youtube:s34MHnEgBTE",
@@ -7379,6 +7383,51 @@
  ],
  "watchAdded": [],
  "news": [
+  {
+   "id": "qx5xt7",
+   "lastSeen": "2026-11-29",
+   "title": "Andrej Karpathy Builds American Version of *Civilization* Using Claude – Netizens Transform It Into Viral Global Relay Game",
+   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE51YThkT3ppenA2cFE4R1pzSW1SdVYtdFM4SDdKNmgwNUY5VnVVTU80YnNiQnppLTNudHA0d2xwbWpod2V5TjZKNjJjWGRhX3NxdGZN?oc=5",
+   "source": "eu.36kr.com",
+   "domain": "eu.36kr.com",
+   "published": "2026-11-28",
+   "outlets": [
+    "eu.36kr.com"
+   ],
+   "themes": [],
+   "headlines": [
+    "Andrej Karpathy Builds American Version of *Civilization* Using Claude – Netizens Transform It Into Viral Global Relay Game"
+   ],
+   "entities": [
+    "Andrej Karpathy",
+    "Anthropic"
+   ],
+   "summary": "Andrej Karpathy 使用 Claude 制作了美国版的《文明》，网友将其接力转变为病毒式的全球 relay 游戏。",
+   "meaning": "这展示了大模型在游戏开发和创意互动上的新玩法，属于不可错过的通用 AI 大事。",
+   "importance": 7
+  },
+  {
+   "id": "evb3dv",
+   "lastSeen": "2026-11-29",
+   "title": "Inside Anthropic's culture clash: True believers, Effective Altruists, and IPO hopefuls",
+   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQRHNYTXk4QzVCRDlfdDg1Y2dRSTlRa0hqNjNOejh2a0xCdHNkYTI1M1JHbXlWREZqM0MydmZHNEdPSHBBOC1RSFljUjR3NklJbktlZUdPYXVVUE5rdm5wQTJZTExFbE9Yc0FiZ2oyaGtmcDR2Y1pVTGJKQU1rTXdmTlJrRHRMRmJaUFVrTEdPOC0?oc=5",
+   "source": "Fortune",
+   "domain": "fortune.com",
+   "published": "2026-11-28",
+   "outlets": [
+    "Fortune"
+   ],
+   "themes": [],
+   "headlines": [
+    "Inside Anthropic's culture clash: True believers, Effective Altruists, and IPO hopefuls"
+   ],
+   "entities": [
+    "Anthropic"
+   ],
+   "summary": "Anthropic 内部面临文化冲突，涉及真正信徒、有效 altruists 和 IPO 期望者。",
+   "meaning": "反映了头部 AI 公司在快速商业化过程中的组织挑战，帮助理解行业格局。",
+   "importance": 4
+  },
   {
    "id": "pwa9kw",
    "lastSeen": "2026-11-28",
@@ -7558,6 +7607,50 @@
    "summary": "Anthropic CEO posted across major platforms about the official arrival of a desktop app tailored for the superintelligence era.",
    "meaning": "通用 AI 桌面端产品的推出改变了用户与大模型的交互方式，值得关注其对日常效率工具的影响。",
    "importance": 7
+  },
+  {
+   "id": "1c80tmc",
+   "lastSeen": "2026-11-29",
+   "title": "黄仁勋回归推动AI交易回暖，但分析师警惕AI企业债风险，AI信贷分化正加剧",
+   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE4wcUFVWGJZOFBnX19LX3RmOXdPLXRJek1KaFVNbm9VRmo2TU45emVFc21MOEZxYlBTSWZQSWRfTTFYTDF0S1c1MG00UXU5eUZqZVcw?oc=5",
+   "source": "第一财经",
+   "domain": "yicai.com",
+   "published": "2026-11-26",
+   "outlets": [
+    "第一财经"
+   ],
+   "themes": [],
+   "headlines": [
+    "黄仁勋回归推动AI交易回暖，但分析师警惕AI企业债风险，AI信贷分化正加剧"
+   ],
+   "entities": [
+    "Jensen Huang"
+   ],
+   "summary": "黄仁勋回归推动 AI 交易回暖，但分析师警惕 AI 企业债风险，AI 信贷分化正加剧。",
+   "meaning": "提示了资本市场对 AI 基础设施投资的回暖与潜在的债务风险分化，值得关注。",
+   "importance": 6
+  },
+  {
+   "id": "1og6uf0",
+   "lastSeen": "2026-11-29",
+   "title": "“打不过，”马斯克公开认输AI模型之争，向员工承认“落后于对手”，警告浪费GPU者将被开除",
+   "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFA1VktrazFBOFZSZmtTRkNXa2NReE1BdnFnd1BlUkNxX2FzNmt3ZU50RlZrWG1iSnptUlRoRUkyTEFocGtiNW9idHQ0X05nQQ?oc=5",
+   "source": "36Kr",
+   "domain": "m.36kr.com",
+   "published": "2026-11-26",
+   "outlets": [
+    "36Kr"
+   ],
+   "themes": [],
+   "headlines": [
+    "“打不过，”马斯克公开认输AI模型之争，向员工承认“落后于对手”，警告浪费GPU者将被开除"
+   ],
+   "entities": [
+    "Elon Musk"
+   ],
+   "summary": "马斯克公开认输 AI 模型之争，向员工承认落后于对手，并警告浪费 GPU 者将被开除。",
+   "meaning": "反映了顶尖 AI 玩家之间的激烈竞争与压力，是重要的通用 AI 动态。",
+   "importance": 8
   },
   {
    "id": "e8p5z8",
@@ -7912,7 +8005,8 @@
    ],
    "themes": [],
    "headlines": [
-    "Anthropic Stock Falls 33% As $900 Billion AI Spending Raises Risks"
+    "Anthropic Stock Falls 33% As $900 Billion AI Spending Raises Risks",
+    "Anthropic Stock Falls Below IPO Price as AI Risks Mount"
    ],
    "entities": [
     "Anthropic"
@@ -7944,28 +8038,6 @@
    "importance": 4
   },
   {
-   "id": "13v3z4s",
-   "lastSeen": "2026-11-28",
-   "title": "Jensen Huang's Nvidia return shows the U.S.-China AI race is about more than chips",
-   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE93bkEwcTRvd1ZmbzFrU2xFTzIxTnY5X295SmRFZzE0aHk1X2pLbXV1LW9hcTZBNEhZNjRYM3lIaWdnWDdJVGk1S3dsTWZRNGl0TnpqWUN1cGl6NzdFVzBBbS05UGdrdENFbUI0d0VzYnJYQ3NITzRjdFp3ONIBgAFBVV95cUxOclg2enRqODZHZGpqT1U1VUJVa3dHWHR1a3ctMmxxTlB6MzQ3TFhDSTBrYXc3Z0V6S2dNZHNJNzJLSW5WVXVLQmM5WXJjNTZsWVVhWlF3a2xBcHhVSWRENkRaR2ZubzVjRjVYZkQ5NHRnV0U0SENkTGVUTEpGUGp3Qg?oc=5",
-   "source": "CNBC",
-   "domain": "cnbc.com",
-   "published": "2026-11-25",
-   "outlets": [
-    "CNBC"
-   ],
-   "themes": [],
-   "headlines": [
-    "Jensen Huang's Nvidia return shows the U.S.-China AI race is about more than chips"
-   ],
-   "entities": [
-    "Jensen Huang"
-   ],
-   "summary": "Jensen Huang's return to NVIDIA shows that the U.S.-China AI race is about more than just chips.",
-   "meaning": "凸显了中美 AI 竞赛的复杂性已超越单纯的硬件层面，对理解全球宏观 AI 格局有重要意义。",
-   "importance": 7
-  },
-  {
    "id": "1rirs0m",
    "lastSeen": "2026-11-28",
    "title": "How to buy Anthropic at a discount with less risk",
@@ -7986,6 +8058,50 @@
    "summary": "A report discussed how to buy Anthropic at a discount with less risk.",
    "meaning": "涉及头部 AI 企业的投资策略探讨，属于资本市场的衍生动态。",
    "importance": 3
+  },
+  {
+   "id": "wvpvf3",
+   "lastSeen": "2026-11-29",
+   "title": "Jensen Huang’s bail-out will not be the AI boom’s last",
+   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOeElya0VfWUVyUlEzMjdVQUFzNFRNN21vRnBuU1o2SzFVZktrSFpYWENaSTNLc19vdWl5cXBoTG5HVXNkd0xVVEQxQXB0UDJzYnhZQWFIY0ktS1NzS2RSMGtJUXl2WUptUFgtTUU2ZkR1bUxGcWhXMVpkaW81ZWU1dDNSMGxPclRKRWFYNFhCbmhhbU9DSTlHaFdkMWw2b0U?oc=5",
+   "source": "The Economist",
+   "domain": "economist.com",
+   "published": "2026-11-25",
+   "outlets": [
+    "The Economist"
+   ],
+   "themes": [],
+   "headlines": [
+    "Jensen Huang’s bail-out will not be the AI boom’s last"
+   ],
+   "entities": [
+    "Jensen Huang"
+   ],
+   "summary": "Jensen Huang 的救援行动不会是 AI 繁荣的最后一次。",
+   "meaning": "从资本角度审视 AI 行业的周期与资金支持，有助于宏观把握行业走势。",
+   "importance": 5
+  },
+  {
+   "id": "ms0v82",
+   "lastSeen": "2026-11-29",
+   "title": "Wall Street calls Anthropic ‘a steal’ and ‘generational opportunity’ as stock slips below its IPO price",
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOektPLXJMckFNYmxjODRTeG1GZVpnaUt2WEExV001WGZiUWNFaHNUNENmem8xUWswWXF0OTljVEtZX1FIOW9WT2QwX3NyS0FsNXpOWXppWFdLbDVDVFlzUHNxV0NkRVFyLWdHXzN5MmE0eTJFU3hQaWRhcXBPd3Y2MUxMYXlibG5XZ3BVdlR6cFZQS25lSXRUd25GZmFxTzh3Q2ttbWMtVnE5dw?oc=5",
+   "source": "Fortune",
+   "domain": "fortune.com",
+   "published": "2026-11-25",
+   "outlets": [
+    "Fortune"
+   ],
+   "themes": [],
+   "headlines": [
+    "Wall Street calls Anthropic ‘a steal’ and ‘generational opportunity’ as stock slips below its IPO price"
+   ],
+   "entities": [
+    "Anthropic"
+   ],
+   "summary": "华尔街在 Anthropic 股价跌破 IPO 价格时称其为“偷窃”和“世代机遇”。",
+   "meaning": "显示出资本市场对头部 AI 企业的估值分歧与长期期待，属于行业大事件。",
+   "importance": 6
   },
   {
    "id": "jmf7z2",
@@ -8055,17 +8171,20 @@
   },
   {
    "id": "tsogho",
-   "lastSeen": "2026-11-28",
-   "title": "Anthropic closes below IPO price as tech rally fades",
-   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPal9tdUdZVTJvVTB5aGJHZ0FwTk1GVW8zRWFzNlFEdU9YTERXNlNPcGFzbHUyaXd5U3I4WlMzTGNFUUtPVlA2VmpYSW94TFZKMFhGOFlsU19WV09kVkFGRk9IQ3h3MkRLUGlqWms3akdWTUNaR1hxX2VXakFVMm1tNWk0MW8?oc=5",
-   "source": "Financial Times",
-   "domain": "ft.com",
+   "lastSeen": "2026-11-29",
+   "title": "Anthropic shares tumble below $83 IPO price, on track to lose nearly $200 billion in value",
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNMHBNOVY5RDc1NmxUUjNnZkNhLWROQkhUOFZpVmQ0SEI0UG9aSUpTTjhpV3EydTNkdW8xYm1KOWF6OXg2Z3BMaUJCWTE3WnFCM0hCZGNuQ3ZKUklsYUROVWQzdExOamNKVlJLRTgwYWpoYVdOUjlDY0pxTmxZajlvckJ4cHc0TG1hbW1ZUkszaDZ2M2Rvd3RqTWRFaVRENXVWT0pr?oc=5",
+   "source": "Reuters",
+   "domain": "reuters.com",
    "published": "2026-11-24",
    "outlets": [
     "CNBC",
     "Forbes",
     "Financial Times",
-    "TechCrunch"
+    "TechCrunch",
+    "Reuters",
+    "Bloomberg.com",
+    "Semafor"
    ],
    "themes": [],
    "headlines": [
@@ -8073,7 +8192,10 @@
     "Anthropic Stock Falls Below $83 Per Share IPO Price",
     "Anthropic’s Share Price Dips Below $83 IPO Price",
     "Anthropic closes below IPO price as tech rally fades",
-    "Anthropic shares fall below IPO price, a worrying sign for AI startups"
+    "Anthropic shares fall below IPO price, a worrying sign for AI startups",
+    "Anthropic shares tumble below $83 IPO price, on track to lose nearly $200 billion in value",
+    "Anthropic Shares Plunge Below IPO Price in Fourth Trading Day",
+    "Anthropic stock tumble shows IPO gamesmanship"
    ],
    "entities": [
     "Anthropic"
@@ -8107,6 +8229,31 @@
    ],
    "summary": "被指控在OpenAI安装窃听器的沙特工程师将在支付100万美元保释金后获释，此前美国司法部曾试图阻止其释放。",
    "meaning": "作为通用AI领域的头部企业，OpenAI的安全和法律风波备受行业瞩目。",
+   "importance": 6
+  },
+  {
+   "id": "ykcjmp",
+   "lastSeen": "2026-11-29",
+   "title": "Anthropic CEO Dario Amodei And Sister Daniela Sold $561 Million In Stock During IPO",
+   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOMEM3N2FYVjhpdmpzMU1BVmVkMk4xRmtVUVpBcFB5ZWVZNWN0cXJOT2JnNHctM2Y2d1V4anI5YUlaMF9wcXBsTnhQQm5Cbnhod1N1b0pPNm80Q2ZERzBNX01lc09zellWNndleVAwaDJCSVZBRlFxVW9CNTN5RWwtYmFCSTA2ODhTUjJpNm5RYUNrMV82d2FGVjQwSVZWVWxxLWxqT3ZJRkFTY1dQcHBvTExkaDNQYUNVNUFMSVZjVnF3OGpXT0QtcA?oc=5",
+   "source": "Forbes",
+   "domain": "forbes.com",
+   "published": "2026-11-24",
+   "outlets": [
+    "Forbes",
+    "Quartz"
+   ],
+   "themes": [],
+   "headlines": [
+    "Anthropic CEO Dario Amodei And Sister Daniela Sold $561 Million In Stock During IPO",
+    "Anthropic CEO and president each sold $280 million in stock during IPO"
+   ],
+   "entities": [
+    "Dario Amodei",
+    "Anthropic"
+   ],
+   "summary": "Anthropic CEO Dario Amodei 及其胞妹 Daniela 在 IPO 期间各自出售了 2.8 亿美元股票，合计套现 5.61 亿美元。",
+   "meaning": "高管在大股东上市期间的大额套现引发市场关注，影响公司声誉与投资者信心。",
    "importance": 6
   },
   {
@@ -8293,6 +8440,30 @@
    "summary": "Anthropic shares tumbled below their $83 IPO price, on track to lose nearly $200 billion in value within four trading days.",
    "meaning": "作为通用 AI 领域的大事件，这家明星企业的资本市场剧烈震荡标志着行业估值逻辑正面临严峻考验。",
    "importance": 9
+  },
+  {
+   "id": "4hjy7",
+   "lastSeen": "2026-11-29",
+   "title": "Meta launches Muse in UK – the AI agent that can do your Christmas shopping",
+   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNYnNPV3c5WnFtTU5oUUFrMDU5ZXpxTWljNm9hZHhlUFFtNDBEclNETVF5RGc1ei04dlNPbGZLazJRLUEwMkdCbDZkckE1UUNBU1R3QkpYR3JORDZkNnJMckFCelFldldjRElLWmxLbllyNHU3cFQ2d1AwMGItU205eWhRZFF2WFd1MFdTbzVBNXBGdTdiVlhEaWVrZnZUN2V0SFpOSFFn?oc=5",
+   "source": "The Guardian",
+   "domain": "theguardian.com",
+   "published": "2026-11-24",
+   "outlets": [
+    "BBC",
+    "The Guardian"
+   ],
+   "themes": [],
+   "headlines": [
+    "Muse: Would you let Meta's AI agent run parts of your life?",
+    "Meta launches Muse in UK – the AI agent that can do your Christmas shopping"
+   ],
+   "entities": [
+    "Meta GenAI / FAIR"
+   ],
+   "summary": "Meta's AI agent explores running parts of users' lives, raising the question of whether people would let it do so.",
+   "meaning": "这涉及个人AI助手向生活全场景渗透的趋势，未来个人如何让AI管理日常生活将成为重要方向。",
+   "importance": 7
   },
   {
    "id": "taabte",
@@ -8495,28 +8666,6 @@
    "importance": 9
   },
   {
-   "id": "4hjy7",
-   "lastSeen": "2026-11-27",
-   "title": "Muse: Would you let Meta's AI agent run parts of your life?",
-   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBLNklEaF8ydE8yX1N5c0p2LWhiUDJhXy1JelNNVk56MVdmVzgxazV0cmQtRmJKcWVCcFRnaWpaZlBTSFlLbUE1NnpOV2J6Y3lWU1UwTTBoOWE?oc=5",
-   "source": "BBC",
-   "domain": "bbc.com",
-   "published": "2026-11-24",
-   "outlets": [
-    "BBC"
-   ],
-   "themes": [],
-   "headlines": [
-    "Muse: Would you let Meta's AI agent run parts of your life?"
-   ],
-   "entities": [
-    "Meta GenAI / FAIR"
-   ],
-   "summary": "Meta's AI agent explores running parts of users' lives, raising the question of whether people would let it do so.",
-   "meaning": "这涉及个人AI助手向生活全场景渗透的趋势，未来个人如何让AI管理日常生活将成为重要方向。",
-   "importance": 7
-  },
-  {
    "id": "ymcnz4",
    "lastSeen": "2026-11-27",
    "title": "Watch: Satya Nadella on A.I.’s Threat to Global Infrastructure",
@@ -8602,6 +8751,50 @@
    ],
    "summary": "Market professionals commented on Anthropic falling below its IPO price just days after going public. Observers are evaluating the company's valuation and market pressure.",
    "meaning": "市场分析有助于我们看清当前通用AI巨头的资本热度与实际回报之间的张力。",
+   "importance": 5
+  },
+  {
+   "id": "1i1c4od",
+   "lastSeen": "2026-11-29",
+   "title": "Jensen Huang to face DC grilling the same day Nvidia releases new products at GTC",
+   "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE53TFk0ZFZoVm1EaVMyQTN4SVlDWVR3aFJ5cVdtU3IzMlAxZ0dTS3BiUXA1WHF6QnNYYjBfRVJSSnpIT0FsV0lkUXhkRkw1cjV6NllsOFlRcU5PZnd3YjVjLXl2TWk3MXpkTVJ6MTdxZWNFVVYtQWptVNIBfkFVX3lxTE4xS1RzSlRwM2w0WVF3MGlYT3ZiU1BhYmxLdmE2a2ZYT2lfVzBIUGtzU3hac2FYMHdxbHBBRG1RUjBRWXNLaHBUdHNSZkNPM0pQdnBlcFdWT3NXUjFnd0tzV1g3VDg5dUtpNjRmMkJZVzhBbnhsM19EVEJKVU9yZw?oc=5",
+   "source": "CNBC",
+   "domain": "cnbc.com",
+   "published": "2026-11-24",
+   "outlets": [
+    "CNBC"
+   ],
+   "themes": [],
+   "headlines": [
+    "Jensen Huang to face DC grilling the same day Nvidia releases new products at GTC"
+   ],
+   "entities": [
+    "Jensen Huang"
+   ],
+   "summary": "Jensen Huang 将在 GTC 发布新产品的同一天面临华盛顿特区的盘问。",
+   "meaning": "芯片巨头面临的监管压力与产品发布同步发生，关系到整个 AI 硬件供应链的走向。",
+   "importance": 6
+  },
+  {
+   "id": "tsogho",
+   "lastSeen": "2026-11-29",
+   "title": "Anthropic closes below $83 IPO price, but analysts are still largely positive",
+   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE52N3pxbHMtWVo5dTFpRXlOOVhpd0hOdDFpSG5rODE0eU1hN1JuNzNvWFktTndsOFlrZ3JNS012UjBNUVhHdEVQbUZzMVlQLTNFcUZ4eS1Qdnk0N3hKMEZRbWJ0UXpjX1phX1ZURWlpMNIBdEFVX3lxTE9vUXY4VGJhUjFrckFDVFZsZUt5Sl92U2pIQlFxdmdNY0hMUzRZUDR4YmJBeHFubENiNjROTkZVQ3dpbWNOcTA5TVVlZHJLU2dTRzBRYXhVUUhJeDJMNV85d1RoMF93XzRuTjY0dE5QRHh3SV9G?oc=5",
+   "source": "CNBC",
+   "domain": "cnbc.com",
+   "published": "2026-11-24",
+   "outlets": [
+    "CNBC"
+   ],
+   "themes": [],
+   "headlines": [
+    "Anthropic closes below $83 IPO price, but analysts are still largely positive"
+   ],
+   "entities": [
+    "Anthropic"
+   ],
+   "summary": "Anthropic 收盘跌破 83 美元的 IPO 价格，但分析师总体上仍然保持积极态度。",
+   "meaning": "表现出市场对 AI 独角兽上市表现的波动与分析师的坚定看好。",
    "importance": 5
   },
   {
@@ -9360,6 +9553,28 @@
    "importance": 4
   },
   {
+   "id": "zprxv",
+   "lastSeen": "2026-11-29",
+   "title": "Did Anthropic’s Biotech Ambitions Boost Its IPO Valuation?",
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPUDhSTmM5MTYzM0JiYVhYa0J1eFRCVno4LXFtMTBTeUpyZ3hZTUZpNkJIMlJtSnZBM3lvaHc2UC1UXzlUWUNMTVA2Z2d4Qmd6enZxVXRTWEFMaVpuQW10WF9qVFFaUHlSYnJXN1BiSENOMUJYX3l4Q2M2Skg5V0labGVxRkk1QXRSaDh3TkdVZkFyQm9hMk1tMWRHdkhCOWZfaDR0bGdleVU?oc=5",
+   "source": "WSJ",
+   "domain": "wsj.com",
+   "published": "2026-11-23",
+   "outlets": [
+    "WSJ"
+   ],
+   "themes": [],
+   "headlines": [
+    "Did Anthropic’s Biotech Ambitions Boost Its IPO Valuation?"
+   ],
+   "entities": [
+    "Anthropic"
+   ],
+   "summary": "Anthropic 的生物技术野心是否提升了其 IPO 估值？",
+   "meaning": "涉及 AI 在生物医疗领域的布局及其对公司资本价值的加持，对医疗 AI 赛道有参考意义。",
+   "importance": 7
+  },
+  {
    "id": "juaplx",
    "lastSeen": "2026-11-24",
    "title": "Clients Are Turning to AI Before Their Lawyers, Posing Risks to Firms",
@@ -9404,8 +9619,8 @@
    "importance": 7
   },
   {
-   "id": "1i1c4od",
-   "lastSeen": "2026-11-28",
+   "id": "13v3z4s",
+   "lastSeen": "2026-11-29",
    "title": "Nvidia Board Reinstates Jensen Huang as CEO",
    "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPMndVRkJQcnJ1a3ZXTmZpQ0t4d3dBUFFUUnRjS1htT0JxSHRYN1pSelFROGsxTkxHWV83R2h3Z1ViRUhuZS1XSVZSR3djWU5ITXJ2SThvN1oxVGRvMVdOZUk4WUU5bndkY1lBR0pOMmJrWG5OQjVQOVZaaXVfMG1FZG53Rjc5bXdW?oc=5",
    "source": "WSJ",
@@ -9414,28 +9629,29 @@
    "outlets": [
     "CNBC",
     "WSJ",
-    "Forbes",
     "TechCrunch",
     "The Guardian",
-    "CNN"
+    "CNN",
+    "Fortune",
+    "Forbes"
    ],
    "themes": [],
    "headlines": [
-    "Jensen Huang to face DC grilling the same day Nvidia releases new products at GTC",
+    "Jensen Huang's Nvidia return shows the U.S.-China AI race is about more than chips",
     "Nvidia Board Reinstates Jensen Huang as CEO",
-    "Trump Says He’s Open To Pardoning Nvidia CEO Jensen Huang—Who Reportedly Still Holds Security Clearance",
     "Nvidia reverses course and brings Jensen Huang back as CEO",
     "Jensen Huang reinstated as Nvidia CEO after Trump intervenes",
     "A Timeline of Nvidia CEO Jensen Huang’s Spy Downfall and Resurrection",
     "Inside the Trump pressure campaign that restored Jensen Huang as Nvidia’s CEO | CNN Politics",
+    "Jensen Huang faces Congress after Trump 'made the deal' to restore him. Nvidia gave $25 million to his ballroom",
     "Nvidia’s Cloudy Future: How Jensen Huang’s CEO Successors Fall Short"
    ],
    "entities": [
     "Jensen Huang"
    ],
-   "summary": "黄仁勋将在英伟达于GTC发布新产品的同一天面临华盛顿特区的质询。",
-   "meaning": "硬件巨头掌门人面临监管质询与新品发布的双重节点，可能对全球AI算力发展产生深远影响。",
-   "importance": 6
+   "summary": "Jensen Huang's return to NVIDIA shows that the U.S.-China AI race is about more than just chips.",
+   "meaning": "凸显了中美 AI 竞赛的复杂性已超越单纯的硬件层面，对理解全球宏观 AI 格局有重要意义。",
+   "importance": 7
   },
   {
    "id": "154pq48",
@@ -9657,6 +9873,28 @@
    "importance": 6
   },
   {
+   "id": "lrx860",
+   "lastSeen": "2026-11-29",
+   "title": "Anthropic's record IPO raises hopes for a charitable windfall that has nonprofits preparing to scale",
+   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNOTZBX2xZWWNQeGFIRExEbFNFSUJiV3I1cG80MzZzUUh2ZDZQTXM0dC1iNDdRVTZLZkFWelpTWnRvODY4clRUUmNaamdBQXdRSmM3U3NQdS1RbzU3dF92OVBfMTRRM3JIbF8tMlIzZ1JRUWFVV3Q0U2xtZHlCRU5YWkhIV3hQNURrVnZFU2d2NA?oc=5",
+   "source": "AP News",
+   "domain": "apnews.com",
+   "published": "2026-11-22",
+   "outlets": [
+    "AP News"
+   ],
+   "themes": [],
+   "headlines": [
+    "Anthropic's record IPO raises hopes for a charitable windfall that has nonprofits preparing to scale"
+   ],
+   "entities": [
+    "Anthropic"
+   ],
+   "summary": "Anthropic's record IPO raises hopes for a charitable windfall that has nonprofits preparing to scale.",
+   "meaning": "Anthropic的资本动作不仅受到行业关注，也为非营利组织带来了大笔慈善捐赠的预期，体现了AI头部企业的社会经济影响力。",
+   "importance": 6
+  },
+  {
    "id": "735y5z",
    "lastSeen": "2026-11-23",
    "title": "AI Helps Small Business Owners Catch Red Flags In Real Estate Deals",
@@ -9677,238 +9915,25 @@
    "summary": "AI帮助小企业主在房地产交易中及时发现红线和风险。",
    "meaning": "这是房产AI在实际商业交易中的应用落地，帮助普通人与小企业防范交易风险。",
    "importance": 8
-  },
-  {
-   "id": "1qn2d2o",
-   "lastSeen": "2026-11-27",
-   "title": "Anthropic CEO Dario Amodei And Sister Daniela Sold $561 Million In Stock During IPO",
-   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOMEM3N2FYVjhpdmpzMU1BVmVkMk4xRmtVUVpBcFB5ZWVZNWN0cXJOT2JnNHctM2Y2d1V4anI5YUlaMF9wcXBsTnhQQm5Cbnhod1N1b0pPNm80Q2ZERzBNX01lc09zellWNndleVAwaDJCSVZBRlFxVW9CNTN5RWwtYmFCSTA2ODhTUjJpNm5RYUNrMV82d2FGVjQwSVZWVWxxLWxqT3ZJRkFTY1dQcHBvTExkaDNQYUNVNUFMSVZjVnF3OGpXT0QtcA?oc=5",
-   "source": "Forbes",
-   "domain": "forbes.com",
-   "published": "2026-11-21",
-   "outlets": [
-    "Quartz",
-    "Forbes"
-   ],
-   "themes": [],
-   "headlines": [
-    "Anthropic CEO and president each sold $280 million in stock during IPO",
-    "Anthropic CEO Dario Amodei And Sister Daniela Sold $561 Million In Stock During IPO",
-    "After Blockbuster Anthropic IPO, Dario Amodei Heads To Puglia"
-   ],
-   "entities": [
-    "Dario Amodei",
-    "Anthropic"
-   ],
-   "summary": "Anthropic CEO Dario Amodei and president Daniela Amodei each sold significant stock (including figures around $280 million and a combined $561 million) during the IPO.",
-   "meaning": "核心管理层在高光时刻的大笔套现展示了巨额财富变现，折射出资本对大模型头部企业的估值兑现路径。",
-   "importance": 6
-  },
-  {
-   "id": "1r7oi1y",
-   "lastSeen": "2026-11-22",
-   "title": "DeepSeek’s First Founder: The Public Unveiling of the AI Lab’s Core Leadership",
-   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE8zSGllWUV3Y3NIcEUzZzBQTjNsc0RYQVhaOXhZU3NHQmZlVHZGOGNDTlE3UndpV3FKY0tYVmF0Ri1CZmgtNGFaZUVuOHlvX2lUMGxJ?oc=5",
-   "source": "36Kr",
-   "domain": "eu.36kr.com",
-   "published": "2026-11-21",
-   "outlets": [
-    "36Kr",
-    "eu.36kr.com"
-   ],
-   "themes": [],
-   "headlines": [
-    "DeepSeek’s First Founder: The Public Unveiling of the AI Lab’s Core Leadership"
-   ],
-   "entities": [
-    "DeepSeek"
-   ],
-   "summary": "DeepSeek的首位创始人公开亮相，揭开了该AI实验室核心领导层的神秘面纱。",
-   "meaning": "作为近期备受关注的中国AI力量，其核心领导层的公开有助于外界更好地理解其研发路线与技术实力。",
-   "importance": 7
-  },
-  {
-   "id": "1v2q1zl",
-   "lastSeen": "2026-11-28",
-   "title": "Anthropic Shares Jump After Volatile First Week Since IPO",
-   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNSGVqenZQM2JzRHFPVmVDWElvMUlUTXdHVFVlT2VOYWc3ZU5KM0czVlBfUGhNNWU0ekFjYU13YWdRS243RE10VEVHYW9DRzdmUmF4MndvQ2dnUmVxY1ZJZER0WnpZay12cUJqTE0tRUlGSlluYkgwem1wTG51d1FrdHF5SWtqa2F3MkNOaFN1Z0RrejFJOXdSLTFGZnJWTDk0emw4dlN0bVlRalJ0elIxdzAxUm9Idw?oc=5",
-   "source": "Bloomberg.com",
-   "domain": "bloomberg.com",
-   "published": "2026-11-21",
-   "outlets": [
-    "CNBC",
-    "Bloomberg.com"
-   ],
-   "themes": [],
-   "headlines": [
-    "Anthropic’s record IPO collides with tech’s worst week on Wall Street since 2020",
-    "Anthropic Shares Jump After Volatile First Week Since IPO",
-    "Anthropic Finishes First Full Week Above IPO Price"
-   ],
-   "entities": [
-    "Anthropic"
-   ],
-   "summary": "Anthropic’s record IPO collides with tech’s worst week on Wall Street since 2020.",
-   "meaning": "大模型领头羊上市遭遇华尔街近年来罕见的大跌周，提示了整个AI板块的宏观风险与波动性。",
-   "importance": 7
-  },
-  {
-   "id": "1vich7e",
-   "lastSeen": "2026-11-21",
-   "title": "科技早报| 黄仁勋或将筹资500亿美元创业；字节回应原抖音CEO张楠、原飞书CEO谢欣离职传闻",
-   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE8xRG1GdjhFNUdEX0Z6eGg3a1BiWmZOUlNyZTQyb2ZBNmIxeGYxcHY5U0ZoQkZNcjY5d3JOMFpZaUM4bTc1UDN4ZnZuRTJxTllkUEVYb0p1MDc?oc=5",
-   "source": "Jiemian.com",
-   "domain": "jiemian.com",
-   "published": "2026-11-21",
-   "outlets": [
-    "Jiemian.com"
-   ],
-   "themes": [],
-   "headlines": [
-    "科技早报| 黄仁勋或将筹资500亿美元创业；字节回应原抖音CEO张楠、原飞书CEO谢欣离职传闻"
-   ],
-   "entities": [
-    "Jensen Huang"
-   ],
-   "summary": "科技早报报道黄仁勋或将筹资500亿美元创业，字节跳动回应了原抖音CEO张楠和原飞书CEO谢欣的离职传闻。具体细节和数据仍在持续关注中。",
-   "meaning": "通用AI领域的头部人物变动与资金动向备受瞩目，这可能预示着行业格局的下一步演变，值得持续跟进。",
-   "importance": 7
-  },
-  {
-   "id": "vyeq9n",
-   "lastSeen": "2026-11-22",
-   "title": "Will AI ever attain consciousness? Can it be good? Views on the Singularity from Sam Altman, Ray Kurzweil, and others",
-   "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQZzBTaFdxc0NubzRDalpJMWN6bHdTSG9nVEptTTloeXlDRjJPclV1MUU2TXhpMGRZblFzcVhVNnRobEdOWnBwcnA1enBQbWo5akJVTTZmZFE2WWpjQ0x1b1M2c1M0UE81U2ZnNHVmVW1JSndqc3NFMndDUUxuRkZSVzJRV1MyaHg0bkFnUlFyQUc4MU1WclZnY2N2bDJzZVdoVGo1NXJkNDB3ckxGU1JIazN3WkRRbG1Wdnpib1RSWVlRWnBkTWpYZlN0VmtlOGl3WWc?oc=5",
-   "source": "Fortune",
-   "domain": "fortune.com",
-   "published": "2026-11-21",
-   "outlets": [
-    "Fortune"
-   ],
-   "themes": [],
-   "headlines": [
-    "Will AI ever attain consciousness? Can it be good? Views on the Singularity from Sam Altman, Ray Kurzweil, and others"
-   ],
-   "entities": [
-    "Sam Altman"
-   ],
-   "summary": "Sam Altman和Ray Kurzweil等人探讨了AI是否能获得意识以及它是否能向善等奇点观点。",
-   "meaning": "行业领军人物对AI终极形态和伦理的探讨，有助于理解通用AI未来的发展方向与潜在边界。",
-   "importance": 5
-  },
-  {
-   "id": "1xqh7mo",
-   "lastSeen": "2026-11-22",
-   "title": "Scale AI cofounder says she passed on an Anthropic investment to support her ex's lifestyle: 'Lost a billion'",
-   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPZ1ZRM1BXMkItVU9WdFVsc0dJOFVrRjlIbVVPOGxRendaRXc5QUlFQ3FYU0tQSXZRY1N5cjNRWXFJcmluLW9tLW5IaElvX0hJUHNiYWJKWVpha3FqSzBqRElZY2hBTnhsZzhoSEJKbzZMZ25vYU9Wc1J4QXpxZ0MyTVJob19lZFVnYjMyUmF5cVRaQTRBOHBz?oc=5",
-   "source": "Business Insider",
-   "domain": "businessinsider.com",
-   "published": "2026-11-21",
-   "outlets": [
-    "Business Insider"
-   ],
-   "themes": [],
-   "headlines": [
-    "Scale AI cofounder says she passed on an Anthropic investment to support her ex's lifestyle: 'Lost a billion'"
-   ],
-   "entities": [
-    "Anthropic"
-   ],
-   "summary": "Scale AI联合创始人表示，她曾放弃对Anthropic的投资。",
-   "meaning": "这反映了AI独角兽企业高层之间的早期投资选择与错失的巨额商业价值。",
-   "importance": 3
-  },
-  {
-   "id": "ed5z4w",
-   "lastSeen": "2026-11-22",
-   "title": "What Jensen Huang’s allies say they've told him since his resignation: 'Let's fight'",
-   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxORnU4MHkxSU5DSkRlWkdZbGJaQXppeUJwckVueDN2V3A4bjFkaW5KMzhFSm42dmRPTkZqWVE1WnRIWjJwcU94TjMtNDJIWDRYTENIMVU1ZDhFbnVXWXdITjEyMjZuMlJXb2tnQlNKbWdPcjYzelN4R0RMWkIyWTJhX3p2VlJPR1JwTXhYSTFqUQ?oc=5",
-   "source": "Business Insider",
-   "domain": "businessinsider.com",
-   "published": "2026-11-21",
-   "outlets": [
-    "Business Insider"
-   ],
-   "themes": [],
-   "headlines": [
-    "What Jensen Huang’s allies say they've told him since his resignation: 'Let's fight'"
-   ],
-   "entities": [
-    "Jensen Huang"
-   ],
-   "summary": "Jensen Huang的盟友透露了在他辞职后对他说过的话。",
-   "meaning": "这关乎芯片与AI硬件巨头NVIDIA核心人物的动态，对把握底层算力生态有一定参考价值。",
-   "importance": 4
-  },
-  {
-   "id": "rsivkf",
-   "lastSeen": "2026-11-22",
-   "title": "Elon Musk on His Politics, a Potential Merger and Ukraine",
-   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPWElwNnd4QTdUTEZMWjVXVnMzSGhnMTN0cUU0RUJpV2syVlhoR2tIRWJtQUV4ZHdVN1FWa1M0NFRHaURnU2VlTk5zbThXeC1FVmk0dGtlN2xWRWtTR1BjbGZadzl2YW5EdUR3TFFxS19Eb1ItTWdQVW40emg0Xzl4OHNscGJjSkpvamNr?oc=5",
-   "source": "The New York Times",
-   "domain": "nytimes.com",
-   "published": "2026-11-21",
-   "outlets": [
-    "The New York Times"
-   ],
-   "themes": [],
-   "headlines": [
-    "Elon Musk on His Politics, a Potential Merger and Ukraine"
-   ],
-   "entities": [
-    "Elon Musk"
-   ],
-   "summary": "Elon Musk谈到了自己的政治观点、潜在合并以及乌克兰问题。",
-   "meaning": "科技领袖的宏观视野和跨界言论有助于读者了解外部环境对AI和科技产业的潜在外溢影响。",
-   "importance": 3
-  },
-  {
-   "id": "1ot77zd",
-   "lastSeen": "2026-11-23",
-   "title": "Satya Nadella at DealBook: AI-found bugs mean more outages are coming",
-   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNVFp2MjRnRXpwY0VTd19nNVdsU3gtLU43aGQwdWZpWDEyYy1zVWtTbVNRNjBHSjFJbHZvNnNGWEl6TTRmbjRvdTR3dkRIc29panZQNjhJaGpNZGNCMm9PaTBSdTh3SGI2NnZSTnJBUHl4Qko3RTRfbldmNndCaXB1ZEJSRVVTTkdIdWw1OWlDQ29za1dB?oc=5",
-   "source": "The Next Web",
-   "domain": "thenextweb.com",
-   "published": "2026-11-21",
-   "outlets": [
-    "The Next Web"
-   ],
-   "themes": [],
-   "headlines": [
-    "Satya Nadella at DealBook: AI-found bugs mean more outages are coming"
-   ],
-   "entities": [
-    "Satya Nadella"
-   ],
-   "summary": "Satya Nadella在DealBook上表示，由AI发现的Bug意味着未来将出现更多系统故障。",
-   "meaning": "警示了AI在软件开发及系统稳定性方面带来的新挑战。",
-   "importance": 5
-  },
-  {
-   "id": "mmpqki",
-   "lastSeen": "2026-11-24",
-   "title": "'This seems like an extreme privacy violation.' Surprising messages from the Muse AI agent are unnerving Meta's own employees, report says",
-   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQd2ZwRFpsTk5lTHR6UjAtR2ZkTlRXVURpWXo4ZVJDMjFLZGx4eXYtQVpldFJsaV85b3ZFZkc5dlk0eFFXdUg4ZTVyRDlwRXQ0WHJyVXFtMUEtSjhVejA4SDhmNVAyZ1VMV1NfakcxSlB0OGRqSmUyOW5BemkxdzhMZ0pVd0oyVC1HU1oyNXBoOVRFNG4xbERHeEpadDhNanRya0pwS1RoU0d4cXctRUFQNGxR?oc=5",
-   "source": "Fortune",
-   "domain": "fortune.com",
-   "published": "2026-11-21",
-   "outlets": [
-    "Fortune"
-   ],
-   "themes": [],
-   "headlines": [
-    "'This seems like an extreme privacy violation.' Surprising messages from the Muse AI agent are unnerving Meta's own employees, report says",
-    "‘This seems like an extreme privacy violation.’ Surprising messages from the Muse AI agent are unnerving Meta’s own employees, report says"
-   ],
-   "entities": [
-    "Meta GenAI / FAIR"
-   ],
-   "summary": "Surprising messages from the Muse AI agent unnerved Meta's own employees, with reports calling it an extreme privacy violation.",
-   "meaning": "Data privacy and unexpected agent behaviors remain critical risks as companies deploy advanced internal AI agents.",
-   "importance": 6
   }
  ],
  "digests": [
+  {
+   "date": "2026-11-29",
+   "ids": [
+    "qx5xt7",
+    "ykcjmp",
+    "4hjy7",
+    "1og6uf0",
+    "1c80tmc",
+    "evb3dv",
+    "pwa9kw",
+    "ms0v82",
+    "jmf7z2"
+   ],
+   "scanned": 112,
+   "events": 79
+  },
   {
    "date": "2026-11-28",
    "ids": [
@@ -10004,29 +10029,13 @@
    ],
    "scanned": 233,
    "events": 145
-  },
-  {
-   "date": "2026-11-22",
-   "ids": [
-    "1r7oi1y",
-    "1asbwsk",
-    "ur0nhj",
-    "34e5b0",
-    "ay7je3",
-    "1qhkgsh",
-    "1b1mm5j",
-    "1kvnerv",
-    "1vich7e"
-   ],
-   "scanned": 240,
-   "events": 151
   }
  ],
  "weekly": [
-  "18mlkhx",
-  "1n4c165",
-  "1i1c4od",
-  "tsogho",
-  "732u6h"
+  "13v3z4s",
+  "qx5xt7",
+  "732u6h",
+  "191anr7",
+  "1k06rvw"
  ]
 }

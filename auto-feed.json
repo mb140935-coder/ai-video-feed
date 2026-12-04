@@ -1,6 +1,26 @@
 {
- "updated": "2026-12-03T21:35:27.189Z",
+ "updated": "2026-12-04T11:05:17.565Z",
  "items": [
+  {
+   "key": "youtube:wyM8cSv85hk",
+   "url": "https://www.youtube.com/watch?v=wyM8cSv85hk",
+   "title": "Why Bots are Hot",
+   "channel": "Latent Space",
+   "channelId": "UCxBcwypKK-W3GHd_RZ9FZrQ",
+   "published": "2026-12-04",
+   "summary": "Lauren Tan and Matt Palmer join Latent Space from AI Engineer CODE to explain how Grok Bot went from an always-on agent with its own computer to a teammate that can work across Slack, apps, and meetings. • What 11,000 pu…",
+   "about": "Latent Space：面向 AI 工程师的播客，聊模型、智能体和工程实践。",
+   "tab": "appearances",
+   "tags": [
+    "Podcast"
+   ],
+   "minutes": 63,
+   "found": "2026-12-04",
+   "highlight": "来自 AI Engineer CODE 的 Lauren Tan 和 Matt Palmer 在 Latent Space 节目中探讨了 Grok Bot 如何从全天候代理演变为能跨 Slack、应用和会议协作的团队成员。他们分享了一个月内 11,000 个合并请求的实际交付经验及工作流自动化细节。",
+   "kind": "method",
+   "sports": false,
+   "field": "none"
+  },
   {
    "key": "youtube:ml0IsJkoBsw",
    "url": "https://www.youtube.com/watch?v=ml0IsJkoBsw",
@@ -103,6 +123,72 @@
    "found": "2026-12-03",
    "via": "person",
    "highlight": "CBS News 报道了 Nvidia CEO Jensen Huang 出席参议院银行委员会听证会的情况，重点关注其面临的质询以及有关出口管制和相关争议的讨论。",
+   "kind": "judgment",
+   "sports": false,
+   "field": "none"
+  },
+  {
+   "key": "youtube:ehXA4zE3WD4",
+   "url": "https://www.youtube.com/watch?v=ehXA4zE3WD4",
+   "title": "Nvidia CEO Jensen Huang testifies amid questions about affairs, chip sales | full video",
+   "channel": "CBS News",
+   "channelId": "UC8p1vwvWtl6T73JiExfWs1g",
+   "published": "2026-12-03",
+   "summary": "Nvidia CEO Jensen Huang testified before a Senate hearing amid questions about his affairs and his company's chip sales.",
+   "about": "Jensen Huang：黄仁勋 · NVIDIA CEO。",
+   "tab": "appearances",
+   "tags": [
+    "人物新视频",
+    "Jensen Huang"
+   ],
+   "minutes": 192,
+   "found": "2026-12-04",
+   "via": "person",
+   "highlight": "Nvidia 首席执行官 Jensen Huang（黄仁勋）在参议院听证会上作证，回答了关于芯片销售等相关问题的质询。CBS News 报道并直播了此次听证会。",
+   "kind": "judgment",
+   "sports": false,
+   "field": "none"
+  },
+  {
+   "key": "youtube:r5yzK63EIBc",
+   "url": "https://www.youtube.com/watch?v=r5yzK63EIBc",
+   "title": "Watch: Nvidia CEO Jensen Huang's Full Senate Hearing | WSJ",
+   "channel": "WSJ News",
+   "channelId": "UCMliswJ7oukCeW35GSayhRA",
+   "published": "2026-12-03",
+   "summary": "Members of the Senate Banking Committee grill Nvidia CEO Jensen Huang in his first public hearing since he was reinstated at ...",
+   "about": "Jensen Huang：黄仁勋 · NVIDIA CEO。",
+   "tab": "appearances",
+   "tags": [
+    "人物新视频",
+    "Jensen Huang"
+   ],
+   "minutes": 194,
+   "found": "2026-12-04",
+   "via": "person",
+   "highlight": "WSJ 报道了 Nvidia 首席执行官 Jensen Huang（黄仁勋）出席参议院银行业委员会听证会的完整视频。参议员们对这位芯片制造商 CEO 进行了质询。",
+   "kind": "judgment",
+   "sports": false,
+   "field": "none"
+  },
+  {
+   "key": "youtube:RictapUGn4Q",
+   "url": "https://www.youtube.com/watch?v=RictapUGn4Q",
+   "title": "Nvidia CEO Jensen Huang testifies publicly before the Senate Banking Committee — 12/3/2026",
+   "channel": "CNBC Television",
+   "channelId": "UCrp_UI8XtuYfpiqluWLD7Lw",
+   "published": "2026-12-03",
+   "summary": "Reinstated Nvidia CEO Jensen Huang is set to face another long day of scrutiny Thursday, this time in a public appearance before ...",
+   "about": "Jensen Huang：黄仁勋 · NVIDIA CEO。",
+   "tab": "appearances",
+   "tags": [
+    "人物新视频",
+    "Jensen Huang"
+   ],
+   "minutes": 196,
+   "found": "2026-12-04",
+   "via": "person",
+   "highlight": "复职的 Nvidia 首席执行官 Jensen Huang（黄仁勋）出席参议院银行业委员会题为“保护美国的 AI 优势：美国出口管制监督”的公开听证会。听证会重点关注对先进美国技术出口限制的监督及国家安全问题。",
    "kind": "judgment",
    "sports": false,
    "field": "none"
@@ -6695,29 +6781,6 @@
    "field": "none"
   },
   {
-   "key": "youtube:lqqRzNC3QyU",
-   "url": "https://www.youtube.com/watch?v=lqqRzNC3QyU",
-   "title": "Charlie Munger speech - Advice for a good life - Commencement Address - USC",
-   "channel": "Seeking Wisdom: Value Investing & Worldly Wisdom",
-   "channelId": "UCXj09ax1QE_ksrQKd8kD_LQ",
-   "published": "2023-09-26",
-   "summary": "In this speech, Charlie Munger, the vice chairman of Berkshire Hathaway and Warren Buffett's longtime business partner, gives a commencement address at the University of Southern California. In his speech, Munger shares …",
-   "tab": "people",
-   "person": "Charlie Munger",
-   "tags": [
-    "人物访谈",
-    "Charlie Munger"
-   ],
-   "minutes": 37,
-   "found": "2026-11-04",
-   "via": "people",
-   "highlight": "Charlie Munger 在 USC 的毕业典礼演讲中探讨了终身学习的重要性、傲慢的危险以及拥有“思维模型晶格”的好处。同时他就如何选择职业、建立关系和做出明智决策提出了建议。",
-   "kind": "method",
-   "sports": false,
-   "firsthand": true,
-   "field": "none"
-  },
-  {
    "key": "bilibili:BV1Ju411H7jV",
    "url": "https://www.bilibili.com/video/BV1Ju411H7jV",
    "title": "鲁健访谈 对话施一公",
@@ -7757,90 +7820,95 @@
  "people": {
   "王坚": {
    "keywords": "阿里云 城市大脑 院士 之江实验室 阿里巴巴 云栖",
-   "searched": "2026-12-03",
+   "searched": "2026-12-04",
    "backfill": 2,
    "youtube": "ok",
    "bilibili": "ok"
   },
   "徐新": {
    "keywords": "今日资本 投资 京东 美团 网易严选",
-   "searched": "2026-12-03",
+   "searched": "2026-12-04",
    "backfill": 2,
    "youtube": "ok",
    "bilibili": "ok"
   },
   "何超琼": {
    "keywords": "",
-   "searched": "2026-12-03",
+   "searched": "2026-12-04",
    "backfill": 2,
    "youtube": "ok",
    "bilibili": "ok"
   },
   "施一公": {
    "keywords": "",
-   "searched": "2026-12-03",
+   "searched": "2026-12-04",
    "backfill": 2,
    "youtube": "ok",
    "bilibili": "ok"
   },
   "Warren Buffett": {
    "keywords": "",
-   "searched": "2026-12-03",
+   "searched": "2026-12-04",
    "backfill": 2,
    "youtube": "ok",
    "bilibili": "ok"
   },
   "Charlie Munger": {
    "keywords": "",
-   "searched": "2026-12-03",
+   "searched": "2026-12-04",
    "backfill": 2,
    "youtube": "ok",
    "bilibili": "ok"
   },
   "姚明": {
    "keywords": "",
-   "searched": "2026-12-03",
+   "searched": "2026-12-04",
    "backfill": 2,
    "youtube": "ok",
    "bilibili": "ok"
   },
   "邓亚萍": {
    "keywords": "",
-   "searched": "2026-12-03",
+   "searched": "2026-12-04",
    "backfill": 2,
    "youtube": "ok",
    "bilibili": "ok"
   },
   "杨振宁": {
    "keywords": "",
-   "searched": "2026-12-03",
+   "searched": "2026-12-04",
    "backfill": 2,
    "youtube": "ok",
    "bilibili": "ok"
   },
   "奥尼尔": {
    "keywords": "NBA",
-   "searched": "2026-12-03",
+   "searched": "2026-12-04",
    "backfill": 2,
    "youtube": "ok",
    "bilibili": "ok"
   },
   "刘晓庆": {
    "keywords": "",
-   "searched": "2026-12-03",
+   "searched": "2026-12-04",
    "backfill": 2,
    "youtube": "ok",
    "bilibili": "ok"
   },
   "张雪": {
    "keywords": "机车 摩托车",
-   "searched": "2026-12-03",
+   "searched": "2026-12-04",
    "backfill": 2,
    "youtube": "ok",
    "bilibili": "ok"
   }
  },
  "peopleRejected": [
+  "youtube:mUXfQsCxF4s",
+  "youtube:MmBO7Yyt9Oo",
+  "youtube:X8pL0igX1wU",
+  "youtube:HX29oSInay0",
+  "youtube:hPk71uXA-Co",
   "youtube:isxBBti2WWo",
   "bilibili:BV1PRyrzXEFP",
   "bilibili:BV1fo1FzAEvi",
@@ -7914,26 +7982,180 @@
  "watchAdded": [],
  "news": [
   {
-   "id": "ci6xem",
-   "lastSeen": "2026-12-03",
-   "title": "Jeff Dean’s AI Startup Secures Record ¥8 Billion Seed Round with Investments from Hinton, Li Feifei & Yann LeCun",
-   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE85Y01pRGU3R0lyWlNNLUk5b2VhSGJrLXR4U2VLZEdpMmxLa2J4M0FjWHBEZFFpbG15WHEtTnN6S3M1N1lHSEthc0tvMVFjb19RWHpj?oc=5",
-   "source": "36氪",
+   "id": "148aul6",
+   "lastSeen": "2026-12-04",
+   "title": "Liang Wenfeng Sets Safety Red Lines for DeepSeek: Can Developers Still Access Its Most Powerful Models?",
+   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFA5bDQ4Qk4xdU9DWjgxQ3hJVmQ4akh5Qy02bUY1V2YyRzVLcFZ3Y2xFTGNWWVQwUHdZcmI1eEp3RjFoRkkzeUZaOFJLbGRteEdYdWJN?oc=5",
+   "source": "36Kr",
    "domain": "eu.36kr.com",
-   "published": "2026-12-03",
+   "published": "2026-12-04",
    "outlets": [
-    "36氪"
+    "36Kr"
    ],
    "themes": [],
    "headlines": [
-    "Jeff Dean’s AI Startup Secures Record ¥8 Billion Seed Round with Investments from Hinton, Li Feifei & Yann LeCun"
+    "Liang Wenfeng Sets Safety Red Lines for DeepSeek: Can Developers Still Access Its Most Powerful Models?"
    ],
    "entities": [
-    "Jeff Dean",
-    "Yann LeCun"
+    "Liang Wenfeng",
+    "DeepSeek"
    ],
-   "summary": "Jeff Dean的AI初创公司获得了创纪录的80亿日元种子轮融资，投资方包括Hinton、李飞飞和Yann LeCun。",
-   "meaning": "顶尖AI科学家联合背书并获得巨额早期融资，显示出行业大牛对特定前沿方向的高度看好，值得持续关注通用AI领域的创新风向。",
+   "summary": "梁文锋为DeepSeek设定了安全红线，引发了关于开发者是否还能访问其最强大模型的讨论。DeepSeek还为未来开源模型的发布设定了基于风险的条件。",
+   "meaning": "中国AI头部企业对模型安全与开源策略的调整，直接关系到整个行业的技术获取与生态走向，值得持续关注。",
+   "importance": 9
+  },
+  {
+   "id": "11xmnev",
+   "lastSeen": "2026-12-04",
+   "title": "黄仁勋“握手式合作”的利弊之辩",
+   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE8zd3o4clJUZWdLS3owTS1LZmFsWmY5bU1kZVJ6YUZGVUJ3dWMyN0JoNUFDX0hxekhoSXYzQkJ2dFN0bF9rc2JfLXVaLU1XX3FYaGhNU2RmTVdKV0pZT0pGd0dn?oc=5",
+   "source": "财新",
+   "domain": "opinion.caixin.com",
+   "published": "2026-12-04",
+   "outlets": [
+    "财新"
+   ],
+   "themes": [],
+   "headlines": [
+    "黄仁勋“握手式合作”的利弊之辩"
+   ],
+   "entities": [
+    "Jensen Huang"
+   ],
+   "summary": "各方就黄仁勋“握手式合作”的利弊展开了辩论。",
+   "meaning": "这反映了当前AI与科技巨头在商业合作模式上面临的复杂利益博弈和风险考量。",
+   "importance": 4
+  },
+  {
+   "id": "cj3v2j",
+   "lastSeen": "2026-12-04",
+   "title": "Tesla CEO Elon Musk warns of Cybercab risks: ‘Taxi life is a hard life’",
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQTDN6cFBDTkV0ekc1aFV6VzJobW15bWJlTk44MDFsVmt0Zmh2UGFSUVVuV1ZQeTMxRkhvbWVDZlR2UTl0YzFaSlBuVzB1aWJCWDd2czNRLXNGQVBUMDg1SWRLSkpOSXd3c0l0SDlpZXJ3blVhd01zblM3TlhVYU9CbkxhWHlXX1hfblZPRU5iS3htVFF5QzgyZ1h5alRDY0E2RW0xZDZJc9IBrAFBVV95cUxOYnVtYkpiVllpRXIycmhyeWwwbkVPU3lqMkRxR0RVSjlaaC1QbXpndTVrcTBhek9aeXZnY3ZqQ0ZUME9TdVp6dE1XQ1R4czVGQVkzbFFnMHJZWVJpVkxpbHZDWnFHX0NiRjJTdUFHYWhpNVJmNzEtSGxFa1l6NVdLa1UwaF8yS1lWb09xWHdqZlBVc21LUG5WVkpsS01uVmtXUkxEYnFiOVlHZHV4?oc=5",
+   "source": "CNBC",
+   "domain": "cnbc.com",
+   "published": "2026-12-04",
+   "outlets": [
+    "CNBC"
+   ],
+   "themes": [],
+   "headlines": [
+    "Tesla CEO Elon Musk warns of Cybercab risks: ‘Taxi life is a hard life’"
+   ],
+   "entities": [
+    "Elon Musk"
+   ],
+   "summary": "特斯拉CEO Elon Musk警告了Cybercab的风险，并表示出租车生活很艰难。",
+   "meaning": "这揭示了自动驾驶商业化落地在现实运营中面临的严峻挑战。",
+   "importance": 4
+  },
+  {
+   "id": "1en7fgc",
+   "lastSeen": "2026-12-04",
+   "title": "Elon Musk Teases Launch Date For Optimus Orders In Shareholder Meeting",
+   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOOW5wbjhtSDEwb0d2b1R6OHdnYm9vV0NxZnhmazR3Z3dCcXFtWTdDRWhKNDhUUkc1dDU1SUcxS2ZlMTJmeUdsV3dnNzNDS3ZRa3pvWHNZSjRZUlRCalJ1TURBaWg3RVJJQUlPV0tUNzlUOFpRVjFBeXkxMGJaNDJ4bVJIYTNCMHF2eWpTSmc2bk5acDhBUjZLSk8zd0tMWEF2NVExOXRRbVV0TlFvWGIxeHU3WjUteWFySGgzaFI2dHllUQ?oc=5",
+   "source": "Forbes",
+   "domain": "forbes.com",
+   "published": "2026-12-04",
+   "outlets": [
+    "Forbes"
+   ],
+   "themes": [],
+   "headlines": [
+    "Elon Musk Teases Launch Date For Optimus Orders In Shareholder Meeting"
+   ],
+   "entities": [
+    "Elon Musk"
+   ],
+   "summary": "Elon Musk在股东大会上透露了Optimus订单的上线日期。",
+   "meaning": "人形机器人量产和商业化进程的推进，是具身智能领域的重要风向标。",
+   "importance": 6
+  },
+  {
+   "id": "1rzx8te",
+   "lastSeen": "2026-12-04",
+   "title": "马斯克：特斯拉机器人的竞争对手都在中国，中国制造很了不起",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBqZTBzeWYwS2pUODhpVmF3WURmNnV0UkZJaUMwR0QzMXMzRDY0bk1ERkdRNm5SdGxHY0hyRW5kNi13emxmdTUwbDVUV0Z2dVRvVGhvM0ZNNjJnOEw2LVFkVA?oc=5",
+   "source": "ThePaper.cn",
+   "domain": "thepaper.cn",
+   "published": "2026-12-04",
+   "outlets": [
+    "ThePaper.cn"
+   ],
+   "themes": [],
+   "headlines": [
+    "马斯克：特斯拉机器人的竞争对手都在中国，中国制造很了不起"
+   ],
+   "entities": [
+    "Elon Musk"
+   ],
+   "summary": "马斯克表示特斯拉机器人的竞争对手都在中国，并称中国制造很了不起。",
+   "meaning": "凸显了中国在智能硬件与机器人制造领域的全球竞争力。",
+   "importance": 6
+  },
+  {
+   "id": "1py8akg",
+   "lastSeen": "2026-12-04",
+   "title": "特斯拉称与SpaceX合并无法保证成功，马斯克：消费者或一年后用上机器人",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFAtaG9xOTZwQVpEZnNWM3RMa1JoSkRQbEZKc3RSa0dUVXdGdHFHNG9oYnNnY2czT2ZkRkFKTWlEQ0thVTk1eGxOa3ZMS1BzRTBhMHphV0hodndyWkFFclVOVw?oc=5",
+   "source": "ThePaper.cn",
+   "domain": "thepaper.cn",
+   "published": "2026-12-04",
+   "outlets": [
+    "ThePaper.cn"
+   ],
+   "themes": [],
+   "headlines": [
+    "特斯拉称与SpaceX合并无法保证成功，马斯克：消费者或一年后用上机器人"
+   ],
+   "entities": [
+    "Elon Musk"
+   ],
+   "summary": "特斯拉称与SpaceX合并无法保证成功，马斯克表示消费者或在一年后用上机器人。",
+   "meaning": "给出了机器人落地的具体时间预期，有助于评估具身智能的商业化节奏。",
+   "importance": 6
+  },
+  {
+   "id": "1fqa5wz",
+   "lastSeen": "2026-12-04",
+   "title": "DeepSeek Sets Risk-Based Conditions For Future Open-Weight Model Releases",
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPaDU5TG44MEZSb1JWQUoxby04SndDRmJ2WVVpZVlQMFlkTHZWTjJIVnNBUmFxUHBoYVpkd3cwRlhGRDdHM0hZcG1SX2xlSXVQZHF4ajQxWG5abWdNU2JHOGZVR01ZT2lSQTJZaXo4bkMwUG1vd0FpVl91dTMyYURTeFlSRFc2R0FTSEJmUkVFMHJsLUpRRVhJMVcyUDFwZnhsaHpHcEExMVlzUWowVVRZ?oc=5",
+   "source": "The Information",
+   "domain": "theinformation.com",
+   "published": "2026-12-04",
+   "outlets": [
+    "The Information"
+   ],
+   "themes": [],
+   "headlines": [
+    "DeepSeek Sets Risk-Based Conditions For Future Open-Weight Model Releases"
+   ],
+   "entities": [
+    "DeepSeek"
+   ],
+   "summary": "DeepSeek为未来开源模型的发布设定了基于风险的条件。",
+   "meaning": "平衡模型能力开放与安全合规成为大模型厂商的共同选择。",
+   "importance": 8
+  },
+  {
+   "id": "vk2wns",
+   "lastSeen": "2026-12-04",
+   "title": "Chinese AI Firm MiniMax Surges 48% After Launching Flagship Model",
+   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOdUpjczV4WnppV3NzeXE1WlNtcUVjSVdIbGV2cENlMzI3NmN1TVRlYU9IcEdSUkd3Z3VPMDVESlpOMnc4d3hfVkhfbi1fVlpTR0JDWTdYeFYzVUFuVE5kLUtDRWc5QWdsUS1aUWhZaVFoQUsxb2F0a3VSZFd2OHFENV8zSFgzYWlvTEEtMUF4Yi1EbllZMVlZLVNmeU9YUTd1U1FObmZ1Y25RSTg0NzJTblozZUFLN3pkNHBB?oc=5",
+   "source": "Caixin Global",
+   "domain": "caixinglobal.com",
+   "published": "2026-12-04",
+   "outlets": [
+    "Caixin Global"
+   ],
+   "themes": [],
+   "headlines": [
+    "Chinese AI Firm MiniMax Surges 48% After Launching Flagship Model"
+   ],
+   "entities": [
+    "MiniMax"
+   ],
+   "summary": "中国AI企业MiniMax在推出旗舰模型后，股价飙升48%。",
+   "meaning": "展现了中国本土AI企业在推出重磅产品时受到的市场高度认可与资本热度。",
    "importance": 8
   },
   {
@@ -7984,6 +8206,123 @@
    "importance": 6
   },
   {
+   "id": "wy9f7g",
+   "lastSeen": "2026-12-04",
+   "title": "Elon Musk: No injuries so far in Tesla robotaxis",
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1TZUVIQ3NqdDNRNmF2YjZzak9haWotQWF6Z0w4dmtkMmVsZXhxYUFHQlRYaDlUVzhWQmNpQUt1R1d5MV93YnBWREdXTWxNTHZXaGpDVUJFRExIcGdZYi1QVzB4Q1BnN2VMbktrdGVSbGk?oc=5",
+   "source": "Axios",
+   "domain": "axios.com",
+   "published": "2026-12-03",
+   "outlets": [
+    "Forbes",
+    "Axios"
+   ],
+   "themes": [],
+   "headlines": [
+    "Elon Musk’s Biggest Billionaire Fanboy Is Back And He Wants SpaceX And Tesla Merged",
+    "Elon Musk: No injuries so far in Tesla robotaxis"
+   ],
+   "entities": [
+    "Elon Musk"
+   ],
+   "summary": "Elon Musk（埃隆·马斯克）最大的亿万富翁粉丝回归，并希望将SpaceX和Tesla合并。",
+   "meaning": "涉及科技巨头旗下宏大商业帝国的资本动作，属于宏观商业新闻，与通用AI核心技术关联度较低。",
+   "importance": 3
+  },
+  {
+   "id": "1gvnc2u",
+   "lastSeen": "2026-12-04",
+   "title": "DeepSeek May Limit Open-Source Releases Citing Safety Issues",
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPUkNZVXlUaEdHel8zVXAtdTNrV21JOFAzdUZNa3h0MWFGS2VXeS1IZ1pFSGF2Y1dIZDEyYThkcERkLXNLcTFXbUJqRDJpS1VMV0xRYkp6WUpKZDlOYjFIS2pCV3E4aDA1cEVORnp3alJ1M3g1QUtSN0w2LVgyOTBYQkRwU2R5d2Q0ZWtnY1F2MlFKUVFZdnNKNGxxZmk2VjlGbW1IT1dwbDA4eWpPUGhKYg?oc=5",
+   "source": "Bloomberg",
+   "domain": "bloomberg.com",
+   "published": "2026-12-03",
+   "outlets": [
+    "Bloomberg",
+    "Bloomberg.com"
+   ],
+   "themes": [],
+   "headlines": [
+    "DeepSeek May Limit Open-Source Releases Citing Safety Issues"
+   ],
+   "entities": [
+    "DeepSeek"
+   ],
+   "summary": "DeepSeek may limit open-source releases, citing safety issues.",
+   "meaning": "As a key player in Chinese AI, changes in DeepSeek's open-source strategy could shift industry dynamics and community access to advanced models.",
+   "importance": 7
+  },
+  {
+   "id": "ci6xem",
+   "lastSeen": "2026-12-04",
+   "title": "Jeff Dean’s AI Startup Secures Record ¥8 Billion Seed Round with Investments from Hinton, Li Feifei & Yann LeCun",
+   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE85Y01pRGU3R0lyWlNNLUk5b2VhSGJrLXR4U2VLZEdpMmxLa2J4M0FjWHBEZFFpbG15WHEtTnN6S3M1N1lHSEthc0tvMVFjb19RWHpj?oc=5",
+   "source": "36氪",
+   "domain": "eu.36kr.com",
+   "published": "2026-12-03",
+   "outlets": [
+    "36氪"
+   ],
+   "themes": [],
+   "headlines": [
+    "Jeff Dean’s AI Startup Secures Record ¥8 Billion Seed Round with Investments from Hinton, Li Feifei & Yann LeCun"
+   ],
+   "entities": [
+    "Jeff Dean",
+    "Yann LeCun"
+   ],
+   "summary": "Jeff Dean的AI初创公司获得了创纪录的80亿日元种子轮融资，投资方包括Hinton、李飞飞和Yann LeCun。",
+   "meaning": "顶级AI科学家的联手创业和豪华投资阵容，代表了基础AI研究与资本结合的新风向。",
+   "importance": 7
+  },
+  {
+   "id": "15p8osc",
+   "lastSeen": "2026-12-04",
+   "title": "FSD入华、与SpaceX合并进展、机器人量产，马斯克在股东大会回应一切",
+   "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBBX19SX1FXdHFHMS1GT3FBeEVaRkllby1kMi1tS0R2UnVZdTRTeVFER18xZjZoOWlMWnA0RGhTVGxZQXN1aklnQ2xhSU0xUQ?oc=5",
+   "source": "36氪",
+   "domain": "m.36kr.com",
+   "published": "2026-12-03",
+   "outlets": [
+    "第一财经",
+    "36氪"
+   ],
+   "themes": [],
+   "headlines": [
+    "特斯拉股东大会上，马斯克只字未提与SpaceX合并事宜",
+    "FSD入华、与SpaceX合并进展、机器人量产，马斯克在股东大会回应一切"
+   ],
+   "entities": [
+    "Elon Musk"
+   ],
+   "summary": "在特斯拉股东大会上，马斯克回应了FSD入华、与SpaceX合并进展以及机器人量产等一切问题（部分报道称其未提合并事宜）。",
+   "meaning": "FSD加速入华等进展直接关系到自动驾驶技术在国内的落地应用与市场竞争格局。",
+   "importance": 8
+  },
+  {
+   "id": "13kftpm",
+   "lastSeen": "2026-12-04",
+   "title": "梁文锋给DeepSeek设安全红线，开发者还能拿到最强模型吗？",
+   "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE8xMkkwM0ZveUhDVXdYVTR5T3hGaDhOV2hmQ0RrRXR6WGM5bGtFOVVDRTdnenFfcHctemhLLXBJOC1oOExiWHFESDlUMVB5dw?oc=5",
+   "source": "36氪",
+   "domain": "m.36kr.com",
+   "published": "2026-12-03",
+   "outlets": [
+    "36氪"
+   ],
+   "themes": [],
+   "headlines": [
+    "梁文锋给DeepSeek设安全红线，开发者还能拿到最强模型吗？"
+   ],
+   "entities": [
+    "Liang Wenfeng",
+    "DeepSeek"
+   ],
+   "summary": "梁文锋为DeepSeek设置了安全红线，引发了开发者能否继续获取最强模型的讨论。这涉及到中国AI开源模型的发展方向与安全监管。",
+   "meaning": "中国AI领头羊的安全策略调整直接影响国内开发者生态，对关注中国AI进展的读者具有较高参考价值。",
+   "importance": 7
+  },
+  {
    "id": "ngs752",
    "lastSeen": "2026-12-03",
    "title": "Anthropic CEO Defends Approach to AI Safety Amid Criticism",
@@ -8028,28 +8367,6 @@
    "importance": 5
   },
   {
-   "id": "z862ze",
-   "lastSeen": "2026-12-03",
-   "title": "Jensen Huang Returns: Timeline Of The Scandal That Led To Resignation And Comeback",
-   "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPZ3AxdVI0bU1EdzZTVnNXeGQyTTFPM1IxV2hmVnk3TW1VNVh6d2NvOXNtajFiOEttMHlOVnFYRWpjd3dVMm5GYmFRQlFkMWwyUkJFT2UxckxBRW5JQWktYzJNcEx5bEVQLThkTnRqY2tnb25nUElZaEZHdV9NRDk4c3hEMzQxMHh3cUxmQzBadlFGck5yTzd1N2trd1lVN24xSzRnUi1rNGtXY1g0eVZWMTFTNXNaVHUtUUh6Wl95NHNJNkNHYTRNOGR2TklBaFF2aU1J?oc=5",
-   "source": "Forbes",
-   "domain": "forbes.com",
-   "published": "2026-12-03",
-   "outlets": [
-    "Forbes"
-   ],
-   "themes": [],
-   "headlines": [
-    "Jensen Huang Returns: Timeline Of The Scandal That Led To Resignation And Comeback"
-   ],
-   "entities": [
-    "Jensen Huang"
-   ],
-   "summary": "回顾Jensen Huang（黄仁勋）经历丑闻导致辞职并最终回归的时间线。",
-   "meaning": "了解核心产业领袖的执掌经历有助于洞察硬件巨头的发展历程，但对当前AI技术的直接参考意义有限。",
-   "importance": 3
-  },
-  {
    "id": "he2kmr",
    "lastSeen": "2026-12-03",
    "title": "How Jensen Huang Operates as Silicon Valley’s Most Powerful Deal Maker",
@@ -8092,28 +8409,6 @@
    "summary": "Jensen Huang（黄仁勋）意外现身GTC现场并表示能和大家在一起真的太好了，感谢了开发者、合作伙伴及所有员工。",
    "meaning": "行业领袖的公开动态和生态表态反映了硬件厂商与开发者社区的紧密联系，对把握AI算力与应用生态走向有一定参考价值。",
    "importance": 5
-  },
-  {
-   "id": "wy9f7g",
-   "lastSeen": "2026-12-03",
-   "title": "Elon Musk’s Biggest Billionaire Fanboy Is Back And He Wants SpaceX And Tesla Merged",
-   "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxORHRYVEcwYTJWUDNONjJOT2RCNWRpaTg4X2FjcWF6SjZ5X2ZLV3p0R2V4TjloaFVwZ2Jkd2E4Yjh3VU1DWjRfU2U5SG0xenE2Z2ljTkNPcGVBTFVMRFNnYkdRRzJfQ2s1aHUtby1ZbVlDMnRuV3lPSDA5RFFMUk50clNSTXJ0S1V0YWVZdk1pbWl3TmFuZ3h6WWlWMW1SY29MOWZGRmlSaHpTR3VLTm0xeEh2dFhyd2NNcTlRVTBSemtSQldzNkhQdmJSYl85dzRo?oc=5",
-   "source": "Forbes",
-   "domain": "forbes.com",
-   "published": "2026-12-03",
-   "outlets": [
-    "Forbes"
-   ],
-   "themes": [],
-   "headlines": [
-    "Elon Musk’s Biggest Billionaire Fanboy Is Back And He Wants SpaceX And Tesla Merged"
-   ],
-   "entities": [
-    "Elon Musk"
-   ],
-   "summary": "Elon Musk（埃隆·马斯克）最大的亿万富翁粉丝回归，并希望将SpaceX和Tesla合并。",
-   "meaning": "涉及科技巨头旗下宏大商业帝国的资本动作，属于宏观商业新闻，与通用AI核心技术关联度较低。",
-   "importance": 3
   },
   {
    "id": "11igkmf",
@@ -8204,28 +8499,6 @@
    "importance": 5
   },
   {
-   "id": "1gvnc2u",
-   "lastSeen": "2026-12-03",
-   "title": "DeepSeek May Limit Open-Source Releases Citing Safety Issues",
-   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPUkNZVXlUaEdHel8zVXAtdTNrV21JOFAzdUZNa3h0MWFGS2VXeS1IZ1pFSGF2Y1dIZDEyYThkcERkLXNLcTFXbUJqRDJpS1VMV0xRYkp6WUpKZDlOYjFIS2pCV3E4aDA1cEVORnp3alJ1M3g1QUtSN0w2LVgyOTBYQkRwU2R5d2Q0ZWtnY1F2MlFKUVFZdnNKNGxxZmk2VjlGbW1IT1dwbDA4eWpPUGhKYg?oc=5",
-   "source": "Bloomberg",
-   "domain": "bloomberg.com",
-   "published": "2026-12-03",
-   "outlets": [
-    "Bloomberg"
-   ],
-   "themes": [],
-   "headlines": [
-    "DeepSeek May Limit Open-Source Releases Citing Safety Issues"
-   ],
-   "entities": [
-    "DeepSeek"
-   ],
-   "summary": "DeepSeek may limit open-source releases, citing safety issues.",
-   "meaning": "As a key player in Chinese AI, changes in DeepSeek's open-source strategy could shift industry dynamics and community access to advanced models.",
-   "importance": 7
-  },
-  {
    "id": "5b22vj",
    "lastSeen": "2026-12-03",
    "title": "DeepSeek may withhold some AI models from open-source release",
@@ -8282,7 +8555,8 @@
    ],
    "themes": [],
    "headlines": [
-    "MiniMax launched its latest AI model, which runs on Huawei's Ascend chips"
+    "MiniMax launched its latest AI model, which runs on Huawei's Ascend chips",
+    "MiniMax launched M4 AI model that runs on Huawei Ascend chips"
    ],
    "entities": [
     "MiniMax"
@@ -8290,6 +8564,50 @@
    "summary": "MiniMax launched its latest AI model, which runs on Huawei's Ascend chips.",
    "meaning": "Deepens the integration between Chinese AI model makers and domestic hardware providers like Huawei, a vital trend for local tech infrastructure.",
    "importance": 7
+  },
+  {
+   "id": "1bphk1e",
+   "lastSeen": "2026-12-04",
+   "title": "After Anthropic, AI’s low-calorie growth is over",
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQQmFtQl9zeUEzWmlBeG5mRFZ2azl1ekVVZktXOGhaZnlGRjg5N2tVTmNUOVRMRFFFekJRTUJ4X1BOVk5OWFVBM2tuMHRrYVowRVlsNFBZck9zRkQ2amV3MXlXV2FtTGtkVFhJb2NXS3N3Zkh1OThQcWp1WGM1X0tnMGd1WnFKSk1qZGc4QXJ2N1hCVjd2WjRYazNnTDdwUQ?oc=5",
+   "source": "Fortune",
+   "domain": "fortune.com",
+   "published": "2026-12-03",
+   "outlets": [
+    "Fortune"
+   ],
+   "themes": [],
+   "headlines": [
+    "After Anthropic, AI’s low-calorie growth is over"
+   ],
+   "entities": [
+    "Anthropic"
+   ],
+   "summary": "在Anthropic之后，标志着AI的低成本增长时代已经过去。通用AI基础设施的成本结构正在发生深刻变化。",
+   "meaning": "这意味着AI行业正从粗放的低成本扩张转向更具挑战的发展阶段，是不可错过的通用AI大趋势。",
+   "importance": 8
+  },
+  {
+   "id": "7ncfr2",
+   "lastSeen": "2026-12-04",
+   "title": "马斯克：超级智能和人形机器人技术，或将带来“全民高收入”",
+   "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5rd0VRVUc4MElpTU9oVVpVTjlDaktNOFY4cFVya0ZLM0pCSXVQQkFYX3lMblVGVENqLTczazNlYy1GOG92QVgtbjJzTTV4RWZr?oc=5",
+   "source": "第一财经",
+   "domain": "m.yicai.com",
+   "published": "2026-12-03",
+   "outlets": [
+    "第一财经"
+   ],
+   "themes": [],
+   "headlines": [
+    "马斯克：超级智能和人形机器人技术，或将带来“全民高收入”"
+   ],
+   "entities": [
+    "Elon Musk"
+   ],
+   "summary": "马斯克表示，超级智能和人形机器人技术未来可能会带来“全民高收入”。这一预测引发了对通用人工智能远期社会影响的广泛关注。",
+   "meaning": "展示了科技领袖对AI与机器人终极形态的宏大愿景，有助于理解未来通用AI对经济格局的重塑。",
+   "importance": 6
   },
   {
    "id": "xrt733",
@@ -8306,7 +8624,8 @@
     "法律 AI"
    ],
    "headlines": [
-    "AI legal startup Manifest buys a boutique law firm, launching what could be a bigger roll-up trend"
+    "AI legal startup Manifest buys a boutique law firm, launching what could be a bigger roll-up trend",
+    "AI legal startup Manifest buys a boutique law firm, launching what could be a bigger rollup trend"
    ],
    "entities": [],
    "summary": "AI legal startup Manifest bought a boutique law firm, launching what could be a bigger roll-up trend.",
@@ -8333,6 +8652,60 @@
    "entities": [],
    "summary": "Data show that hospital use of generative AI has exploded.",
    "meaning": "Highlights rapid real-world adoption in medical AI and hospital deployment, a crucial area for clinical efficiency and healthcare transformation.",
+   "importance": 8
+  },
+  {
+   "id": "1psudkq",
+   "lastSeen": "2026-12-04",
+   "title": "Lawyer hours are new currency for law firms to show AI commitment",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPaE9rVmZFM2JsZUdPZWctRFhsemdXOG1oYlR6bEFEa1VfMm1aUEx2T3N3TGNfX0dfVEJmZC1ZVUlKbTB6M3lEVEs1UFdSOTBPRXNnb3hPblI5QXZWMWtqMjI5cFY2V05PRUNTaVpKa1VlNDEwSmtLY1h3ZS0teFpMREFVN3hMNjZ2N3JXZVdGUEptTEtDaUpmMEJ2eUVMbkRfbVdyVFFNUldEbkhEbmZ4OUtOeE4?oc=5",
+   "source": "Reuters",
+   "domain": "reuters.com",
+   "published": "2026-12-03",
+   "outlets": [
+    "Reuters"
+   ],
+   "themes": [
+    "法律 AI"
+   ],
+   "headlines": [
+    "Lawyer hours are new currency for law firms to show AI commitment"
+   ],
+   "entities": [],
+   "summary": "律所正将律师工时作为展示其AI承诺的新货币。这表明法律行业正在通过具体指标来衡量和推进AI落地。",
+   "meaning": "法律AI在实务界的应用正在从概念走向深度考核，对关注法律AI垂直领域的读者很有价值。",
+   "importance": 6
+  },
+  {
+   "id": "ci6xem",
+   "lastSeen": "2026-12-04",
+   "title": "Ex-Google chief scientist Jeff Dean's AI startup Discovery Loop raises $1.2 billion in seed round",
+   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPc2ZGZ3B2LWY0M3RSVTU2aUVzVmV0OE9wMXV2dnpnMkRKMXpSal9vLUxLMVBvSHJQQVJPNnJfYWJSY05LY0JtOHB1NGxwUVlFd1dzZjE3Q1Ytcmx1cnlXaW9ST0h3N1BvaklJUEFjS2pQRTZXVHZiQXplMU9ieG5HR01MNUhvVWlFNGtHZUhwQzVhZnA3d0E3YW9zMHlrT2tGWTdZODRLUHdSTkM4TFhZNDVIa0lrcHJDcE1FMGdUQkY2X3c3X3c?oc=5",
+   "source": "Reuters",
+   "domain": "reuters.com",
+   "published": "2026-12-02",
+   "outlets": [
+    "36氪",
+    "Bloomberg.com",
+    "Axios",
+    "TechCrunch",
+    "Reuters",
+    "Quartz"
+   ],
+   "themes": [],
+   "headlines": [
+    "Jeff Dean’s AI Startup Secures Record ¥8 Billion Seed Round with Investments from Hinton, Li Feifei & Yann LeCun",
+    "Ex-Google AI Scientist Jeff Dean Raises $1.2 Billion for Startup",
+    "Discovery Loop, founded by ex-Google AI researchers, raises $1.2 billion",
+    "Jeff Dean’s new startup Discovery Loop raises whopping $1.2B seed",
+    "Ex-Google chief scientist Jeff Dean's AI startup Discovery Loop raises $1.2 billion in seed round",
+    "Discovery Loop, Jeff Dean's AI startup, raised $1.2 billion"
+   ],
+   "entities": [
+    "Jeff Dean"
+   ],
+   "summary": "Jeff Dean的AI初创公司获得了创纪录的80亿日元种子轮融资，投资方包括Hinton、李飞飞和Yann LeCun。",
+   "meaning": "顶尖AI科学家联合背书并获得巨额早期融资，显示出行业大牛对特定前沿方向的高度看好，值得持续关注通用AI领域的创新风向。",
    "importance": 8
   },
   {
@@ -8388,6 +8761,30 @@
    "summary": "Anthropic的Claude已在Apple Watch上发布。同时Mark Zuckerberg的AI数字宠物在发布后遇到了尴尬的问题。",
    "meaning": "穿戴设备和个人AI助手正在加速融合，这与读者关心的个人AI应用息息相关，但也暴露出早期产品的不成熟。",
    "importance": 7
+  },
+  {
+   "id": "18mlkhx",
+   "lastSeen": "2026-12-04",
+   "title": "李飞飞发布多模态世界模型Atlas！英伟达将大手笔收购Hugging Face 覆铜板新一轮涨价落地丨20260904从华尔街到陆家嘴",
+   "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBZYnhhQkVWdDk4b1ZWZ0VBRW5kRVpsS09aLVowVW1iSFJJS2VhckZqUDFiWHdSaWJMdkdVYTV3U1A5X1NrSFZkcXlSR1hPSDV1ZGpJZw?oc=5",
+   "source": "第一财经",
+   "domain": "yicai.com",
+   "published": "2026-12-02",
+   "outlets": [
+    "第一财经"
+   ],
+   "themes": [],
+   "headlines": [
+    "李飞飞发布多模态世界模型Atlas！英伟达将大手笔收购Hugging Face 覆铜板新一轮涨价落地丨20260904从华尔街到陆家嘴"
+   ],
+   "entities": [
+    "Fei-Fei Li",
+    "NVIDIA Research",
+    "Hugging Face"
+   ],
+   "summary": "Fei-Fei Li（李飞飞）发布了多模态世界模型Atlas，同时市场传出NVIDIA（英伟达）将收购Hugging Face等消息。中国AI与全球顶尖技术动态交织。",
+   "meaning": "多模态世界模型的发布和开源社区的变动是通用AI领域的重要进展，汇聚了中国AI学者与全球大厂的关键动向。",
+   "importance": 8
   },
   {
    "id": "1fcet2",
@@ -8477,7 +8874,10 @@
    "entities": [
     "DeepSeek",
     "NVIDIA Research"
-   ]
+   ],
+   "summary": "DeepSeek开源了生产级AI代码，此举对NVIDIA在AI基础设施领域的统治地位构成了冲击。这改变了底层算力与软件的生态格局。",
+   "meaning": "中国AI通过开源代码打破巨头垄断，展示了极强的技术影响力，是不可错过的行业大事。",
+   "importance": 8
   },
   {
    "id": "9hkxc3",
@@ -8497,7 +8897,32 @@
    "entities": [
     "OpenAI",
     "Google DeepMind"
-   ]
+   ],
+   "summary": "Google（谷歌）发布了Gemini 4 Live和Live Translate，其价格比ElevenLabs和OpenAI的旗舰语音模型低了3倍。语音AI市场的价格战和技术迭代正在加速。",
+   "meaning": "多模态语音交互能力的成本大幅下降，将极大推动AI在各行各业的普及落地。",
+   "importance": 7
+  },
+  {
+   "id": "z862ze",
+   "lastSeen": "2026-12-03",
+   "title": "Jensen Huang Returns: Timeline Of The Scandal That Led To Resignation And Comeback",
+   "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPZ3AxdVI0bU1EdzZTVnNXeGQyTTFPM1IxV2hmVnk3TW1VNVh6d2NvOXNtajFiOEttMHlOVnFYRWpjd3dVMm5GYmFRQlFkMWwyUkJFT2UxckxBRW5JQWktYzJNcEx5bEVQLThkTnRqY2tnb25nUElZaEZHdV9NRDk4c3hEMzQxMHh3cUxmQzBadlFGck5yTzd1N2trd1lVN24xSzRnUi1rNGtXY1g0eVZWMTFTNXNaVHUtUUh6Wl95NHNJNkNHYTRNOGR2TklBaFF2aU1J?oc=5",
+   "source": "Forbes",
+   "domain": "forbes.com",
+   "published": "2026-12-02",
+   "outlets": [
+    "Forbes"
+   ],
+   "themes": [],
+   "headlines": [
+    "Jensen Huang Returns: Timeline Of The Scandal That Led To Resignation And Comeback"
+   ],
+   "entities": [
+    "Jensen Huang"
+   ],
+   "summary": "回顾Jensen Huang（黄仁勋）经历丑闻导致辞职并最终回归的时间线。",
+   "meaning": "了解核心产业领袖的执掌经历有助于洞察硬件巨头的发展历程，但对当前AI技术的直接参考意义有限。",
+   "importance": 3
   },
   {
    "id": "1av88mp",
@@ -8677,25 +9102,6 @@
    "importance": 8
   },
   {
-   "id": "dw5ti1",
-   "lastSeen": "2026-12-03",
-   "title": "Elon Musk’s Terafab Blurs the Line Between SpaceX and Tesla as Merger Looms",
-   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPV1VMMkVlMEZESEFlR0w1dm5rbE5KcWFYSmRqQzhEZXdxNjEtQUh3c0hmcWFyXzZJdUFTbVA2NXNFWTI3Smw0U2FDVVRSQWhTQV9rUjF4M2w0RFVFYXZ4VGV5QlVkU2UxWWxxbURpQVp6XzhtY2RpZHVWU2lrdkxIYlVHZmExUHlVWGlYOWVtbjZBdk85OGF3R3JwMA?oc=5",
-   "source": "The Information",
-   "domain": "theinformation.com",
-   "published": "2026-12-02",
-   "outlets": [
-    "The Information"
-   ],
-   "themes": [],
-   "headlines": [
-    "Elon Musk’s Terafab Blurs the Line Between SpaceX and Tesla as Merger Looms"
-   ],
-   "entities": [
-    "Elon Musk"
-   ]
-  },
-  {
    "id": "1qmhh17",
    "lastSeen": "2026-12-03",
    "title": "Exclusive: OpenAI Has Held Talks To Buy AI Agent Startup Cowboy Labs",
@@ -8712,7 +9118,10 @@
    ],
    "entities": [
     "OpenAI"
-   ]
+   ],
+   "summary": "OpenAI被曝出曾就收购AI Agent初创公司Cowboy Labs进行过会谈。Agent（智能体）领域的资本与技术整合正在提速。",
+   "meaning": "AI Agent是通用AI向纵深发展的关键方向，巨头的收购动作预示着技术布局的进一步集中。",
+   "importance": 7
   },
   {
    "id": "17nqya0",
@@ -8731,7 +9140,10 @@
    ],
    "entities": [
     "Anthropic"
-   ]
+   ],
+   "summary": "Anthropic宣布通过推出新的AI工具来扩展与AWS的合作伙伴关系。云厂商与大模型厂商的绑定进一步加深。",
+   "meaning": "大模型与云计算基础设施的深度结合是行业常态，有助于评估AI落地的算力与生态支撑。",
+   "importance": 5
   },
   {
    "id": "dwxd09",
@@ -8750,7 +9162,10 @@
    ],
    "entities": [
     "xAI"
-   ]
+   ],
+   "summary": "NAACP表示在起诉xAI之后，可能还会对另外三家大型科技公司的数据中心巨头提起诉讼。这反映出AI基础设施扩张带来的合规与社会压力。",
+   "meaning": "数据中心建设引发的社会和法律争议正在增加，提醒行业在追求AI算力的同时需面对现实阻力。",
+   "importance": 4
   },
   {
    "id": "uo7atn",
@@ -8835,7 +9250,10 @@
    "headlines": [
     "Legora’s Kyle Poe: AI’s Impact on the Business of Law"
    ],
-   "entities": []
+   "entities": [],
+   "summary": "Legora’s Kyle Poe discussed the impact of AI on the business of law.",
+   "meaning": "这展示了 AI 在法律行业的商业落地进展，对关注法律 AI 的读者有参考价值。",
+   "importance": 5
   },
   {
    "id": "69p7rr",
@@ -8854,41 +9272,10 @@
    "headlines": [
     "RSNA 2026: FDA on generative AI in radiology, legal risks, and whole-body MRI anxiety"
    ],
-   "entities": []
-  },
-  {
-   "id": "3bfrgp",
-   "lastSeen": "2026-12-03",
-   "title": "Takeaways from Nvidia CEO Jensen Huang's grilling by US senators",
-   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPV0padkNUZEIwMTM1djFYeUYwTGEwRE9GbHV3NElHbEM1cUhQZkpZQ25OWUEzYkFGXzItYndkTWlPSDF6UmZ4TUpOQWZ0SkRISGxRQlIwRnpNUFVLeUN0MDlHVnNuLTBoRzFRay1CME5QNmIyeV9PVmNTNm1lYUo4Rk5ITkQ2NW1CaGVQRHBxNjJkT0tNX05qU1NINEFaWTlJSERjcDc3RG1Ydw?oc=5",
-   "source": "Reuters",
-   "domain": "reuters.com",
-   "published": "2026-12-01",
-   "outlets": [
-    "Axios",
-    "TechCrunch",
-    "The Guardian",
-    "Reuters",
-    "CNBC",
-    "The Washington Post"
-   ],
-   "themes": [],
-   "headlines": [
-    "\"Willful blindness\": GOP chair rips Nvidia CEO Jensen Huang after 12-hour House grilling",
-    "Nvidia CEO Jensen Huang’s hearing in a word: Yikes",
-    "Top Republican accuses Jensen Huang of ‘wilful blindness’ after Nvidia CEO appears before House members",
-    "Nvidia CEO Jensen Huang blamed supply chain ‘leakages’ for chip smuggling",
-    "Takeaways from Nvidia CEO Jensen Huang's grilling by US senators",
-    "Something strange was happening in Nvidia options as CEO Jensen Huang testified before Congress",
-    "Trump has Nvidia CEO Jensen Huang’s back — for now",
-    "Nvidia CEO Jensen Huang: Did not discuss Alice Huang with President Trump until it came to light"
-   ],
-   "entities": [
-    "Jensen Huang"
-   ],
-   "summary": "GOP chair在经历12小时的House grilling后怒批Nvidia CEO Jensen Huang存在‘故意失明’。",
-   "meaning": "凸显了AI巨头面临的监管与政治压力，可能对算力芯片的合规与市场走向产生深远影响。",
-   "importance": 5
+   "entities": [],
+   "summary": "RSNA 2026 discussed FDA perspectives on generative AI in radiology, legal risks, and whole-body MRI anxiety.",
+   "meaning": "医疗影像与医疗AI的监管及法律风险备受行业关注，关乎医疗AI的实际落地。",
+   "importance": 6
   },
   {
    "id": "jdjqih",
@@ -8940,6 +9327,31 @@
    "importance": 6
   },
   {
+   "id": "9z6pw9",
+   "lastSeen": "2026-12-04",
+   "title": "DeepSeek的AGI野心不止于大模型",
+   "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1wLU1ycTd6WEJ5RGFZclRXSUxsRG1QM1JzZkVJaWlobXBBZXZ5MmVjN3NMQU1KMTJXbDZGS3lkcnNwOFJQdDVWd2ZlMVhxUQ?oc=5",
+   "source": "36Kr",
+   "domain": "m.36kr.com",
+   "published": "2026-12-01",
+   "outlets": [
+    "36Kr",
+    "www.36kr.com",
+    "36氪"
+   ],
+   "themes": [],
+   "headlines": [
+    "DeepSeek的AGI野心不止于大模型",
+    "DeepSeek的AGI野心不止于大模型-36氪"
+   ],
+   "entities": [
+    "DeepSeek"
+   ],
+   "summary": "DeepSeek的AGI野心并不止于大模型。表明该中国AI团队正在探索更高阶的通用人工智能目标。",
+   "meaning": "中国AI头部力量的战略动向直接关系到行业竞争格局，对关注中国AI的读者非常重要。",
+   "importance": 8
+  },
+  {
    "id": "1shmidd",
    "lastSeen": "2026-12-02",
    "title": "Microsoft’s AI CEO says Anthropic’s efforts to protect Claude’s feelings are ‘very dangerous’",
@@ -8987,30 +9399,6 @@
    "importance": 5
   },
   {
-   "id": "9z6pw9",
-   "lastSeen": "2026-12-03",
-   "title": "DeepSeek的AGI野心不止于大模型",
-   "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1wLU1ycTd6WEJ5RGFZclRXSUxsRG1QM1JzZkVJaWlobXBBZXZ5MmVjN3NMQU1KMTJXbDZGS3lkcnNwOFJQdDVWd2ZlMVhxUQ?oc=5",
-   "source": "36Kr",
-   "domain": "m.36kr.com",
-   "published": "2026-12-01",
-   "outlets": [
-    "36Kr",
-    "www.36kr.com"
-   ],
-   "themes": [],
-   "headlines": [
-    "DeepSeek的AGI野心不止于大模型",
-    "DeepSeek的AGI野心不止于大模型-36氪"
-   ],
-   "entities": [
-    "DeepSeek"
-   ],
-   "summary": "DeepSeek的AGI野心并不止于大模型。表明该中国AI团队正在探索更高阶的通用人工智能目标。",
-   "meaning": "中国AI头部力量的战略动向直接关系到行业竞争格局，对关注中国AI的读者非常重要。",
-   "importance": 8
-  },
-  {
    "id": "9ks7dh",
    "lastSeen": "2026-12-03",
    "title": "“光靠复制大脑实现不了智能！”AI教母李飞飞：AI属于全人类，而非硅谷那400人；真正的风险是人类主动退场",
@@ -9035,24 +9423,27 @@
    "importance": 7
   },
   {
-   "id": "1ky5jws",
-   "lastSeen": "2026-12-03",
-   "title": "Anthropic CEO Dario Amodei asks new hires to tell rival companies why they turned them down",
-   "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOZ2tkRnB0RzFtU1FOVG5LVDJha1d1TmNMalNvVWl3UDFaS3FLZE9KUzc3R3k2YzlJOTdKTmN6MW1yY0ZKcE1xLUZ5UVhmdjFFYWtNX2I5Y3U0ejJvMDM4cmptZlpONU52ZEsxTmJ6LURsb3VUYjFYclpqNmEyVUpMRF9JcGprcENOclBtVzNudldYc19MSUxobFVsOWZSQWc1Z2Q2QjRHRUVyZUxKUmpVN0pJVWZlVjQ4ZVcwb1JQRVNoWGZIZTRsNDU3WGYwbGtMYndDQ09KbEJCdDZpOTBrbTQwbkdDdzQ?oc=5",
-   "source": "Fortune",
-   "domain": "fortune.com",
+   "id": "pv34d8",
+   "lastSeen": "2026-12-04",
+   "title": "那个狂了一辈子的美国天才黑客，向AI认输后，转头把梁文锋夸上了天",
+   "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9oelBqdUVULVl6QkJWc3NvZ2EycGVXQzBwVk9Yc0wyNU9tam9rYl9kb3ZlQzFHeW5HcHk0aTRQWTQzd01RTmJRb1ZIb2swQQ?oc=5",
+   "source": "36Kr",
+   "domain": "m.36kr.com",
    "published": "2026-12-01",
    "outlets": [
-    "Fortune"
+    "36Kr",
+    "36氪"
    ],
    "themes": [],
    "headlines": [
-    "Anthropic CEO Dario Amodei asks new hires to tell rival companies why they turned them down"
+    "那个狂了一辈子的美国天才黑客，向AI认输后，转头把梁文锋夸上了天"
    ],
    "entities": [
-    "Dario Amodei",
-    "Anthropic"
-   ]
+    "Liang Wenfeng"
+   ],
+   "summary": "有美国天才黑客在向AI认输后，转头夸奖了Liang Wenfeng。这反映了中国AI领军人物在国际上获得的极高评价。",
+   "meaning": "体现了中国AI实力和领军人物在全球范围内的影响力提升。",
+   "importance": 6
   },
   {
    "id": "1kzqwmi",
@@ -9231,28 +9622,6 @@
    "importance": 6
   },
   {
-   "id": "pv34d8",
-   "lastSeen": "2026-12-02",
-   "title": "那个狂了一辈子的美国天才黑客，向AI认输后，转头把梁文锋夸上了天",
-   "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9oelBqdUVULVl6QkJWc3NvZ2EycGVXQzBwVk9Yc0wyNU9tam9rYl9kb3ZlQzFHeW5HcHk0aTRQWTQzd01RTmJRb1ZIb2swQQ?oc=5",
-   "source": "36Kr",
-   "domain": "m.36kr.com",
-   "published": "2026-12-01",
-   "outlets": [
-    "36Kr"
-   ],
-   "themes": [],
-   "headlines": [
-    "那个狂了一辈子的美国天才黑客，向AI认输后，转头把梁文锋夸上了天"
-   ],
-   "entities": [
-    "Liang Wenfeng"
-   ],
-   "summary": "有美国天才黑客在向AI认输后，转头夸奖了Liang Wenfeng。这反映了中国AI领军人物在国际上获得的极高评价。",
-   "meaning": "体现了中国AI实力和领军人物在全球范围内的影响力提升。",
-   "importance": 6
-  },
-  {
    "id": "1ynumzl",
    "lastSeen": "2026-12-02",
    "title": "Anthropic shares are returning to their IPO highs. Traders are betting on even bigger gains",
@@ -9315,18 +9684,22 @@
    ],
    "entities": [
     "Anthropic"
-   ]
+   ],
+   "summary": "Following a rumor from Musk, Anthropic stated that an unreleased Claude model found a theoretical post-quantum attack.",
+   "meaning": "这是大模型安全与通用 AI 领域的技术进展，值得关注前沿动态。",
+   "importance": 6
   },
   {
    "id": "1pvia4b",
-   "lastSeen": "2026-12-02",
+   "lastSeen": "2026-12-04",
    "title": "病理AI装进医院内网，罗小罗同学寻求天使轮",
    "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFByd2pZLVRraFlKcWtMMFhNTFlCbnBPb1pvbE9KWkdKMm1zdjVCeUVlNE50a0pjb2xqNEFuTFRUd1JiRVh5YXZCMldlS2RaM3At?oc=5",
    "source": "36氪",
    "domain": "36kr.com",
    "published": "2026-12-01",
    "outlets": [
-    "36氪"
+    "36氪",
+    "36Kr"
    ],
    "themes": [
     "医疗 AI"
@@ -9338,6 +9711,28 @@
    "summary": "罗小罗同学将其病理AI装进医院内网，并正在寻求天使轮融资。",
    "meaning": "该项目展示了医疗AI在医院内网落地及初创企业融资的最新进展，贴近医疗AI的实际应用。",
    "importance": 7
+  },
+  {
+   "id": "1ast1tu",
+   "lastSeen": "2026-12-04",
+   "title": "Anthropic shakes off post-IPO slump to surpass debut opening price",
+   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNTzhBOUdfbTNUTWdNWW9hanpQRXZrVjk5TEh4LTdaSXRmMTRjRWY0MFpDUkhWV0JhQnhlS2tPdHFOMzVPajNQSEU5QTJ3SWhmbkIzc3h3eF9IUFpLcnlSLXVCenh5YmlrWEQ4TmNiUGoyNndob3NMbEpsVFBqSVQyRTBWdkNGbFV1MXpZTU5UM3FjRlhzdkx6b1JobFZ4WV8xcm1EX1VseUpKNm90TUVZc0dzNklBRnRYYmJPQ0Y3dTlLamd1aFE?oc=5",
+   "source": "Reuters",
+   "domain": "reuters.com",
+   "published": "2026-12-01",
+   "outlets": [
+    "Reuters"
+   ],
+   "themes": [],
+   "headlines": [
+    "Anthropic shakes off post-IPO slump to surpass debut opening price"
+   ],
+   "entities": [
+    "Anthropic"
+   ],
+   "summary": "Anthropic surpassed its debut opening price, recovering from its post-IPO slump.",
+   "meaning": "头部 AI 公司的市场表现反映了行业资本动向。",
+   "importance": 5
   },
   {
    "id": "1n519go",
@@ -9378,7 +9773,77 @@
    "headlines": [
     "When Does an AI Law Firm Stop Needing Lawyers?"
    ],
-   "entities": []
+   "entities": [],
+   "summary": "An analysis questioned when an AI law firm will stop needing lawyers.",
+   "meaning": "探讨了法律 AI 发展的终极边界与对传统法律行业模式的冲击。",
+   "importance": 5
+  },
+  {
+   "id": "3bfrgp",
+   "lastSeen": "2026-12-04",
+   "title": "Takeaways from Nvidia CEO Jensen Huang's grilling by US senators",
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPV0padkNUZEIwMTM1djFYeUYwTGEwRE9GbHV3NElHbEM1cUhQZkpZQ25OWUEzYkFGXzItYndkTWlPSDF6UmZ4TUpOQWZ0SkRISGxRQlIwRnpNUFVLeUN0MDlHVnNuLTBoRzFRay1CME5QNmIyeV9PVmNTNm1lYUo4Rk5ITkQ2NW1CaGVQRHBxNjJkT0tNX05qU1NINEFaWTlJSERjcDc3RG1Ydw?oc=5",
+   "source": "Reuters",
+   "domain": "reuters.com",
+   "published": "2026-11-30",
+   "outlets": [
+    "Axios",
+    "TechCrunch",
+    "The Guardian",
+    "Reuters",
+    "CNBC",
+    "The Washington Post",
+    "The New York Times"
+   ],
+   "themes": [],
+   "headlines": [
+    "\"Willful blindness\": GOP chair rips Nvidia CEO Jensen Huang after 12-hour House grilling",
+    "Nvidia CEO Jensen Huang’s hearing in a word: Yikes",
+    "Top Republican accuses Jensen Huang of ‘wilful blindness’ after Nvidia CEO appears before House members",
+    "Nvidia CEO Jensen Huang blamed supply chain ‘leakages’ for chip smuggling",
+    "Takeaways from Nvidia CEO Jensen Huang's grilling by US senators",
+    "Something strange was happening in Nvidia options as CEO Jensen Huang testified before Congress",
+    "Trump has Nvidia CEO Jensen Huang’s back — for now",
+    "Nvidia CEO Jensen Huang: Did not discuss Alice Huang with President Trump until it came to light"
+   ],
+   "entities": [
+    "Jensen Huang"
+   ],
+   "summary": "GOP chair在经历12小时的House grilling后怒批Nvidia CEO Jensen Huang存在‘故意失明’。",
+   "meaning": "凸显了AI巨头面临的监管与政治压力，可能对算力芯片的合规与市场走向产生深远影响。",
+   "importance": 5
+  },
+  {
+   "id": "1ky5jws",
+   "lastSeen": "2026-12-04",
+   "title": "Anthropic CEO Amodei outlines plan to put 'speed limit' on AI improving itself",
+   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNd1N5b2paTUc1SjRia2ZLRXpmbnJCZ1VqX1ppMy1lUkpIMC02YkJVdG9oMTdfVzF0NkVyNTRZMk1WMnB0bXNlSlNtQzduYnhiMVFGTV9wRUEyZXI0QU1CUEt4cWdSSUhWRlM5elRMaEhTbXZfSXdvTTRxZGYtY0JhSEZLY2V4TUxQZy1LZmx1N1BFc1JKMElTcDdabjJTVXU5VVBuek95TloyVXhnMExXbkhaSUU3QUZJYXFDOGxnSEtsWWc?oc=5",
+   "source": "Reuters",
+   "domain": "reuters.com",
+   "published": "2026-11-30",
+   "outlets": [
+    "Fortune",
+    "Semafor",
+    "The Information",
+    "Forbes",
+    "Quartz",
+    "Reuters"
+   ],
+   "themes": [],
+   "headlines": [
+    "Anthropic CEO Dario Amodei asks new hires to tell rival companies why they turned them down",
+    "Anthropic CEO Dario Amodei calls for AI ‘speed limit’",
+    "Anthropic CEO Dario Amodei Calls for a ‘Speed Limit’ to AI Development",
+    "Anthropic’s Dario Amodei Calls For Legal Waiting Periods Of Successive AI Frontier Models, But Gotchas Abound",
+    "Anthropic's Dario Amodei is calling for AI speed limits and delaying his next model",
+    "Anthropic CEO Amodei outlines plan to put 'speed limit' on AI improving itself"
+   ],
+   "entities": [
+    "Anthropic"
+   ],
+   "summary": "Anthropic CEO Dario Amodei called for an AI 'speed limit' and legal waiting periods for successive frontier models.",
+   "meaning": "行业领军人物呼吁对前沿模型开发进行监管和限速，关乎未来 AI 发展的节奏与治理规则。",
+   "importance": 7
   },
   {
    "id": "1ky5jws",
@@ -9911,7 +10376,33 @@
    ],
    "entities": [
     "Anthropic"
-   ]
+   ],
+   "summary": "Anthropic CEO Amodei stated the next major AI model will be delayed for 6 weeks to improve safety.",
+   "meaning": "安全优先的开发策略可能短期内影响产品迭代速度，但对长期风险管控至关重要。",
+   "importance": 6
+  },
+  {
+   "id": "1dy0urn",
+   "lastSeen": "2026-12-04",
+   "title": "开源周落幕百灵模型迎战海外医生硬核考验：敢提出不同意见、拒绝编造证据但暂无法替代真人医生",
+   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5mY2h4Rk9KU0JRd0N1b2lzdDNmai1iZE5aZHl3LXdTekJhc2QwUnVrWWhBd2J4VjBaTVBMdGhIdmlDZkRJYmIza1dLTmw4M2RNXzNv?oc=5",
+   "source": "eu.36kr.com",
+   "domain": "eu.36kr.com",
+   "published": "2026-11-30",
+   "outlets": [
+    "eu.36kr.com",
+    "36Kr"
+   ],
+   "themes": [
+    "医疗 AI"
+   ],
+   "headlines": [
+    "开源周落幕百灵模型迎战海外医生硬核考验：敢提出不同意见、拒绝编造证据但暂无法替代真人医生"
+   ],
+   "entities": [],
+   "summary": "开源周落幕之际，百灵模型迎战海外医生硬核考验，表现出敢提不同意见、拒绝编造证据，但暂无法替代真人医生。",
+   "meaning": "中国 AI 在医疗诊断领域的实测表现展示了其真实能力与局限，对医疗 AI 落地有重要参考价值。",
+   "importance": 8
   },
   {
    "id": "1fws7oh",
@@ -9980,23 +10471,31 @@
    "importance": 8
   },
   {
-   "id": "1dy0urn",
-   "lastSeen": "2026-12-03",
-   "title": "开源周落幕百灵模型迎战海外医生硬核考验：敢提出不同意见、拒绝编造证据但暂无法替代真人医生",
-   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5mY2h4Rk9KU0JRd0N1b2lzdDNmai1iZE5aZHl3LXdTekJhc2QwUnVrWWhBd2J4VjBaTVBMdGhIdmlDZkRJYmIza1dLTmw4M2RNXzNv?oc=5",
-   "source": "eu.36kr.com",
-   "domain": "eu.36kr.com",
-   "published": "2026-11-30",
+   "id": "1j2bw28",
+   "lastSeen": "2026-12-04",
+   "title": "他是被梁文锋看好的90后，三年创业做成AI新晋独角兽；这家因估值严重缩水退榜-36氪",
+   "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9QblBidjY4SE9CS2syNklVSE1PcDctbTBuR1FDaDhtRF9JOWZ4N1VyVFRhR2NBYnRQN3dhLVdoM3hORkM1cWZNd01vQ1VpM00?oc=5",
+   "source": "www.36kr.com",
+   "domain": "36kr.com",
+   "published": "2026-11-29",
    "outlets": [
+    "www.36kr.com",
+    "36Kr",
+    "36氪",
     "eu.36kr.com"
    ],
-   "themes": [
-    "医疗 AI"
-   ],
+   "themes": [],
    "headlines": [
-    "开源周落幕百灵模型迎战海外医生硬核考验：敢提出不同意见、拒绝编造证据但暂无法替代真人医生"
+    "他是被梁文锋看好的90后，三年创业做成AI新晋独角兽；这家因估值严重缩水退榜-36氪",
+    "他是被梁文锋看好的90后，三年创业做成AI新晋独角兽；这家因估值严重缩水退榜",
+    "获梁文锋看好的90后三年打造AI新晋独角兽 这家企业因估值严重缩水退榜"
    ],
-   "entities": []
+   "entities": [
+    "Liang Wenfeng"
+   ],
+   "summary": "被梁文锋看好的90后三年创业打造出AI新晋独角兽，但因估值严重缩水而从榜单中退下。",
+   "meaning": "折射出中国AI产业泡沫退潮后，一级市场对早期独角兽企业估值的重新评估与理性回归。",
+   "importance": 5
   },
   {
    "id": "i7vh06",
@@ -10021,31 +10520,6 @@
    "summary": "马斯克下场炮轰Claude被曝投毒AI科研，随后官方辟谣出现大翻车。",
    "meaning": "头部AI企业与意见领袖之间的争议频发，提醒读者在关注通用AI大事件时需警惕科研数据污染与信息反转。",
    "importance": 6
-  },
-  {
-   "id": "1j2bw28",
-   "lastSeen": "2026-12-03",
-   "title": "他是被梁文锋看好的90后，三年创业做成AI新晋独角兽；这家因估值严重缩水退榜-36氪",
-   "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9QblBidjY4SE9CS2syNklVSE1PcDctbTBuR1FDaDhtRF9JOWZ4N1VyVFRhR2NBYnRQN3dhLVdoM3hORkM1cWZNd01vQ1VpM00?oc=5",
-   "source": "www.36kr.com",
-   "domain": "36kr.com",
-   "published": "2026-11-29",
-   "outlets": [
-    "www.36kr.com",
-    "36Kr",
-    "36氪"
-   ],
-   "themes": [],
-   "headlines": [
-    "他是被梁文锋看好的90后，三年创业做成AI新晋独角兽；这家因估值严重缩水退榜-36氪",
-    "他是被梁文锋看好的90后，三年创业做成AI新晋独角兽；这家因估值严重缩水退榜"
-   ],
-   "entities": [
-    "Liang Wenfeng"
-   ],
-   "summary": "被梁文锋看好的90后三年创业打造出AI新晋独角兽，但因估值严重缩水而从榜单中退下。",
-   "meaning": "折射出中国AI产业泡沫退潮后，一级市场对早期独角兽企业估值的重新评估与理性回归。",
-   "importance": 5
   },
   {
    "id": "1s6w1v7",
@@ -10073,7 +10547,7 @@
   },
   {
    "id": "1y9aoli",
-   "lastSeen": "2026-12-03",
+   "lastSeen": "2026-12-04",
    "title": "AI奇点已到来？马斯克确认：Yes",
    "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFAzVzZmZ051eEs2T1J2UlBHNEkwWUJuWjFGdlR0N0VJV2RpbXBKdDN4VDJpRmcwTk51M1lwM2RhY0RfYmpibkhOekhqcFBreGVLeTVF?oc=5",
    "source": "36Kr",
@@ -10081,12 +10555,14 @@
    "published": "2026-11-29",
    "outlets": [
     "36Kr",
-    "36氪"
+    "36氪",
+    "ThePaper.cn"
    ],
    "themes": [],
    "headlines": [
     "AI奇点已到来？马斯克确认：Yes",
-    "AI奇点已经到来？马斯克：Yes"
+    "AI奇点已经到来？马斯克：Yes",
+    "AI奇点已经到来？马斯克：Yes | 人类正从“生产者”变成“考古者”"
    ],
    "entities": [
     "Elon Musk"
@@ -10229,6 +10705,51 @@
    "importance": 7
   },
   {
+   "id": "1prtjgk",
+   "lastSeen": "2026-12-04",
+   "title": "不是AI取代药企，而是重新分工",
+   "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5oS1pNdlpMS2t2aHZCLVZlWGxrMXM4Vy02ekJtQTRQVjNFeWFudmN6anlVeklDWm5fZE1RNTE2cTV5TV83dlB5SGpYbHBhdw?oc=5",
+   "source": "36Kr",
+   "domain": "m.36kr.com",
+   "published": "2026-11-29",
+   "outlets": [
+    "36Kr",
+    "36氪"
+   ],
+   "themes": [
+    "医疗 AI"
+   ],
+   "headlines": [
+    "不是AI取代药企，而是重新分工"
+   ],
+   "entities": [],
+   "summary": "行业观点认为AI不会直接取代药企，而是与药企形成重新分工。这改变了外界对AI在制药行业角色的传统认知。",
+   "meaning": "这厘清了医疗AI在药物研发中的实际应用方式，有助于读者理性看待AI在医疗行业落地的边界和趋势。",
+   "importance": 7
+  },
+  {
+   "id": "132ble9",
+   "lastSeen": "2026-12-04",
+   "title": "Google DeepMind chief says recent leap in AI capabilities is from self-improvement",
+   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOb19GLUViamFBNkd0MDliWUJqWmpsUUVWQzdVVTc0T2gyYS0zck53dGQycE1lZEFoVXF4TEdTZzNBOHJoNnZma2owWTFUeXhCQjR4N1ZxZnJiZXNrZmRnck1sUmpZNUdHRWFpNDhWNUV5U24xWDcyWVdQZ1dHeVg0dVIwMDI?oc=5",
+   "source": "Financial Times",
+   "domain": "ft.com",
+   "published": "2026-11-29",
+   "outlets": [
+    "Financial Times"
+   ],
+   "themes": [],
+   "headlines": [
+    "Google DeepMind chief says recent leap in AI capabilities is from self-improvement"
+   ],
+   "entities": [
+    "Google DeepMind"
+   ],
+   "summary": "Google DeepMind chief stated that the recent leap in AI capabilities comes from self-improvement.",
+   "meaning": "揭示了当前通用 AI 技术能力跃升的核心驱动力，是不可错过的行业大趋势。",
+   "importance": 8
+  },
+  {
    "id": "35gjr6",
    "lastSeen": "2026-11-30",
    "title": "AI制药：科技巨头集体下注，研发从“工具外挂”奔赴临床大考",
@@ -10249,28 +10770,6 @@
    "summary": "科技巨头集体下注AI制药，研发从工具外挂奔赴临床大考。",
    "meaning": "这标志着医疗AI正在从早期的算法探索加速迈向真实的临床与药物研发落地阶段，高度契合医疗AI的核心方向。",
    "importance": 9
-  },
-  {
-   "id": "1prtjgk",
-   "lastSeen": "2026-12-02",
-   "title": "不是AI取代药企，而是重新分工",
-   "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5oS1pNdlpMS2t2aHZCLVZlWGxrMXM4Vy02ekJtQTRQVjNFeWFudmN6anlVeklDWm5fZE1RNTE2cTV5TV83dlB5SGpYbHBhdw?oc=5",
-   "source": "36Kr",
-   "domain": "m.36kr.com",
-   "published": "2026-11-29",
-   "outlets": [
-    "36Kr"
-   ],
-   "themes": [
-    "医疗 AI"
-   ],
-   "headlines": [
-    "不是AI取代药企，而是重新分工"
-   ],
-   "entities": [],
-   "summary": "行业观点认为AI不会直接取代药企，而是与药企形成重新分工。这改变了外界对AI在制药行业角色的传统认知。",
-   "meaning": "这厘清了医疗AI在药物研发中的实际应用方式，有助于读者理性看待AI在医疗行业落地的边界和趋势。",
-   "importance": 7
   },
   {
    "id": "qx5xt7",
@@ -10538,7 +11037,10 @@
    ],
    "entities": [
     "Anthropic"
-   ]
+   ],
+   "summary": "Anthropic CEO called reports of surrendering human control to AI 'absurd'.",
+   "meaning": "回应了公众对 AI 控制权的安全焦虑，有助于理解头部厂商对人机关系的立场。",
+   "importance": 5
   },
   {
    "id": "732u6h",
@@ -10560,195 +11062,6 @@
    "entities": [],
    "summary": "Tencent made an AI drug discovery breakthrough with a paper published in Nature.",
    "meaning": "这是中国 AI 在医疗研发领域的重要落地成果，直接契合读者关心的医疗 AI 和中国 AI 方向。",
-   "importance": 9
-  },
-  {
-   "id": "154pq48",
-   "lastSeen": "2026-12-03",
-   "title": "Nvidia CEO Jensen Huang's congressional interview to be under oath",
-   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQeVlPQXdZeFdrQkRZcWl4dXEtd01henFXamZRbXRmSUxiZU5MQVd2NWt3b0ZWR0l3WnU4c1E2cGpUOXhFMV9XamNlUU9OQmNYM3B0Ti1KWEJaZHJ2ZTVFdVZubFZWclBwUFp3R3JJNnMxUVJLSXJHdmFidnY1cDVWbmVIYk83TmF6dGpGak9ZXzhUTmN1MmZPUGlzLWFMMVIyTTJVR081Y2VkZUk?oc=5",
-   "source": "Reuters",
-   "domain": "reuters.com",
-   "published": "2026-11-26",
-   "outlets": [
-    "CNBC",
-    "Forbes",
-    "Reuters",
-    "The Guardian",
-    "The New York Times"
-   ],
-   "themes": [],
-   "headlines": [
-    "‘Your booth is waiting’: Denny’s welcomes Jensen Huang back as Nvidia CEO",
-    "Why Jensen Huang May Not Be Nvidia CEO For Much Longer",
-    "Nvidia CEO Jensen Huang's congressional interview to be under oath",
-    "Top Republican accuses Jensen Huang of ‘wilful blindness’ after Nvidia CEO appears before House members",
-    "Republicans Unleash on Nvidia CEO Jensen Huang, Deepening a Rift With Trump",
-    "Nvidia lawyer Teter testified suspected Chinese spy asked CEO Jensen Huang for job: Meeks"
-   ],
-   "entities": [
-    "Jensen Huang"
-   ],
-   "summary": "Denny's welcomes Jensen Huang back as Nvidia CEO.",
-   "meaning": "科技界标志性人物的行业动态与个人热点，丰富了读者对AI核心领袖的了解。",
-   "importance": 4
-  },
-  {
-   "id": "1n4c165",
-   "lastSeen": "2026-11-27",
-   "title": "Sam Altman needs a physical AI device because Apple won't give OpenAI data for ChatGPT—Tony Fadell",
-   "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxNOC1ablRUWlFkY1k3MWlpZ0RZYzh2LTVfb01ZRUFTeFMxWXBzWElBVmhpMEVwd3JRbXBXR0ZGdTRRc19BMFdtQlBqODZZZ09OeXhfRlU2Nzk3d1pCVTVHdlpld1VYOUVNWjZMckluZTg4dnJWaEpOdUYtMVRHLXhyRHBiSDk5QnUtRTBKM2ZRRU5JMDlDZmFCYTdabGFEUUdQMHlDWWR4cVJGeFNSVUxrUkthd0VVTWZkVTZTWTY5b3UwQ3I4LVljODZrbmlFYXNqQUMxeGR6YklKOEw5ZF9YQ0NxX1pDMlNsUWpVblJTamp0b3lZOFlrMmpORkZ6ejZUUnJ6RGM5OA?oc=5",
-   "source": "Fortune",
-   "domain": "fortune.com",
-   "published": "2026-11-26",
-   "outlets": [
-    "Fortune"
-   ],
-   "themes": [],
-   "headlines": [
-    "Sam Altman needs a physical AI device because Apple won't give OpenAI data for ChatGPT—Tony Fadell",
-    "Sam Altman needs a physical AI device because Apple won’t give OpenAI data for ChatGPT—Tony Fadell"
-   ],
-   "entities": [
-    "Sam Altman",
-    "OpenAI",
-    "Apple ML Research"
-   ],
-   "summary": "Tony Fadell认为Sam Altman需要一个物理AI设备，因为Apple不会向OpenAI提供用于ChatGPT的数据。这一观点指出了OpenAI在硬件和数据获取上面临的新挑战。",
-   "meaning": "硬件设备与数据壁垒正成为AI巨头竞争的关键瓶颈，这关乎未来通用AI形态的演变。",
-   "importance": 7
-  },
-  {
-   "id": "1og6uf0",
-   "lastSeen": "2026-12-01",
-   "title": "“打不过，”马斯克公开认输AI模型之争，向员工承认“落后于对手”，警告浪费GPU者将被开除",
-   "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFA1VktrazFBOFZSZmtTRkNXa2NReE1BdnFnd1BlUkNxX2FzNmt3ZU50RlZrWG1iSnptUlRoRUkyTEFocGtiNW9idHQ0X05nQQ?oc=5",
-   "source": "36Kr",
-   "domain": "m.36kr.com",
-   "published": "2026-11-26",
-   "outlets": [
-    "36Kr",
-    "36氪"
-   ],
-   "themes": [],
-   "headlines": [
-    "“打不过，”马斯克公开认输AI模型之争，向员工承认“落后于对手”，警告浪费GPU者将被开除"
-   ],
-   "entities": [
-    "Elon Musk"
-   ],
-   "summary": "马斯克公开认输 AI 模型之争，向员工承认落后于对手，并警告浪费 GPU 者将被开除。",
-   "meaning": "反映了顶尖 AI 玩家之间的激烈竞争与压力，是重要的通用 AI 动态。",
-   "importance": 8
-  },
-  {
-   "id": "1vkv3b6",
-   "lastSeen": "2026-11-27",
-   "title": "Can Elon Musk really put AI datacentres in space? - The Latest",
-   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOTk5xVGhiS1JwU3E5a2ptd0hOY1BGdEJWQUdjWVhEZlh1UmZHNXpTNUhsYlFhOE80MHA2RmwtTmc5X1FwYzlkRnVyZEFLMC14SmtlOHcxTy1ib0c5UFowUDY2TEUtV0JGcGVGYzBucTg5amRpVjZfZ3V4OG0yTnE5S1JnbU5ZTFdzN1FJZHR3VDlCOHFydXFxQ2I1UlgtZTlRb3FVLTBSYVJ6NlNod0xn?oc=5",
-   "source": "The Guardian",
-   "domain": "theguardian.com",
-   "published": "2026-11-26",
-   "outlets": [
-    "The Guardian"
-   ],
-   "themes": [],
-   "headlines": [
-    "Can Elon Musk really put AI datacentres in space? - The Latest"
-   ],
-   "entities": [
-    "Elon Musk"
-   ],
-   "summary": "有讨论探讨了Elon Musk是否真的能在太空中部署AI数据中心。这是一个关于未来基础设施创新的设想。",
-   "meaning": "展示了AI计算资源寻求突破地球能源与空间限制的极致探索方向。",
-   "importance": 5
-  },
-  {
-   "id": "8325d5",
-   "lastSeen": "2026-11-28",
-   "title": "Anthropic CEO’s Viral Lengthy Post Across Major Platforms: The Desktop APP Tailored for the Superintelligence Era Has Officially Arrived",
-   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBmS3BJZ192T3hfT2tiUWQ0amJfOXBYVEVpcENpMVUzT2dpMG1Sd2pkTFNxUnhEekRKTnQyRlZId05SRk5ZSDRYRXYwcHV3MndMV2dN?oc=5",
-   "source": "36Kr",
-   "domain": "eu.36kr.com",
-   "published": "2026-11-26",
-   "outlets": [
-    "36Kr"
-   ],
-   "themes": [],
-   "headlines": [
-    "Anthropic CEO’s Viral Lengthy Post Across Major Platforms: The Desktop APP Tailored for the Superintelligence Era Has Officially Arrived"
-   ],
-   "entities": [
-    "Anthropic"
-   ],
-   "summary": "Anthropic CEO posted across major platforms about the official arrival of a desktop app tailored for the superintelligence era.",
-   "meaning": "通用 AI 桌面端产品的推出改变了用户与大模型的交互方式，值得关注其对日常效率工具的影响。",
-   "importance": 7
-  },
-  {
-   "id": "1c80tmc",
-   "lastSeen": "2026-11-29",
-   "title": "黄仁勋回归推动AI交易回暖，但分析师警惕AI企业债风险，AI信贷分化正加剧",
-   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE4wcUFVWGJZOFBnX19LX3RmOXdPLXRJek1KaFVNbm9VRmo2TU45emVFc21MOEZxYlBTSWZQSWRfTTFYTDF0S1c1MG00UXU5eUZqZVcw?oc=5",
-   "source": "第一财经",
-   "domain": "yicai.com",
-   "published": "2026-11-26",
-   "outlets": [
-    "第一财经"
-   ],
-   "themes": [],
-   "headlines": [
-    "黄仁勋回归推动AI交易回暖，但分析师警惕AI企业债风险，AI信贷分化正加剧"
-   ],
-   "entities": [
-    "Jensen Huang"
-   ],
-   "summary": "黄仁勋回归推动 AI 交易回暖，但分析师警惕 AI 企业债风险，AI 信贷分化正加剧。",
-   "meaning": "提示了资本市场对 AI 基础设施投资的回暖与潜在的债务风险分化，值得关注。",
-   "importance": 6
-  },
-  {
-   "id": "1rfdwr",
-   "lastSeen": "2026-12-02",
-   "title": "Meta executives warn that AI's breakneck evolution could slip out of human control.",
-   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFB6RjhEQXJEWVE4anFUMlROWmQyclVJN1VWYndMbEppeVE5Ukl4d0dmLUVzWHlRNXhZZ2JobXJGVjUwcVNRSVhXTnBTbERZS1RpYWxr?oc=5",
-   "source": "36氪",
-   "domain": "eu.36kr.com",
-   "published": "2026-11-26",
-   "outlets": [
-    "36氪"
-   ],
-   "themes": [],
-   "headlines": [
-    "Meta executives warn that AI's breakneck evolution could slip out of human control."
-   ],
-   "entities": [
-    "Meta GenAI / FAIR"
-   ],
-   "summary": "Meta高管警告称，AI的高速演进未来可能会脱离人类的控制。这一表态引发了业界对AI安全性的担忧。",
-   "meaning": "这提醒行业在推进通用AI技术时需要警惕安全与治理风险，属于重要的行业趋势观察。",
-   "importance": 5
-  },
-  {
-   "id": "e8p5z8",
-   "lastSeen": "2026-11-27",
-   "title": "大模型涌入药物研发：闭环、物理卡点和押注验证",
-   "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1zSHpCa2YwcDNJYVNIZ2liSEZGcmU5bUIyY0podGFVck1OSmNOeVplcW1vQXlBX0FMNlk5TktXX1JlZ3NzS0RtRmNlUmFoQQ?oc=5",
-   "source": "36Kr",
-   "domain": "m.36kr.com",
-   "published": "2026-11-26",
-   "outlets": [
-    "36Kr"
-   ],
-   "themes": [
-    "医疗 AI"
-   ],
-   "headlines": [
-    "大模型涌入药物研发：闭环、物理卡点和押注验证"
-   ],
-   "entities": [],
-   "summary": "大模型正在涌入药物研发领域，面临闭环、物理卡点和押注验证等关键阶段。行业正在积极探索AI在医疗核心场景的落地。",
-   "meaning": "直接关系到医疗AI在药物研发行业的深度落地与实际成效，是医疗AI领域的重要进展。",
    "importance": 9
   }
  ],
@@ -10851,10 +11164,10 @@
   }
  ],
  "weekly": [
+  "ci6xem",
   "14m37f7",
   "3bfrgp",
   "z82fp2",
-  "ci6xem",
-  "2quhkt"
+  "9z6pw9"
  ]
 }

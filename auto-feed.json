@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T03:41:08.461Z",
+ "updated": "2026-12-06T03:16:52.575Z",
  "items": [
   {
    "key": "youtube:o7HHHuckgM8",
@@ -18,6 +18,29 @@
    "minutes": 53,
    "found": "2026-12-05",
    "via": "person",
+   "kind": "judgment",
+   "sports": false,
+   "field": "none",
+   "highlight": "Law&Crime Network 报道了 Nvidia CEO Jensen Huang 在华盛顿参议院银行委员会面临的密集质询。内容涉及他与被疑为中国情报人员的 Alice Huang 的私情，以及高端 Nvidia 芯片被非法走私到中国的指控。"
+  },
+  {
+   "key": "youtube:BG_urOBNHDo",
+   "url": "https://www.youtube.com/watch?v=BG_urOBNHDo",
+   "title": "PANEL TALKS: Can US & China Co-Govern AI? Kai-Fu Lee, Henry Wang, Deemah & Jared Cohen Speaks | AI1F",
+   "channel": "News Central",
+   "channelId": "UC25Ntv5IrTD-B0eZ92O50Tg",
+   "published": "2026-12-05",
+   "summary": "Moderated by Prof. Rory Stewart (The Rest Is Politics) and hosted by the Center for China and Globalization (CCG) at Doha ...",
+   "about": "Kai-Fu Lee：李开复 · 创新工场、零一万物。",
+   "tab": "appearances",
+   "tags": [
+    "人物新视频",
+    "Kai-Fu Lee"
+   ],
+   "minutes": 26,
+   "found": "2026-12-06",
+   "via": "person",
+   "highlight": "News Central 主持的多哈论坛圆桌会议汇聚了 01.AI 创始人兼 CEO Kai-Fu Lee 等全球领袖与专家。讨论聚焦于分裂世界中的 AI 治理、中美 AI 合作防范金融崩盘、主权大模型及一人公司趋势。",
    "kind": "judgment",
    "sports": false,
    "field": "none"
@@ -59,7 +82,8 @@
    "found": "2026-12-05",
    "kind": "method",
    "sports": false,
-   "field": "none"
+   "field": "none",
+   "highlight": "Latent Space 采访了 Artificial Analysis 联合创始人 Micah Hill-Smith 和 George Cameron。双方讨论了 v5 智能指数如何将 60% 的权重分配给私有测试集与隐藏答案评测，并探讨了推理、缓存及基准对工程决策的影响。"
   },
   {
    "key": "youtube:KpqDOP3YoTo",
@@ -78,7 +102,8 @@
    "found": "2026-12-05",
    "kind": "method",
    "sports": false,
-   "field": "none"
+   "field": "none",
+   "highlight": "Latent Space 采访了 Anthropic 旗下 AI 服务企业 Ode 的 CTO 兼联合创始人 Eddie Siegel 和软件工程师 Hugh Wimberly。双方探讨了 Anthropic、Blackstone 等投资 1.5 亿美元支持该服务的背景，以及如何让 AI 在企业内部发挥实际效用。"
   },
   {
    "key": "youtube:hC2sJn6OoC8",
@@ -99,7 +124,8 @@
    "via": "person",
    "kind": "judgment",
    "sports": false,
-   "field": "none"
+   "field": "none",
+   "highlight": "The Young Turks 报道了参议院银行委员会对 Nvidia CEO Jensen Huang 的严厉质询。参议员 Elizabeth Warren、Katie Britt 和 John Kennedy 就其言论、傲慢态度及与涉嫌间谍的 Alice Huang 的私情提出了质疑。"
   },
   {
    "key": "youtube:ml0IsJkoBsw",
@@ -292,7 +318,8 @@
    "via": "person",
    "kind": "judgment",
    "sports": false,
-   "field": "none"
+   "field": "none",
+   "highlight": "TIME 直播了 Nvidia CEO Jensen Huang 在参议院银行委员会的公开听证会。他在会上就与疑似中国间谍的恋情所引发的国家安全风险问题回答了质询。"
   },
   {
    "key": "youtube:jx2kUDhxWMI",
@@ -313,7 +340,8 @@
    "via": "person",
    "kind": "product",
    "sports": false,
-   "field": "none"
+   "field": "none",
+   "highlight": "Benzinga 报道了 Tesla 2026 年股东大会，Elon Musk 及董事会成员连任并获批 2025 年高管薪酬。Musk 透露了 FSD、Robotaxi 的落地进展以及 Optimus 机器人的最新时间规划。"
   },
   {
    "key": "youtube:wjMBtadyJFQ",
@@ -4632,6 +4660,29 @@
    "highlight": "No Priors节目邀请了OpenEvidence创始人Daniel Nadler，讨论了该公司如何解决医疗领域的语义搜索问题，在短短18个月内被40%的美国医生采用。他们探讨了将医生视为消费者的策略以及技术将如何重塑医学和医学教育。"
   },
   {
+   "key": "youtube:cWxmDz6ReLU",
+   "url": "https://www.youtube.com/watch?v=cWxmDz6ReLU",
+   "title": "Warren Buffett: Was fast alle an seinem Erfolg missverstehen",
+   "channel": "Prof. Dr. Christian Rieck",
+   "channelId": "UCSExr_QUT6h-4sGW5hGjrCA",
+   "published": "2026-12-05",
+   "summary": "Der erfolgreichste Investor aller Zeiten ist im Alter von 96 Jahren gestorben. Hier geht es um 10 Dinge aus seinem Leben, die oft falsch verstanden werden, und durch die wir viel über die Wirtschaft und über unser eigene…",
+   "tab": "people",
+   "person": "Warren Buffett",
+   "tags": [
+    "人物访谈",
+    "Warren Buffett"
+   ],
+   "minutes": 46,
+   "found": "2026-12-06",
+   "via": "people",
+   "highlight": "Prof. Dr. Christian Rieck 探讨了 Warren Buffett 的生平与投资理念。视频分析了保险浮存金等常被误解的资本结构如何支撑其长期成功，并回顾了 Charlie Munger 的战略影响。",
+   "kind": "method",
+   "sports": false,
+   "firsthand": true,
+   "field": "none"
+  },
+  {
    "key": "youtube:XWsbl4Ho6Sk",
    "url": "https://www.youtube.com/watch?v=XWsbl4Ho6Sk",
    "title": "Warren Buffett: The TRUTH About Black Slavery",
@@ -4648,6 +4699,29 @@
    "minutes": 22,
    "found": "2026-12-05",
    "via": "people",
+   "kind": "judgment",
+   "sports": false,
+   "firsthand": true,
+   "field": "none",
+   "highlight": "AllThingsAfro 回顾了 Warren Buffett 在 2020 年和 2025 年股东大会等场合关于奴隶制与种族平等的公开言论。讨论涵盖了其观点来源、卵巢彩票理论以及对伯克希尔·哈撒韦记录的批评。"
+  },
+  {
+   "key": "bilibili:BV1gak1zTEUi",
+   "url": "https://www.bilibili.com/video/BV1gak1zTEUi",
+   "title": "【大师讲堂】巴菲特2026 CNBC完整专访｜伯克希尔交棒后的最后投资忠告｜Warren Buffett｜中英双语 2026",
+   "channel": "名校课程-顶级中配",
+   "published": "2026-12-04",
+   "summary": "CNBC 2026 伯克希尔·哈撒韦股东大会重磅完整专访：沃伦·巴菲特（Warren Buffett）谈交棒后的伯克希尔未来、AI 浪潮、资本配置与普通投资者的长期护城河｜油管百万播放｜P1 中文配音 + P2 英文原声",
+   "tab": "people",
+   "person": "Warren Buffett",
+   "tags": [
+    "人物访谈",
+    "Warren Buffett"
+   ],
+   "minutes": 45,
+   "found": "2026-12-06",
+   "via": "people",
+   "highlight": "名校课程-顶级中配带来了 CNBC 对 Warren Buffett 在 2026 年伯克希尔·哈撒韦股东大会后的完整专访。内容涵盖交棒后的未来、AI 浪潮、资本配置及长期护城河。",
    "kind": "judgment",
    "sports": false,
    "firsthand": true,
@@ -7986,84 +8060,84 @@
  "people": {
   "王坚": {
    "keywords": "阿里云 城市大脑 院士 之江实验室 阿里巴巴 云栖",
-   "searched": "2026-12-05",
+   "searched": "2026-12-06",
    "backfill": 2,
    "youtube": "ok",
    "bilibili": "ok"
   },
   "徐新": {
    "keywords": "今日资本 投资 京东 美团 网易严选",
-   "searched": "2026-12-05",
+   "searched": "2026-12-06",
    "backfill": 2,
    "youtube": "ok",
    "bilibili": "ok"
   },
   "何超琼": {
    "keywords": "",
-   "searched": "2026-12-05",
+   "searched": "2026-12-06",
    "backfill": 2,
    "youtube": "ok",
    "bilibili": "ok"
   },
   "施一公": {
    "keywords": "",
-   "searched": "2026-12-05",
+   "searched": "2026-12-06",
    "backfill": 2,
    "youtube": "ok",
    "bilibili": "ok"
   },
   "Warren Buffett": {
    "keywords": "",
-   "searched": "2026-12-05",
+   "searched": "2026-12-06",
    "backfill": 2,
    "youtube": "ok",
    "bilibili": "ok"
   },
   "Charlie Munger": {
    "keywords": "",
-   "searched": "2026-12-05",
+   "searched": "2026-12-06",
    "backfill": 2,
    "youtube": "ok",
    "bilibili": "ok"
   },
   "姚明": {
    "keywords": "",
-   "searched": "2026-12-05",
+   "searched": "2026-12-06",
    "backfill": 2,
    "youtube": "ok",
    "bilibili": "ok"
   },
   "邓亚萍": {
    "keywords": "",
-   "searched": "2026-12-05",
+   "searched": "2026-12-06",
    "backfill": 2,
    "youtube": "ok",
    "bilibili": "ok"
   },
   "杨振宁": {
    "keywords": "",
-   "searched": "2026-12-05",
+   "searched": "2026-12-06",
    "backfill": 2,
    "youtube": "ok",
    "bilibili": "ok"
   },
   "奥尼尔": {
    "keywords": "NBA",
-   "searched": "2026-12-05",
+   "searched": "2026-12-06",
    "backfill": 2,
    "youtube": "ok",
    "bilibili": "ok"
   },
   "刘晓庆": {
    "keywords": "",
-   "searched": "2026-12-05",
+   "searched": "2026-12-06",
    "backfill": 2,
    "youtube": "ok",
    "bilibili": "ok"
   },
   "张雪": {
    "keywords": "机车 摩托车",
-   "searched": "2026-12-05",
+   "searched": "2026-12-06",
    "backfill": 2,
    "youtube": "ok",
    "bilibili": "ok"
@@ -8150,14 +8224,15 @@
  "news": [
   {
    "id": "fnbcmu",
-   "lastSeen": "2026-12-05",
+   "lastSeen": "2026-12-06",
    "title": "OpenAI & Elon Musk Officially Reconcile: 96 Days From API Supply Threat To Unveiling The Most Powerful GPT Model",
    "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBBdG02VjZGNE9sV3FJTkVMVVg4ZUY3NmdVeGRCYm9ZNWpHNUNMWGxnLWk4UXZhMnNyVnhobDJOWTl5T1hURGs5RGV1ZDVwN3Q1T3Yw?oc=5",
    "source": "eu.36kr.com",
    "domain": "eu.36kr.com",
    "published": "2026-12-05",
    "outlets": [
-    "eu.36kr.com"
+    "eu.36kr.com",
+    "36Kr"
    ],
    "themes": [],
    "headlines": [
@@ -8170,6 +8245,50 @@
    "summary": "OpenAI与Elon Musk正式和解，从API供应威胁到揭晓最强大的GPT模型历时96天。",
    "meaning": "这不仅是行业巨头的握手言和，也消除了顶级开源与商业闭源路线的一大变数，对通用AI生态有深远影响。",
    "importance": 10
+  },
+  {
+   "id": "1tuqflv",
+   "lastSeen": "2026-12-06",
+   "title": "Jensen Huang’s drubbing in Washington has open-source AI developers on edge",
+   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNcnItV1lkZTN3QWlOcVNjLV9KWGtCM2ZRdm0tbjl6azBScUhqajRHWlZCbGtRaDdQQTZkelFub3c4a05zX3duQUVLLVNUd0NfWjk3MVJSRjVSYzRpOFpzU3V1NmdtdlJFQVdLLThaMWVFUENoUVNEYjNHV3RMSzRYRW4xZ3o4MEpEUGVtc2VQdnBZNEHSAZgBQVVfeXFMT3N1U0xFeGNWT1R3Rm1aMnpERmxyT0tjUnctd19RLURWZm1pcjJPNVlSbVBybS1DQ3lmclBIWVMzRmN6VDVwWDBIcHN3LWxMTXlNSGRCWG00UldtNVk4RlNkMUEzUHdPQ3lKZ01aOU1TbTQ1RGoyZGhVaElIUU10QnVXTDlaSm5qdlVHa0ZOREQyUnB2c2Vab1g?oc=5",
+   "source": "CNBC",
+   "domain": "cnbc.com",
+   "published": "2026-12-05",
+   "outlets": [
+    "CNBC"
+   ],
+   "themes": [],
+   "headlines": [
+    "Jensen Huang’s drubbing in Washington has open-source AI developers on edge"
+   ],
+   "entities": [
+    "Jensen Huang"
+   ],
+   "summary": "Jensen Huang faced criticism in Washington, leaving open-source AI developers on edge.",
+   "meaning": "这反映了开源 AI 发展可能面临的政策和监管风险，值得关注通用 AI 领域的技术生态走向。",
+   "importance": 7
+  },
+  {
+   "id": "19lmc11",
+   "lastSeen": "2026-12-06",
+   "title": "Nvidia Live Updates: House Releases Transcript of Jensen Huang’s Closed-Door Testimony",
+   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBNMkdST0d1ZGhFU0hoeTBzMXA3Qm5yWkdXY2tGS184clFvODJqZC05TTdPMHdjeXNrUWlLQ0hXbG4wWFBncFJlRGpjdVBiM3JLUnRyV0diRHJyUV9TWTV1akZNOERybEdPY0JOejNRUUVGRDZUenFV?oc=5",
+   "source": "The New York Times",
+   "domain": "nytimes.com",
+   "published": "2026-12-05",
+   "outlets": [
+    "The New York Times"
+   ],
+   "themes": [],
+   "headlines": [
+    "Nvidia Live Updates: House Releases Transcript of Jensen Huang’s Closed-Door Testimony"
+   ],
+   "entities": [
+    "Jensen Huang"
+   ],
+   "summary": "The House released the transcript of Jensen Huang’s closed-door testimony.",
+   "meaning": "这为外界提供了了解监管层对 AI 巨头态度的新窗口，有助于评估行业政策走向。",
+   "importance": 6
   },
   {
    "id": "15ywmj0",
@@ -8192,6 +8311,28 @@
    "summary": "Ai Tsunoda Roustant展现了五种语言、三种文化以及一个奥运柔道梦想。",
    "meaning": "这是一则关于奥运选手的个人故事，虽然不直接涉及奥运AI技术，但展现了体育健儿的奋斗历程。",
    "importance": 2
+  },
+  {
+   "id": "cjah3n",
+   "lastSeen": "2026-12-06",
+   "title": "PE Daily: Reindustrialization Meets AI: GCM Grosvenor Backs Blue Yonder’s Real Estate Manufacturing Push",
+   "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQUzZ3SWc3TEN5dE1CN1c3ZC1lRVJvUWo4X2ZOQmdEVDEtbjEwYnFFZ0FtMFRNWFFRSWppM2pTX3VkMUx5NmNGQ2dmMjRkcTJ2ZWJEaUszaEQ5Z2RpanJVRnZlR0RYaWlzZGpOVFI1bjBrVlMyZ2ZtOEVDeEdRUHgzRVJTOHRZWlY5MW1vZXhiaURVeFpmLXpYZXNMcUpfakhkNDZrS2tIS3VZUFRITVhZLUdfUHRTcUV1b0pYQjJIYnRJOFBTX25Qb0hMelVia3BzSXFLX1RFSWFmM3dXN1VvZnFOSQ?oc=5",
+   "source": "WSJ",
+   "domain": "wsj.com",
+   "published": "2026-12-05",
+   "outlets": [
+    "WSJ"
+   ],
+   "themes": [
+    "房产 AI"
+   ],
+   "headlines": [
+    "PE Daily: Reindustrialization Meets AI: GCM Grosvenor Backs Blue Yonder’s Real Estate Manufacturing Push"
+   ],
+   "entities": [],
+   "summary": "GCM Grosvenor backed Blue Yonder’s real estate manufacturing push, where reindustrialization meets AI.",
+   "meaning": "这展示了房产与工业制造领域结合 AI 的最新投融资动向，属于房产 AI 的实际应用探索。",
+   "importance": 6
   },
   {
    "id": "148aul6",
@@ -8264,29 +8405,6 @@
    "summary": "OpenAI在计划IPO之前，要求员工将收入作为“北极星”目标。",
    "meaning": "表明头部AI企业正在从单纯的技术竞争转向商业化落地与盈利压力，预示着AI行业资本化进程加速。",
    "importance": 8
-  },
-  {
-   "id": "rd2fvc",
-   "lastSeen": "2026-12-05",
-   "title": "Anthropic’s Dario Amodei Calls For Legal Waiting Periods Of Successive AI Frontier Models, But Gotchas Abound",
-   "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxONDQxQXZvOWxNc1pmd1VubkdwZ1BvQjVZbWRhWU85cEVWdUZUTEFVQmN3a0pULVk2SFc4QmpjVExKeU14TjhsY0tjMUxTRzRnZ2IzdmhuVy1xaGhwaUdZS0hMMC0zMG14b09vZkxhQ3dMek1hSV8wZTd0alNUU0ZBOXN2WlhTYUxXV2lOSzRfa01FTUVIbHB6bnB5a0lLdEcxc1A1UkNiZnEydDlKNjBaS3NVUDZsbGN5T29oX3d3UjY4aTRBX1pxR2V3Rmd0ZkZrT2RfZXNpRVZaUnZfZjlaRG9pR2NhTFd1ZGF5UHJJSVU?oc=5",
-   "source": "Forbes",
-   "domain": "forbes.com",
-   "published": "2026-12-04",
-   "outlets": [
-    "Forbes"
-   ],
-   "themes": [],
-   "headlines": [
-    "Anthropic’s Dario Amodei Calls For Legal Waiting Periods Of Successive AI Frontier Models, But Gotchas Abound"
-   ],
-   "entities": [
-    "Dario Amodei",
-    "Anthropic"
-   ],
-   "summary": "Anthropic的Dario Amodei呼吁对连续的AI前沿模型实行法律等待期，但其中存在诸多陷阱。",
-   "meaning": "涉及AI安全监管与法律框架的探讨，对未来AI政策和法律AI的发展方向有风向标意义。",
-   "importance": 6
   },
   {
    "id": "syyrms",
@@ -8644,6 +8762,31 @@
    "importance": 7
   },
   {
+   "id": "15p8osc",
+   "lastSeen": "2026-12-06",
+   "title": "FSD入华、与SpaceX合并进展、机器人量产，马斯克在股东大会回应一切",
+   "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBBX19SX1FXdHFHMS1GT3FBeEVaRkllby1kMi1tS0R2UnVZdTRTeVFER18xZjZoOWlMWnA0RGhTVGxZQXN1aklnQ2xhSU0xUQ?oc=5",
+   "source": "36氪",
+   "domain": "m.36kr.com",
+   "published": "2026-12-03",
+   "outlets": [
+    "第一财经",
+    "36氪",
+    "36Kr"
+   ],
+   "themes": [],
+   "headlines": [
+    "特斯拉股东大会上，马斯克只字未提与SpaceX合并事宜",
+    "FSD入华、与SpaceX合并进展、机器人量产，马斯克在股东大会回应一切"
+   ],
+   "entities": [
+    "Elon Musk"
+   ],
+   "summary": "在特斯拉股东大会上，马斯克回应了FSD入华、与SpaceX合并进展以及机器人量产等一切问题（部分报道称其未提合并事宜）。",
+   "meaning": "FSD加速入华等进展直接关系到自动驾驶技术在国内的落地应用与市场竞争格局。",
+   "importance": 8
+  },
+  {
    "id": "1lqhos",
    "lastSeen": "2026-12-03",
    "title": "Meta Says ‘One-Sided Rivalry’ With Apple Is Thawing Amid AI Challenges",
@@ -8714,32 +8857,8 @@
    "importance": 7
   },
   {
-   "id": "15p8osc",
-   "lastSeen": "2026-12-04",
-   "title": "FSD入华、与SpaceX合并进展、机器人量产，马斯克在股东大会回应一切",
-   "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBBX19SX1FXdHFHMS1GT3FBeEVaRkllby1kMi1tS0R2UnVZdTRTeVFER18xZjZoOWlMWnA0RGhTVGxZQXN1aklnQ2xhSU0xUQ?oc=5",
-   "source": "36氪",
-   "domain": "m.36kr.com",
-   "published": "2026-12-03",
-   "outlets": [
-    "第一财经",
-    "36氪"
-   ],
-   "themes": [],
-   "headlines": [
-    "特斯拉股东大会上，马斯克只字未提与SpaceX合并事宜",
-    "FSD入华、与SpaceX合并进展、机器人量产，马斯克在股东大会回应一切"
-   ],
-   "entities": [
-    "Elon Musk"
-   ],
-   "summary": "在特斯拉股东大会上，马斯克回应了FSD入华、与SpaceX合并进展以及机器人量产等一切问题（部分报道称其未提合并事宜）。",
-   "meaning": "FSD加速入华等进展直接关系到自动驾驶技术在国内的落地应用与市场竞争格局。",
-   "importance": 8
-  },
-  {
    "id": "ci6xem",
-   "lastSeen": "2026-12-05",
+   "lastSeen": "2026-12-06",
    "title": "Jeff Dean’s AI Startup Secures Record ¥8 Billion Seed Round with Investments from Hinton, Li Feifei & Yann LeCun",
    "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE85Y01pRGU3R0lyWlNNLUk5b2VhSGJrLXR4U2VLZEdpMmxLa2J4M0FjWHBEZFFpbG15WHEtTnN6S3M1N1lHSEthc0tvMVFjb19RWHpj?oc=5",
    "source": "36氪",
@@ -8756,9 +8875,9 @@
     "Jeff Dean",
     "Yann LeCun"
    ],
-   "summary": "Jeff Dean 的 AI 初创公司获得了创纪录的 80 亿日元种子轮融资，投资方包括 Hinton、李飞飞（Li Feifei）和 Yann LeCun。",
-   "meaning": "顶尖科学家的强强联合与巨额种子轮融资，预示着基础 AI 研究或特定方向将迎来突破，值得密切关注其后续进展。",
-   "importance": 8
+   "summary": "Jeff Dean’s AI startup secured a record ¥8 billion seed round with investments from Hinton, Li Feifei, and Yann LeCun.",
+   "meaning": "AI 顶级大牛联合投资初创企业创下巨额种子轮纪录，是不能错过的通用 AI 领域重大风向标。",
+   "importance": 9
   },
   {
    "id": "ngs752",
@@ -9070,6 +9189,28 @@
    "importance": 4
   },
   {
+   "id": "udxjp1",
+   "lastSeen": "2026-12-06",
+   "title": "机器人比量产，何小鹏想拿利润“超车”马斯克？",
+   "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBfajRUVm1zTHh4NE5Pd05HcFA3eVo1N1pIdjM3OFZmUzhZQjFrRGxGVkhXTHQ2cUh6QU9OZS1lSTUzTTNOQlA3NWFNanVUUQ?oc=5",
+   "source": "36Kr",
+   "domain": "m.36kr.com",
+   "published": "2026-12-03",
+   "outlets": [
+    "36Kr"
+   ],
+   "themes": [],
+   "headlines": [
+    "机器人比量产，何小鹏想拿利润“超车”马斯克？"
+   ],
+   "entities": [
+    "Elon Musk"
+   ],
+   "summary": "何小鹏在机器人量产上发力，试图通过利润实现对马斯克的超车。",
+   "meaning": "这体现了中国智能硬件与机器人领域的最新竞争态势，展现了中国企业在 AI 落地上的野心。",
+   "importance": 5
+  },
+  {
    "id": "xrt733",
    "lastSeen": "2026-12-03",
    "title": "AI legal startup Manifest buys a boutique law firm, launching what could be a bigger roll-up trend",
@@ -9135,6 +9276,38 @@
    "summary": "律所正将律师工时作为展示其AI承诺的新货币。这表明法律行业正在通过具体指标来衡量和推进AI落地。",
    "meaning": "法律AI在实务界的应用正在从概念走向深度考核，对关注法律AI垂直领域的读者很有价值。",
    "importance": 6
+  },
+  {
+   "id": "ci6xem",
+   "lastSeen": "2026-12-06",
+   "title": "Ex-Google chief scientist Jeff Dean's AI startup Discovery Loop raises $1.2 billion in seed round",
+   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPc2ZGZ3B2LWY0M3RSVTU2aUVzVmV0OE9wMXV2dnpnMkRKMXpSal9vLUxLMVBvSHJQQVJPNnJfYWJSY05LY0JtOHB1NGxwUVlFd1dzZjE3Q1Ytcmx1cnlXaW9ST0h3N1BvaklJUEFjS2pQRTZXVHZiQXplMU9ieG5HR01MNUhvVWlFNGtHZUhwQzVhZnA3d0E3YW9zMHlrT2tGWTdZODRLUHdSTkM4TFhZNDVIa0lrcHJDcE1FMGdUQkY2X3c3X3c?oc=5",
+   "source": "Reuters",
+   "domain": "reuters.com",
+   "published": "2026-12-02",
+   "outlets": [
+    "36氪",
+    "Bloomberg.com",
+    "TechCrunch",
+    "Reuters",
+    "Quartz",
+    "Axios"
+   ],
+   "themes": [],
+   "headlines": [
+    "Jeff Dean’s AI Startup Secures Record ¥8 Billion Seed Round with Investments from Hinton, Li Feifei & Yann LeCun",
+    "Ex-Google AI Scientist Jeff Dean Raises $1.2 Billion for Startup",
+    "Jeff Dean’s new startup Discovery Loop raises whopping $1.2B seed",
+    "Ex-Google chief scientist Jeff Dean's AI startup Discovery Loop raises $1.2 billion in seed round",
+    "Former Google AI chief's startup Discovery Loop raised $1.2 billion",
+    "Discovery Loop, founded by ex-Google AI researchers, raises $1.2 billion"
+   ],
+   "entities": [
+    "Jeff Dean"
+   ],
+   "summary": "Jeff Dean 的 AI 初创公司获得了创纪录的 80 亿日元种子轮融资，投资方包括 Hinton、李飞飞（Li Feifei）和 Yann LeCun。",
+   "meaning": "顶尖科学家的强强联合与巨额种子轮融资，预示着基础 AI 研究或特定方向将迎来突破，值得密切关注其后续进展。",
+   "importance": 8
   },
   {
    "id": "ci6xem",
@@ -10445,6 +10618,31 @@
    "importance": 8
   },
   {
+   "id": "rd2fvc",
+   "lastSeen": "2026-12-06",
+   "title": "Anthropic’s Dario Amodei Calls For Legal Waiting Periods Of Successive AI Frontier Models, But Gotchas Abound",
+   "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxONDQxQXZvOWxNc1pmd1VubkdwZ1BvQjVZbWRhWU85cEVWdUZUTEFVQmN3a0pULVk2SFc4QmpjVExKeU14TjhsY0tjMUxTRzRnZ2IzdmhuVy1xaGhwaUdZS0hMMC0zMG14b09vZkxhQ3dMek1hSV8wZTd0alNUU0ZBOXN2WlhTYUxXV2lOSzRfa01FTUVIbHB6bnB5a0lLdEcxc1A1UkNiZnEydDlKNjBaS3NVUDZsbGN5T29oX3d3UjY4aTRBX1pxR2V3Rmd0ZkZrT2RfZXNpRVZaUnZfZjlaRG9pR2NhTFd1ZGF5UHJJSVU?oc=5",
+   "source": "Forbes",
+   "domain": "forbes.com",
+   "published": "2026-11-30",
+   "outlets": [
+    "Forbes",
+    "qz.com"
+   ],
+   "themes": [],
+   "headlines": [
+    "Anthropic’s Dario Amodei Calls For Legal Waiting Periods Of Successive AI Frontier Models, But Gotchas Abound",
+    "Anthropic CEO Dario Amodei says company paused release of new AI models"
+   ],
+   "entities": [
+    "Dario Amodei",
+    "Anthropic"
+   ],
+   "summary": "Anthropic的Dario Amodei呼吁对连续的AI前沿模型实行法律等待期，但其中存在诸多陷阱。",
+   "meaning": "涉及AI安全监管与法律框架的探讨，对未来AI政策和法律AI的发展方向有风向标意义。",
+   "importance": 6
+  },
+  {
    "id": "sgaqaa",
    "lastSeen": "2026-12-02",
    "title": "Anthropic delays its next AI model as Amodei calls for laws to slow the frontier",
@@ -11336,123 +11534,25 @@
    "summary": "科技巨头集体下注AI制药，研发从工具外挂奔赴临床大考。",
    "meaning": "这标志着医疗AI正在从早期的算法探索加速迈向真实的临床与药物研发落地阶段，高度契合医疗AI的核心方向。",
    "importance": 9
-  },
-  {
-   "id": "qx5xt7",
-   "lastSeen": "2026-12-02",
-   "title": "Andrej Karpathy Builds American Version of *Civilization* Using Claude – Netizens Transform It Into Viral Global Relay Game",
-   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE51YThkT3ppenA2cFE4R1pzSW1SdVYtdFM4SDdKNmgwNUY5VnVVTU80YnNiQnppLTNudHA0d2xwbWpod2V5TjZKNjJjWGRhX3NxdGZN?oc=5",
-   "source": "eu.36kr.com",
-   "domain": "eu.36kr.com",
-   "published": "2026-11-28",
-   "outlets": [
-    "eu.36kr.com",
-    "36Kr",
-    "36氪"
-   ],
-   "themes": [],
-   "headlines": [
-    "Andrej Karpathy Builds American Version of *Civilization* Using Claude – Netizens Transform It Into Viral Global Relay Game"
-   ],
-   "entities": [
-    "Andrej Karpathy",
-    "Anthropic"
-   ],
-   "summary": "Andrej Karpathy 使用 Claude 制作了美国版的《文明》，网友将其接力转变为病毒式的全球 relay 游戏。",
-   "meaning": "这展示了大模型在游戏开发和创意互动上的新玩法，属于不可错过的通用 AI 大事。",
-   "importance": 7
-  },
-  {
-   "id": "1o26v9o",
-   "lastSeen": "2026-12-01",
-   "title": "OpenAI counter-sues Apple over alleged theft of trade secrets",
-   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1ZMTRnUnFSMXZRRkxSclFrOHFnU3dtN3JETUpjbnBYNGF1WU1tMDhqdFQzemRIQUxKTmxlZjdkOXpGNHFIV3hmX211M2tpQnY5NXBnUVlxSWxIR0k?oc=5",
-   "source": "BBC",
-   "domain": "bbc.com",
-   "published": "2026-11-28",
-   "outlets": [
-    "BBC"
-   ],
-   "themes": [],
-   "headlines": [
-    "OpenAI counter-sues Apple over alleged theft of trade secrets"
-   ],
-   "entities": [
-    "OpenAI",
-    "Apple ML Research"
-   ],
-   "summary": "OpenAI counter-sues Apple over alleged theft of trade secrets. Both companies are involved in this legal battle.",
-   "meaning": "这涉及科技巨头之间的法律诉讼与商业机密保护，对于关注通用AI生态竞争的读者来说是一个重要动向。",
-   "importance": 6
-  },
-  {
-   "id": "evb3dv",
-   "lastSeen": "2026-11-29",
-   "title": "Inside Anthropic's culture clash: True believers, Effective Altruists, and IPO hopefuls",
-   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQRHNYTXk4QzVCRDlfdDg1Y2dRSTlRa0hqNjNOejh2a0xCdHNkYTI1M1JHbXlWREZqM0MydmZHNEdPSHBBOC1RSFljUjR3NklJbktlZUdPYXVVUE5rdm5wQTJZTExFbE9Yc0FiZ2oyaGtmcDR2Y1pVTGJKQU1rTXdmTlJrRHRMRmJaUFVrTEdPOC0?oc=5",
-   "source": "Fortune",
-   "domain": "fortune.com",
-   "published": "2026-11-28",
-   "outlets": [
-    "Fortune"
-   ],
-   "themes": [],
-   "headlines": [
-    "Inside Anthropic's culture clash: True believers, Effective Altruists, and IPO hopefuls"
-   ],
-   "entities": [
-    "Anthropic"
-   ],
-   "summary": "Anthropic 内部面临文化冲突，涉及真正信徒、有效 altruists 和 IPO 期望者。",
-   "meaning": "反映了头部 AI 公司在快速商业化过程中的组织挑战，帮助理解行业格局。",
-   "importance": 4
-  },
-  {
-   "id": "yyf1v6",
-   "lastSeen": "2026-12-02",
-   "title": "Jensen Huang faces Congress after Trump ‘made the deal’ to restore him. Nvidia gave $25 million to his ballroom",
-   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNTkR1dnRpNGRiclh6WTBwclVsa1BvX1VyTk42UW5odE54dEk3RzVoeDZrT2dRZXBEZUFEOGNrMG9MU2dlRy1TN2lTekdhVTBjT0JKOE1IcWE3OHJQRjlzMUlZNXg1Z2plWHpIUEcxTXVFZmU5WHNsaHFfWjZRbDZXdjJsT2pUUQ?oc=5",
-   "source": "Fortune",
-   "domain": "fortune.com",
-   "published": "2026-11-28",
-   "outlets": [
-    "Fortune"
-   ],
-   "themes": [],
-   "headlines": [
-    "Jensen Huang faces Congress after Trump ‘made the deal’ to restore him. Nvidia gave $25 million to his ballroom"
-   ],
-   "entities": [
-    "Jensen Huang"
-   ],
-   "summary": "在特朗普达成交易恢复其地位后，Jensen Huang将面临国会质询，此前Nvidia曾向其宴会厅捐赠2500万美元。",
-   "meaning": "这是一件涉及政商关系与芯片巨头掌门人的通用AI大事件，有助于了解AI产业背后的宏观政策环境。",
-   "importance": 6
-  },
-  {
-   "id": "16pkcpf",
-   "lastSeen": "2026-12-02",
-   "title": "Jensen Huang is back, but his departure exposed something about the AI trade",
-   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQNzhKY3dFczJKU3dpZHZ4Xy1BVGwyS2lDSkRQQ09CYm9LUVNGRFdxVUZNYUZWMXhKQS1xME5hLTV0N1dFaEF1eXdTVDg4Y0lnM2dzdXlHU0h3OS13YnlVT1JWQWJ5VnpfU1Fucmt3aVVWTF9EakExRWw2cC1aX1d0RmhjNXd1YThkMGQ2TzQ0UGo2Ync4U0N4Qmx3?oc=5",
-   "source": "Fortune",
-   "domain": "fortune.com",
-   "published": "2026-11-28",
-   "outlets": [
-    "Fortune"
-   ],
-   "themes": [],
-   "headlines": [
-    "Jensen Huang is back, but his departure exposed something about the AI trade"
-   ],
-   "entities": [
-    "Jensen Huang"
-   ],
-   "summary": "Jensen Huang的回归虽然引发关注，但其此前短暂的离职也暴露了AI相关股票交易的一些潜在问题。",
-   "meaning": "这反映了资本市场对头部AI企业及核心人物的敏感度，属于不可错过的通用AI大事件。",
-   "importance": 5
   }
  ],
  "digests": [
+  {
+   "date": "2026-12-06",
+   "ids": [
+    "2p9s72",
+    "rd2fvc",
+    "1o0ih1q",
+    "18f2kn0",
+    "1tuqflv",
+    "cjah3n",
+    "15ywmj0",
+    "uzrkun",
+    "cydmlp"
+   ],
+   "scanned": 160,
+   "events": 119
+  },
   {
    "date": "2026-12-05",
    "ids": [
@@ -11532,29 +11632,13 @@
    ],
    "scanned": 126,
    "events": 93
-  },
-  {
-   "date": "2026-11-29",
-   "ids": [
-    "qx5xt7",
-    "ykcjmp",
-    "4hjy7",
-    "1og6uf0",
-    "1c80tmc",
-    "evb3dv",
-    "pwa9kw",
-    "ms0v82",
-    "jmf7z2"
-   ],
-   "scanned": 112,
-   "events": 79
   }
  ],
  "weekly": [
-  "ci6xem",
-  "148aul6",
   "fnbcmu",
+  "148aul6",
   "3bfrgp",
-  "13kftpm"
+  "15p8osc",
+  "ci6xem"
  ]
 }

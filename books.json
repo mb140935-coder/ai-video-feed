@@ -1,14 +1,14 @@
 {
-  "updated": "2026-11-28T02:56:27.167Z",
+  "updated": "2026-12-12T11:58:14.978Z",
   "books": {
     "book:第一性原理, first principles": {
       "title": "第一性原理, first principles",
       "audio": [],
       "explain": [],
-      "judged": false,
+      "judged": true,
       "status": "none",
-      "searched": "2026-11-28",
-      "checked": "2026-11-28"
+      "searched": "2026-12-12",
+      "checked": "2026-12-12"
     }
   }
 }

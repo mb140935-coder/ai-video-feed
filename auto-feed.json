@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T11:53:18.966Z",
+ "updated": "2026-12-13T09:42:02.414Z",
  "items": [
   {
    "key": "youtube:K-7ml6dpVJo",
@@ -20,6 +20,24 @@
    "kind": "method",
    "sports": false,
    "field": "none"
+  },
+  {
+   "key": "youtube:RiW8TbUV6rE",
+   "url": "https://www.youtube.com/watch?v=RiW8TbUV6rE",
+   "title": "Watching Elon Musk's AI Slop Odyssey Livestream w/ Q&A",
+   "channel": "TREY the Explainer",
+   "channelId": "UCOuWeOkMrq84u5LY6apWQ8Q",
+   "published": "2026-12-12",
+   "summary": "",
+   "about": "Elon Musk：xAI / Tesla。",
+   "tab": "appearances",
+   "tags": [
+    "人物新视频",
+    "Elon Musk"
+   ],
+   "minutes": 167,
+   "found": "2026-12-13",
+   "via": "person"
   },
   {
    "key": "bilibili:BV1UjCEzxETh",
@@ -108,6 +126,42 @@
    "field": "none"
   },
   {
+   "key": "youtube:wDsi61RenfM",
+   "url": "https://www.youtube.com/watch?v=wDsi61RenfM",
+   "title": "Jensen Huang Congress Hearing Live | NVIDIA CEO Under Investigation; Grilled by U.S. Congress | N18G",
+   "channel": "CNN-News18",
+   "channelId": "UCef1-8eOpJgud7szVPlZQAQ",
+   "published": "2026-12-11",
+   "summary": "Nvidia CEO Jensen Huang is facing fresh criticism from US lawmakers after another closed-door congressional grilling over ...",
+   "about": "Jensen Huang：黄仁勋 · NVIDIA CEO。",
+   "tab": "appearances",
+   "tags": [
+    "人物新视频",
+    "Jensen Huang"
+   ],
+   "minutes": 209,
+   "found": "2026-12-13",
+   "via": "person"
+  },
+  {
+   "key": "youtube:E78CTr-wzyY",
+   "url": "https://www.youtube.com/watch?v=E78CTr-wzyY",
+   "title": "CEO Nvidia Jensen Huang cúi đầu xin lỗi: Nghị sĩ Mỹ gọi bê bối là “một thảm họa”",
+   "channel": "VTC NEWS",
+   "channelId": "UC68VHcQS5x-WNFmf5cAFtgg",
+   "published": "2026-12-11",
+   "summary": "VTC News | CEO Nvidia Jensen Huang đã xin lỗi và cam kết cải tổ trong phiên điều trần kín tại Ủy ban Tình báo Hạ viện Mỹ hôm ...",
+   "about": "Jensen Huang：黄仁勋 · NVIDIA CEO。",
+   "tab": "appearances",
+   "tags": [
+    "人物新视频",
+    "Jensen Huang"
+   ],
+   "minutes": 32,
+   "found": "2026-12-13",
+   "via": "person"
+  },
+  {
    "key": "youtube:NDv2pe5dN9w",
    "url": "https://www.youtube.com/watch?v=NDv2pe5dN9w",
    "title": "How Devin Hit $1.3B in 2 Years: Cognition CEO Scott Wu on Agentic AI",
@@ -190,6 +244,24 @@
    "kind": "judgment",
    "sports": false,
    "field": "none"
+  },
+  {
+   "key": "youtube:VrT-0uCFpWE",
+   "url": "https://www.youtube.com/watch?v=VrT-0uCFpWE",
+   "title": "Elon Musk让Dell CEO彻底沉默了...",
+   "channel": "霍比特小灰",
+   "channelId": "UCq_uARg8CRY2YeV2loQ7O_A",
+   "published": "2026-12-10",
+   "summary": "",
+   "about": "Elon Musk：xAI / Tesla。",
+   "tab": "appearances",
+   "tags": [
+    "人物新视频",
+    "Elon Musk"
+   ],
+   "minutes": 29,
+   "found": "2026-12-13",
+   "via": "person"
   },
   {
    "key": "youtube:dZ47mLPSqGY",
@@ -5346,27 +5418,22 @@
    "highlight": "No Priors节目邀请了OpenEvidence创始人Daniel Nadler，讨论了该公司如何解决医疗领域的语义搜索问题，在短短18个月内被40%的美国医生采用。他们探讨了将医生视为消费者的策略以及技术将如何重塑医学和医学教育。"
   },
   {
-   "key": "youtube:Fe4A-NKtZ0k",
-   "url": "https://www.youtube.com/watch?v=Fe4A-NKtZ0k",
-   "title": "梅毅走进澳门：对话何超琼，游览美高梅博物馆，你以为澳门只有娱乐？从林则徐到汤显祖，这座城到底藏了多少历史？",
-   "channel": "时代回音",
-   "channelId": "UCVP5IC7Yt8QtJsPIm0E6Nrw",
-   "published": "2026-12-11",
-   "summary": "澳门，真的只有娱乐业吗？这期我们从“蓝色飘带”海上丝路展聊到莲峰庙林则徐巡澳，从一块阿婆石聊到沈志亮事件，从汤显祖《牡丹亭》里的澳门聊到“英国汤显祖”的文化自信，还有非遗舞狮如何从澳门走向全球，在葡萄牙吃不到的葡国鸡，澳门殖民史其实比香港还晚......总而言之，澳门不是文化荒漠，它是中西文明的超级联络人。",
+   "key": "youtube:GWleY5Y4obk",
+   "url": "https://www.youtube.com/watch?v=GWleY5Y4obk",
+   "title": "Charlie Munger: How a Lawyer Changed Warren Buffett’s Mind",
+   "channel": "Gilt Trip",
+   "channelId": "UCQoG-LuRjLNYBD4mpsoICkA",
+   "published": "2026-12-12",
+   "summary": "Charlie Munger changed how Warren Buffett invests. So how did a Los Angeles lawyer talk the world's most famous investor out of his own rules?",
    "tab": "people",
-   "person": "何超琼",
+   "person": "Charlie Munger",
    "tags": [
     "人物访谈",
-    "何超琼"
+    "Charlie Munger"
    ],
-   "minutes": 61,
-   "found": "2026-12-12",
-   "via": "people",
-   "highlight": "梅毅走进澳门对话何超琼，游览美高梅博物馆并探讨澳门的历史文化变迁。节目通过多位嘉宾的访谈与户外对谈，梳理了澳门在中西文明交流中的角色与历史脉络。",
-   "kind": "judgment",
-   "sports": false,
-   "firsthand": true,
-   "field": "none"
+   "minutes": 19,
+   "found": "2026-12-13",
+   "via": "people"
   },
   {
    "key": "youtube:Fw-0pTNyVqQ",
@@ -5390,6 +5457,24 @@
    "sports": false,
    "firsthand": true,
    "field": "none"
+  },
+  {
+   "key": "youtube:Fe4A-NKtZ0k",
+   "url": "https://www.youtube.com/watch?v=Fe4A-NKtZ0k",
+   "title": "梅毅走进澳门：对话何超琼，游览美高梅博物馆，你以为澳门只有娱乐？从林则徐到汤显祖，这座城到底藏了多少历史？",
+   "channel": "时代回音",
+   "channelId": "UCVP5IC7Yt8QtJsPIm0E6Nrw",
+   "published": "2026-12-11",
+   "summary": "澳门，真的只有娱乐业吗？这期我们从“蓝色飘带”海上丝路展聊到莲峰庙林则徐巡澳，从一块阿婆石聊到沈志亮事件，从汤显祖《牡丹亭》里的澳门聊到“英国汤显祖”的文化自信，还有非遗舞狮如何从澳门走向全球，在葡萄牙吃不到的葡国鸡，澳门殖民史其实比香港还晚......总而言之，澳门不是文化荒漠，它是中西文明的超级联络人。",
+   "tab": "people",
+   "person": "何超琼",
+   "tags": [
+    "人物访谈",
+    "何超琼"
+   ],
+   "minutes": 61,
+   "found": "2026-12-13",
+   "via": "people"
   },
   {
    "key": "bilibili:BV16UknzEEHA",
@@ -8837,84 +8922,84 @@
  "people": {
   "王坚": {
    "keywords": "阿里云 城市大脑 院士 之江实验室 阿里巴巴 云栖",
-   "searched": "2026-12-12",
+   "searched": "2026-12-13",
    "backfill": 2,
    "youtube": "ok",
    "bilibili": "ok"
   },
   "徐新": {
    "keywords": "今日资本 投资 京东 美团 网易严选",
-   "searched": "2026-12-12",
+   "searched": "2026-12-13",
    "backfill": 2,
    "youtube": "ok",
    "bilibili": "ok"
   },
   "何超琼": {
    "keywords": "",
-   "searched": "2026-12-12",
+   "searched": "2026-12-13",
    "backfill": 2,
    "youtube": "ok",
    "bilibili": "ok"
   },
   "施一公": {
    "keywords": "",
-   "searched": "2026-12-12",
+   "searched": "2026-12-13",
    "backfill": 2,
    "youtube": "ok",
    "bilibili": "ok"
   },
   "Warren Buffett": {
    "keywords": "",
-   "searched": "2026-12-12",
+   "searched": "2026-12-13",
    "backfill": 2,
    "youtube": "ok",
    "bilibili": "ok"
   },
   "Charlie Munger": {
    "keywords": "",
-   "searched": "2026-12-12",
+   "searched": "2026-12-13",
    "backfill": 2,
    "youtube": "ok",
    "bilibili": "ok"
   },
   "姚明": {
    "keywords": "",
-   "searched": "2026-12-12",
+   "searched": "2026-12-13",
    "backfill": 2,
    "youtube": "ok",
    "bilibili": "ok"
   },
   "邓亚萍": {
    "keywords": "",
-   "searched": "2026-12-12",
+   "searched": "2026-12-13",
    "backfill": 2,
    "youtube": "ok",
    "bilibili": "ok"
   },
   "杨振宁": {
    "keywords": "",
-   "searched": "2026-12-12",
+   "searched": "2026-12-13",
    "backfill": 2,
    "youtube": "ok",
    "bilibili": "ok"
   },
   "奥尼尔": {
    "keywords": "NBA",
-   "searched": "2026-12-12",
+   "searched": "2026-12-13",
    "backfill": 2,
    "youtube": "ok",
    "bilibili": "ok"
   },
   "刘晓庆": {
    "keywords": "",
-   "searched": "2026-12-12",
+   "searched": "2026-12-13",
    "backfill": 2,
    "youtube": "ok",
    "bilibili": "ok"
   },
   "张雪": {
    "keywords": "机车 摩托车",
-   "searched": "2026-12-12",
+   "searched": "2026-12-13",
    "backfill": 2,
    "youtube": "ok",
    "bilibili": "ok"
@@ -9008,26 +9093,69 @@
  "watchAdded": [],
  "news": [
   {
-   "id": "gmeisc",
-   "lastSeen": "2026-12-12",
-   "title": "OpenAI unveils GPT-6.3 Astra as it seeks to keep pace with Anthropic",
-   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQQ0l3WVFGajh6ZTVmYzdkd19Mcy1jVDg3ZXJVMUtuSjNBRm9YM01Pd0tOaW85YXkxNTlIaGtELVZ3c1dJVTlqZ296Q1NHWEFGTXhjV0E3SEFqTENiQm5nM2VVZ1VFV3J0U1daZEhVWS1xMkgyWGpEX1AtNXdnZjdqNEFtTHJvRjI5LXJ3QndKYzh2Rk80NXNfMUExd0hDUEtHd1U5azBTeFlJdw?oc=5",
-   "source": "Reuters",
-   "domain": "reuters.com",
+   "id": "jaw95u",
+   "lastSeen": "2026-12-13",
+   "title": "Billionaire AI mogul Dario Amodei says he talks to his horse when making big decisions — ‘you can just...ask them what they think and read the expression on their face",
+   "url": "https://news.google.com/rss/articles/CBMizgJBVV95cUxOQ1ZFbHY1dGhuRDJnd2M0c2ZZQ2NDOXJBM253LXRWNjMtNmpVeDlPR0ctMUQ0MVJoQTFsMUJab0liMlJpVk5XSzlTeFNfNUdwcTNEcnBaMUJjVGVHRmZqb3Q4TXRUWlhZUkltZk9VUHNVZl9wczBfb2cwaGNMRHlPdjZlMVBRY05peGNlZ2FWWDIyUHh4a0QycVhQR005VXF1cHJKbmZVY1JtalVCSTF3MVI4c3dQeDVTWlpZcHg3TFJGaTNNamctLUZ2MldVcU1MYTlEQXZwRDd2SVNWX3Z4NGdJYTZxYmkwazQ2a1pVZGNZNkVETXhQZDdfaktfa1NQdnc0UHZQbnNkS3diM2pOTFQybFZhS2lIS3dkUWtmTmJWV1AtZ0xxY3N6TlpzYUNWbXdYSXktWmtJa1RTX2NaNjd6Y3JVOFVXWF9hcHVn?oc=5",
+   "source": "Tom's Hardware",
+   "domain": "tomshardware.com",
    "published": "2026-12-12",
    "outlets": [
-    "Reuters"
+    "Tom's Hardware"
    ],
    "themes": [],
    "headlines": [
-    "OpenAI unveils GPT-6.3 Astra as it seeks to keep pace with Anthropic"
+    "Billionaire AI mogul Dario Amodei says he talks to his horse when making big decisions — ‘you can just...ask them what they think and read the expression on their face"
    ],
    "entities": [
-    "OpenAI",
-    "Anthropic"
+    "Dario Amodei"
    ],
-   "summary": "OpenAI unveiled GPT-6.3 Astra in an effort to keep pace with Anthropic.",
-   "meaning": "This highlights the intense competition in the foundational AI space, which drives rapid advancements that eventually trickle down to general and industry applications.",
+   "summary": "Billionaire AI mogul Dario Amodei shared that he talks to his horse when making big decisions to read its expression. This offers a rare personal glimpse into the mindset of a top industry leader.",
+   "meaning": "While more of a personal anecdote than a direct tech breakthrough, understanding the quirky habits of leading AI figures provides context on the culture at the top of major labs.",
+   "importance": 3
+  },
+  {
+   "id": "1ehsncw",
+   "lastSeen": "2026-12-13",
+   "title": "OpenAI Just Released a Bunch of New Math Solutions",
+   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFA5VjdoRDFfSk5DV01pTF9CaDQzSW5iV2JJS1FtZHVMTlNTdGViVHdxRUZ2MEJSSnlZN051am8tMTNNQWdVUi1hNXRrRS1IZkVLdXV1ZmNKT0h4eU90aWVaSG1qTXdhaTFmSUd6b0ZTLUtFOGZp?oc=5",
+   "source": "Business Insider",
+   "domain": "businessinsider.com",
+   "published": "2026-12-12",
+   "outlets": [
+    "Business Insider"
+   ],
+   "themes": [],
+   "headlines": [
+    "OpenAI Just Released a Bunch of New Math Solutions"
+   ],
+   "entities": [
+    "OpenAI"
+   ],
+   "summary": "OpenAI has released a new batch of math solutions. This expands the reasoning capabilities of their models.",
+   "meaning": "Improved math and reasoning capabilities form the foundation for more advanced AI assistants, which eventually trickle down into general productivity and specialized tooling.",
+   "importance": 6
+  },
+  {
+   "id": "6wm49l",
+   "lastSeen": "2026-12-13",
+   "title": "NYC’s “housefishing” crackdown turns up scrutiny on AI in real estate",
+   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPV3F2TUJWLWM1Qzdjc3J6Zy16emRpVDN0RFc5X0YwNV9na001SzdBa1FVSklZbnhDa2I0emg3R05FWFFKUTY5cnQ5aXFSaWZlTkZ2eU1vODBzQmRuZ09ydHRYYTdRSVVqaXdaNUJjNjc3cC1pTU5rUkJCc1ktcS1GWXgxeDFCTjZXQjhMaTJLa2tNVUE?oc=5",
+   "source": "The Real Deal",
+   "domain": "therealdeal.com",
+   "published": "2026-12-12",
+   "outlets": [
+    "The Real Deal"
+   ],
+   "themes": [
+    "房产 AI"
+   ],
+   "headlines": [
+    "NYC’s “housefishing” crackdown turns up scrutiny on AI in real estate"
+   ],
+   "entities": [],
+   "summary": "NYC's housefishing crackdown has led to increased regulatory scrutiny on the use of AI in real estate. Authorities are closely monitoring automated practices in the housing market.",
+   "meaning": "As real estate AI adoption grows, regulatory pushback and compliance challenges are becoming prominent, directly impacting how property tech is deployed.",
    "importance": 7
   },
   {
@@ -9053,6 +9181,31 @@
    ],
    "summary": "Dario Amodei 的言论引发了硅谷的反弹，他指出 Jensen Huang 和 Mark Zuckerberg 不理解 AI。他在 AI 行业争议中选择拥抱争议。",
    "meaning": "这反映了硅谷顶尖 AI 领袖之间在 AI 发展路线和认知上的深层路线分歧，值得关注通用 AI 行业的大格局变化。",
+   "importance": 7
+  },
+  {
+   "id": "gmeisc",
+   "lastSeen": "2026-12-13",
+   "title": "OpenAI unveils GPT-6.3 Astra as it seeks to keep pace with Anthropic",
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQQ0l3WVFGajh6ZTVmYzdkd19Mcy1jVDg3ZXJVMUtuSjNBRm9YM01Pd0tOaW85YXkxNTlIaGtELVZ3c1dJVTlqZ296Q1NHWEFGTXhjV0E3SEFqTENiQm5nM2VVZ1VFV3J0U1daZEhVWS1xMkgyWGpEX1AtNXdnZjdqNEFtTHJvRjI5LXJ3QndKYzh2Rk80NXNfMUExd0hDUEtHd1U5azBTeFlJdw?oc=5",
+   "source": "Reuters",
+   "domain": "reuters.com",
+   "published": "2026-12-11",
+   "outlets": [
+    "Reuters",
+    "Fortune"
+   ],
+   "themes": [],
+   "headlines": [
+    "OpenAI unveils GPT-6.3 Astra as it seeks to keep pace with Anthropic",
+    "OpenAI launches new flagship model GPT-6.3 Astra"
+   ],
+   "entities": [
+    "OpenAI",
+    "Anthropic"
+   ],
+   "summary": "OpenAI unveiled GPT-6.3 Astra in an effort to keep pace with Anthropic.",
+   "meaning": "This highlights the intense competition in the foundational AI space, which drives rapid advancements that eventually trickle down to general and industry applications.",
    "importance": 7
   },
   {
@@ -9106,6 +9259,30 @@
    "importance": 8
   },
   {
+   "id": "1le8kla",
+   "lastSeen": "2026-12-13",
+   "title": "Alibaba, ByteDance & DeepSeek Compete for Market Share: Are Embodied Robot Players Panicking?",
+   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBkWTRzM3hYZmVfLVNxNWMtdU1HUTUzMjdCOVdWeGZQRnBCSE9EYjFXUlQ3eWs1LUQ1V0pmMjMtRWllbk1wODVfNWxqUUJTS0RwaEJN?oc=5",
+   "source": "eu.36kr.com",
+   "domain": "eu.36kr.com",
+   "published": "2026-12-11",
+   "outlets": [
+    "eu.36kr.com",
+    "36氪",
+    "36Kr"
+   ],
+   "themes": [],
+   "headlines": [
+    "Alibaba, ByteDance & DeepSeek Compete for Market Share: Are Embodied Robot Players Panicking?"
+   ],
+   "entities": [
+    "DeepSeek"
+   ],
+   "summary": "Alibaba、ByteDance 和 DeepSeek 正在争夺市场份额，引发了具身智能机器人玩家的恐慌探讨。",
+   "meaning": "中国 AI 巨头与新锐力量的激烈竞争正在外溢到具身智能等前沿方向，值得持续关注中国 AI 的整体进展。",
+   "importance": 7
+  },
+  {
    "id": "by4vjz",
    "lastSeen": "2026-12-11",
    "title": "Claude满分、GPT 99分，何恺明团队把AGI考试打穿了",
@@ -9150,29 +9327,6 @@
    "summary": "Meta 推出了全新的 AI 模型 Seedream。",
    "meaning": "Meta 在模型创新上的持续动作丰富了通用 AI 市场的竞争格局。",
    "importance": 5
-  },
-  {
-   "id": "1le8kla",
-   "lastSeen": "2026-12-12",
-   "title": "Alibaba, ByteDance & DeepSeek Compete for Market Share: Are Embodied Robot Players Panicking?",
-   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBkWTRzM3hYZmVfLVNxNWMtdU1HUTUzMjdCOVdWeGZQRnBCSE9EYjFXUlQ3eWs1LUQ1V0pmMjMtRWllbk1wODVfNWxqUUJTS0RwaEJN?oc=5",
-   "source": "eu.36kr.com",
-   "domain": "eu.36kr.com",
-   "published": "2026-12-11",
-   "outlets": [
-    "eu.36kr.com",
-    "36氪"
-   ],
-   "themes": [],
-   "headlines": [
-    "Alibaba, ByteDance & DeepSeek Compete for Market Share: Are Embodied Robot Players Panicking?"
-   ],
-   "entities": [
-    "DeepSeek"
-   ],
-   "summary": "Alibaba、ByteDance 和 DeepSeek 正在争夺市场份额，引发了具身智能机器人玩家的恐慌探讨。",
-   "meaning": "中国 AI 巨头与新锐力量的激烈竞争正在外溢到具身智能等前沿方向，值得持续关注中国 AI 的整体进展。",
-   "importance": 7
   },
   {
    "id": "536rzt",
@@ -9352,28 +9506,6 @@
    "importance": 5
   },
   {
-   "id": "1qvxicg",
-   "lastSeen": "2026-12-12",
-   "title": "Nvidia CEO 'Jensen Huang was focused on one thing: cash over country,' Rep. Gottheimer says",
-   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPaHVFWnIwMXVOTEY0OGp4Z3Q5TFVFT2FNZ01WMXlBdlRPaTdBbFRlYzZSY2dLRFJENnExUDRsT2k0NlBJQk5CeFVKMFphWE1GcWZqU2xIcGJuU1JHQnAzcWl4ektGWlZHWHRiOXZmSVB0N2IzbFBBckZTZlpzRTFDMk9kazN1dXlfcE1YUXRheTZEQTlPZUwzVdIBngFBVV95cUxNNTlVVEE5dVVGVWNpUWx4SnVtbjFBLU53Tko0WlVnNG1VdU8zd1oyNm9UOWpnckZSdTBISFBOdEJIeGFvVzh2WjRoZWJqanJ4dWp0Z0FxM1NWb052Nll1ZTBDOVZGYk9wVVVSUkhObnFsYmlUZnBOSHdidWgtSXhvQktENVhTN2RCWVZ3ZG8wZDFRZ0tCMUJWaS1tcGxMZw?oc=5",
-   "source": "CNBC",
-   "domain": "cnbc.com",
-   "published": "2026-12-11",
-   "outlets": [
-    "CNBC"
-   ],
-   "themes": [],
-   "headlines": [
-    "Nvidia CEO 'Jensen Huang was focused on one thing: cash over country,' Rep. Gottheimer says"
-   ],
-   "entities": [
-    "Jensen Huang"
-   ],
-   "summary": "Rep. Gottheimer stated that Nvidia CEO Jensen Huang was focused on cash over country.",
-   "meaning": "This points to growing geopolitical and regulatory scrutiny surrounding major AI hardware suppliers.",
-   "importance": 4
-  },
-  {
    "id": "hvs80p",
    "lastSeen": "2026-12-12",
    "title": "阿莫迪点名批评黄仁勋和小扎：AI安全不是普通代码修复问题，这是一项更复杂、更不可预测的技术",
@@ -9484,6 +9616,72 @@
    "importance": 6
   },
   {
+   "id": "d6al0i",
+   "lastSeen": "2026-12-13",
+   "title": "TIME 2026 Person of the Year: Exclusive Honor for the Father of Claude",
+   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9JVk1wWjgyZ2MtdjdfN195a0hzTDV6OXFFMFZJTFZUM1R1eXJ6R0Mzbm0za244TGxCZUczMVNhWWs2OUJDdXVwMWhWYnFVbjY1Y2Jn?oc=5",
+   "source": "36Kr",
+   "domain": "eu.36kr.com",
+   "published": "2026-12-11",
+   "outlets": [
+    "36Kr"
+   ],
+   "themes": [],
+   "headlines": [
+    "TIME 2026 Person of the Year: Exclusive Honor for the Father of Claude"
+   ],
+   "entities": [
+    "Anthropic"
+   ],
+   "summary": "Anthropic's leader has received exclusive recognition as the TIME 2026 Person of the Year as the father of Claude. This highlights the massive cultural and industry impact of the company.",
+   "meaning": "Reflects the soaring influence of Anthropic and Claude in the current AI landscape, making it crucial for tracking competitive dynamics against OpenAI and others.",
+   "importance": 6
+  },
+  {
+   "id": "1a3v0e8",
+   "lastSeen": "2026-12-13",
+   "title": "Elon Musk plans to build massive 64ft wall around Colossus AI data center power plant to reduce noise pollution — barriers will be taller than Mexico border wall and Great Wall of China",
+   "url": "https://news.google.com/rss/articles/CBMi2wJBVV95cUxOOEhaMXFhRHJoODl5bk0zTi1qSThHZmhPRGU5RFJsbTg0WjBmd290azlDeHotOTlnd1VxR0RhZkM5VTJURVZERWhFTDVZYUtwR0E1ZmJ4SHRZTXpfM0laWWpicmEyd25maHk1MEJtd3dJVGRLT0hxaU14WDRFWHA1MUpVUWNTMlpmT3BfaEVsTlVrS185THdyS3gxTWh1OGhpdjl5dmU4dW9JaWVBbUg5WXJtVWcxQTBYMkRXZllkX0d3T1dIR1ZDTVd3WDRIUWVkSDF1YTcwSnE1bXVFUHNVdGNfVDZ0TUxXeXRCYm8tSFBCcFFrcEd2a3QzRWkzN1FsZXBkWVdNZDJ5aHBQMVFqRmxvSDN3T1dtOHFSWTVmR3RMczBBN0VrV3NJcnI1ekNuRVVqVFpwdVRQMWhOdWN1NFNNRWZ6SnZaQmdvV0p3ZlJwYzd6eXJpMjg1SQ?oc=5",
+   "source": "Tom's Hardware",
+   "domain": "tomshardware.com",
+   "published": "2026-12-11",
+   "outlets": [
+    "Tom's Hardware"
+   ],
+   "themes": [],
+   "headlines": [
+    "Elon Musk plans to build massive 64ft wall around Colossus AI data center power plant to reduce noise pollution — barriers will be taller than Mexico border wall and Great Wall of China"
+   ],
+   "entities": [
+    "Elon Musk"
+   ],
+   "summary": "Elon Musk plans to build a massive 64-foot wall around the Colossus AI data center power plant to reduce noise pollution. The barriers are designed to be taller than the Mexico border wall and the Great Wall of China.",
+   "meaning": "Highlights the extreme physical and infrastructure demands, as well as community relations challenges, involved in scaling up giant AI data centers.",
+   "importance": 5
+  },
+  {
+   "id": "1v3348p",
+   "lastSeen": "2026-12-13",
+   "title": "DeepSeek Sprinting to China's STAR Market: $250 Billion Valuation & China's AI Industry Pricing Trends",
+   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1LM2VHRnVVZEFETWhDRHluZlpNZ3lkWERvZkNlWXJzQ2xEMzhaZzJzNmlhMEk5YTFqMThTekRtY1BqcXBZQWVUdFJhMm9ld0k1dGtR?oc=5",
+   "source": "36Kr",
+   "domain": "eu.36kr.com",
+   "published": "2026-12-11",
+   "outlets": [
+    "36Kr"
+   ],
+   "themes": [],
+   "headlines": [
+    "DeepSeek Sprinting to China's STAR Market: $250 Billion Valuation & China's AI Industry Pricing Trends"
+   ],
+   "entities": [
+    "DeepSeek"
+   ],
+   "summary": "DeepSeek is reportedly sprinting toward China's STAR Market with a 250 billion dollar valuation, impacting China's AI industry pricing trends. This signals major capital movements for domestic Chinese AI.",
+   "meaning": "Directly relevant to China's AI ecosystem and valuation benchmarks, showing how domestic AI giants are positioning themselves in capital markets.",
+   "importance": 8
+  },
+  {
    "id": "1puz23g",
    "lastSeen": "2026-12-11",
    "title": "Chinese Provinces Push Medical AI Into Hospitals and Rural Clinics",
@@ -9550,8 +9748,30 @@
    "importance": 6
   },
   {
+   "id": "ktedld",
+   "lastSeen": "2026-12-13",
+   "title": "把无屏 AI 健康手环压到 199 元，蚂蚁阿福赌的是什么？",
+   "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5LMVBtSlBVOVBkaDRNSWxoLUxKMlFFSVNvNG5jSkdqeXo4VnozeHZJeXRsZFJUTkxJYVBKcTZUX2xDcjZiZ1k2R1JNM1V5dw?oc=5",
+   "source": "36Kr",
+   "domain": "m.36kr.com",
+   "published": "2026-12-11",
+   "outlets": [
+    "36Kr"
+   ],
+   "themes": [
+    "个人健康 AI"
+   ],
+   "headlines": [
+    "把无屏 AI 健康手环压到 199 元，蚂蚁阿福赌的是什么？"
+   ],
+   "entities": [],
+   "summary": "蚂蚁阿福将无屏 AI 健康手环的价格压到了 199 元。此举展现了企业在消费级健康硬件上的低价普及策略。",
+   "meaning": "高度契合个人健康 AI 方向，低价无屏健康手环能让普通人以更低的门槛使用 AI 管理日常健康，值得重点关注其普及效应。",
+   "importance": 9
+  },
+  {
    "id": "d6al0i",
-   "lastSeen": "2026-12-12",
+   "lastSeen": "2026-12-13",
    "title": "Anthropic CEO Dario Amodei named Time's 'Person of the Year'",
    "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQMjV6WG1BUDY5eGE1SWFZX1NwTV9WRDVLNEd1b0U5NFZ6UTdZaWVLMEQ2OExRQ2xiLUxmUFlZSVl4V1hRWHF5dkZ3ZzNmUElocXBXWXVmcERvdUFDWnB2ZVVuUlVCN3ZPZWtacEpVd1FVa3JySmRLbkZORGthVUdpekpQaU41YXJFUFlCanFaVE1hUF9IUE1LSTJWWkVQQzF5ejBIVHlTZkpab0ZTX2c?oc=5",
    "source": "Reuters",
@@ -9563,7 +9783,10 @@
     "qz.com",
     "36Kr",
     "Reuters",
-    "The Guardian"
+    "The Guardian",
+    "Tom's Hardware",
+    "Forbes",
+    "Quartz"
    ],
    "themes": [],
    "headlines": [
@@ -9571,7 +9794,10 @@
     "Time magazine names Anthropic CEO Dario Amodei its 2026 Person of the Year",
     "Time magazine named Anthropic CEO Dario Amodei 2026 Person of the Year",
     "Anthropic CEO Dario Amodei named Time's 'Person of the Year'",
-    "Time magazine names Anthropic CEO Dario Amodei ‘Person of the Year’"
+    "Time magazine names Anthropic CEO Dario Amodei ‘Person of the Year’",
+    "$107 million lawsuit claims Anthropic CEO Dario Amodei admitted to authorizing torrented music for use training AI — over 700 works identified as torrented, with a further 20,000 allegedly illegally used for AI training",
+    "Time Names Anthropic’s Billionaire CEO Dario Amodei Person Of The Year",
+    "Anthropic CEO Dario Amodei is Time's 2026 Person of the Year"
    ],
    "entities": [
     "Dario Amodei",
@@ -9583,24 +9809,27 @@
   },
   {
    "id": "1v3348p",
-   "lastSeen": "2026-12-12",
-   "title": "DeepSeek Plans IPO at $250 Billion Valuation, Report Says",
-   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQTzlsZFNNVmFLRFVBYUxIY3NkWjdxaVZQN2UzUnhiTU5LelFENUtDemlSZVp6NzEzVmt5c3hjYXpZUUxpNS03UkN0OFhXeWNIZ3F3UG5TZ0tPZ2sxZEFtTkszSXRCc2hjOGkxaTBGb1N0YnlxOXhmamZYOGdUNUx6V3YxbmJTS3JsRzVWZ3Y0ZjFmQ0dPLVB2dGU1dFRINmt0NnotUm1VUzYtdTFJNTVv?oc=5",
-   "source": "Bloomberg",
-   "domain": "bloomberg.com",
+   "lastSeen": "2026-12-13",
+   "title": "EXCLUSIVE: DeepSeek weighs $250 billion IPO valuation, filing by early February, sources say",
+   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPTFVlbW5IVWRTbGdLWjQ5ejFJdGp0Tkx1Rnh2SUpSVnlpRW9pQkNCTHNRZkpuUnpid3ZINUNmWVJ3X1JuXzN0bF9BZnRTOTlKN2w4QUdoQ0Y3R25oTWtuLWlZcGlnWl9GclJWMmRoLTkzdkc2ME1Fd2FaS0hsaHc3aDFoSXZOcU5DMXVSbmdqSjZCMnFRajJfX3M3NXQ5c05NQ2ZSYkx2LXRZc2I5MEtTRTRLY1diVWZsTGlBaHlZVHVKVUU?oc=5",
+   "source": "Reuters",
+   "domain": "reuters.com",
    "published": "2026-12-10",
    "outlets": [
     "eu.36kr.com",
     "Bloomberg",
     "Quartz",
-    "36Kr"
+    "36Kr",
+    "Reuters",
+    "Bloomberg.com"
    ],
    "themes": [],
    "headlines": [
     "DeepSeek Sprinting to China's STAR Market: $250 Billion Valuation & China's AI Industry Pricing Trends",
     "DeepSeek Plans IPO at $250 Billion Valuation, Report Says",
     "DeepSeek is weighing a valuation of around $250 billion for its Shanghai IPO",
-    "DeepSeek Plans $250 Billion Valuation IPO Targeting Early Next Year"
+    "DeepSeek Plans $250 Billion Valuation IPO Targeting Early Next Year",
+    "EXCLUSIVE: DeepSeek weighs $250 billion IPO valuation, filing by early February, sources say"
    ],
    "entities": [
     "DeepSeek"
@@ -9687,6 +9916,30 @@
    "importance": 8
   },
   {
+   "id": "1g3q6sc",
+   "lastSeen": "2026-12-13",
+   "title": "Dario Amodei built Anthropic from an OpenAI exit to a Nasdaq IPO",
+   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9jRmJqTW12NWNmX3M4SGJKdUw2dVF5NXk3RDBJN1piVVFET1VtVFNOSExXNmR0OVFGRmFQUV9nazVvTkVLRDlYMU0xeDk0bThkUTlCV0RiU2VhTTg?oc=5",
+   "source": "qz.com",
+   "domain": "qz.com",
+   "published": "2026-12-10",
+   "outlets": [
+    "qz.com"
+   ],
+   "themes": [],
+   "headlines": [
+    "Dario Amodei built Anthropic from an OpenAI exit to a Nasdaq IPO"
+   ],
+   "entities": [
+    "Dario Amodei",
+    "OpenAI",
+    "Anthropic"
+   ],
+   "summary": "Dario Amodei built Anthropic from an OpenAI exit to a Nasdaq IPO. This traces the massive financial and corporate trajectory of the company.",
+   "meaning": "A major milestone in the commercialization of generative AI, demonstrating the massive valuation and market readiness of top AI labs.",
+   "importance": 6
+  },
+  {
    "id": "2ydfvh",
    "lastSeen": "2026-12-11",
    "title": "Mark Zuckerberg and Priscilla Chan announce a fourth little Zuck",
@@ -9733,6 +9986,29 @@
    "importance": 5
   },
   {
+   "id": "9oezw9",
+   "lastSeen": "2026-12-13",
+   "title": "Why Is Liang Wenfeng Deeply Focused on Robot \"Embryos\"?",
+   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9zR3RRbnRwSEVKWGtYUl9UUVQ0QlQ5cldseHdWRi1LT1N3aWw5Q0p6LUVxa1JIQklING1tTTZKbEZLV1JLXzNBczNNcDg1a01iaEhj?oc=5",
+   "source": "eu.36kr.com",
+   "domain": "eu.36kr.com",
+   "published": "2026-12-10",
+   "outlets": [
+    "eu.36kr.com",
+    "36Kr"
+   ],
+   "themes": [],
+   "headlines": [
+    "Why Is Liang Wenfeng Deeply Focused on Robot \"Embryos\"?"
+   ],
+   "entities": [
+    "Liang Wenfeng"
+   ],
+   "summary": "Liang Wenfeng is deeply focused on robot embryos. The details of the focus were discussed in the headline.",
+   "meaning": "This highlights the exploration of cutting-edge hardware and robotics by prominent Chinese AI figures, reflecting the broader trend of AI hardware integration.",
+   "importance": 6
+  },
+  {
    "id": "1eyels9",
    "lastSeen": "2026-12-10",
    "title": "McKinsey sees $12 trillion up for grabs in the AI economy, and it’s not all the ‘deflation’ that Sam Altman talks about",
@@ -9752,28 +10028,6 @@
    ],
    "summary": "麦肯锡认为AI经济中有12万亿美元的机遇，且这并不全是Sam Altman所谈论的“通货紧缩”。",
    "meaning": "提供了关于AI经济规模及行业影响的权威咨询视角，有助于把握通用AI的宏观趋势。",
-   "importance": 6
-  },
-  {
-   "id": "9oezw9",
-   "lastSeen": "2026-12-10",
-   "title": "Why Is Liang Wenfeng Deeply Focused on Robot \"Embryos\"?",
-   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9zR3RRbnRwSEVKWGtYUl9UUVQ0QlQ5cldseHdWRi1LT1N3aWw5Q0p6LUVxa1JIQklING1tTTZKbEZLV1JLXzNBczNNcDg1a01iaEhj?oc=5",
-   "source": "eu.36kr.com",
-   "domain": "eu.36kr.com",
-   "published": "2026-12-10",
-   "outlets": [
-    "eu.36kr.com"
-   ],
-   "themes": [],
-   "headlines": [
-    "Why Is Liang Wenfeng Deeply Focused on Robot \"Embryos\"?"
-   ],
-   "entities": [
-    "Liang Wenfeng"
-   ],
-   "summary": "Liang Wenfeng is deeply focused on robot embryos. The details of the focus were discussed in the headline.",
-   "meaning": "This highlights the exploration of cutting-edge hardware and robotics by prominent Chinese AI figures, reflecting the broader trend of AI hardware integration.",
    "importance": 6
   },
   {
@@ -9866,28 +10120,6 @@
    "importance": 4
   },
   {
-   "id": "1qajy0c",
-   "lastSeen": "2026-12-12",
-   "title": "马斯克转发的AI游戏，28岁辍学小哥7天收入近千万，可他房租都快交不起了",
-   "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9xV3lhU2hlOUxCejFIM0VCdHl2MFFTZWt1OGQ5RG9uTGJ2RGIwUWFNeW9BWklzMko3a0kzZG5qWk52VHdrZTE5TkEtc3VRdw?oc=5",
-   "source": "36Kr",
-   "domain": "m.36kr.com",
-   "published": "2026-12-10",
-   "outlets": [
-    "36Kr"
-   ],
-   "themes": [],
-   "headlines": [
-    "马斯克转发的AI游戏，28岁辍学小哥7天收入近千万，可他房租都快交不起了"
-   ],
-   "entities": [
-    "Elon Musk"
-   ],
-   "summary": "马斯克转发的一款 AI 游戏让 28 岁辍学小哥在 7 天内收入近千万，但开发者面临交不起房租的困境。",
-   "meaning": "展示了通用 AI 在游戏领域创造的爆发性商业潜力与现实挑战。",
-   "importance": 5
-  },
-  {
    "id": "1x4y6t9",
    "lastSeen": "2026-12-12",
    "title": "Google DeepMind veteran’s Latent Labs unveils new drug design model, signs AbbVie partnership",
@@ -9911,14 +10143,15 @@
   },
   {
    "id": "4p89k5",
-   "lastSeen": "2026-12-10",
+   "lastSeen": "2026-12-13",
    "title": "Real Estate & Internet AI Recruitment Insights: 8 Years of Professional Headhunting Experience",
    "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBPSlFZbFp0S1h2OWxER2t5ekd5aTN1QzFYUGFRRU1fUTU4WF9ZZ1JETmJDZGoxOGI5Vlo5bTVqb2tTc1dmbnpVVWFuekhWeDAzQ3Rr?oc=5",
    "source": "eu.36kr.com",
    "domain": "eu.36kr.com",
    "published": "2026-12-10",
    "outlets": [
-    "eu.36kr.com"
+    "eu.36kr.com",
+    "36氪"
    ],
    "themes": [
     "房产 AI"
@@ -9930,6 +10163,28 @@
    "summary": "An insights report based on 8 years of professional headhunting experience explores recruitment trends in Real Estate and Internet AI. The report highlights hiring dynamics in these sectors.",
    "meaning": "房产AI领域的招聘与人才流动反映了该垂直场景的AI落地进度和行业景气度。",
    "importance": 4
+  },
+  {
+   "id": "1iobxh0",
+   "lastSeen": "2026-12-13",
+   "title": "Jensen Huang unveils sweeping plan to combat Nvidia chip diversion",
+   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPaHEtUm95bzl1dDVzaTd1eEVsYjctdF9hcGo5bTdrLWlnWWt1VEwwOFNrWS1WR2lzdlUtM0Q3Q2JkLTk3MWdSWkFqUGFGXzIwekFMY2t2NFdPSTFyUzlDMHlFTS1aVlJzNHhaMXdLcFQ0SnR2T1FtUEdKNmpWNUcxWHVB?oc=5",
+   "source": "Axios",
+   "domain": "axios.com",
+   "published": "2026-12-10",
+   "outlets": [
+    "Axios"
+   ],
+   "themes": [],
+   "headlines": [
+    "Jensen Huang unveils sweeping plan to combat Nvidia chip diversion"
+   ],
+   "entities": [
+    "Jensen Huang"
+   ],
+   "summary": "Jensen Huang unveiled a sweeping plan to combat Nvidia chip diversion. The initiative addresses how hardware is distributed and controlled globally.",
+   "meaning": "Chip supply and security remain the bottleneck of the entire AI industry, directly impacting training costs and global availability.",
+   "importance": 6
   },
   {
    "id": "ng9hh2",
@@ -10113,6 +10368,33 @@
    "importance": 9
   },
   {
+   "id": "1qvxicg",
+   "lastSeen": "2026-12-13",
+   "title": "Read Nvidia CEO Jensen Huang’s Message to Intelligence Committee",
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQcHFSVk85NWlfWUZIUXNWb2QzREZZak5teE9CVVRFTHBRSy0tbEo1aGtRUHZheF9WemJOVXE0VWtNd19BQVRxdVlPNl9HNThDcDFsMXdxbVZua0FXbjFkTFFSSTQ0QThVampDenFldmRBMVZGb2RCR0JPa3hNWU9PeWxuSGxQdUZMV0pIc1h5eTBzWWx4Ym1IVEVrTGFkRnQtTVpucUVfLVJUVzdnZlhzaUI4Z2hVdw?oc=5",
+   "source": "Bloomberg.com",
+   "domain": "bloomberg.com",
+   "published": "2026-12-09",
+   "outlets": [
+    "CNBC",
+    "TechCrunch",
+    "Bloomberg.com"
+   ],
+   "themes": [],
+   "headlines": [
+    "Nvidia CEO 'Jensen Huang was focused on one thing: cash over country,' Rep. Gottheimer says",
+    "Lawmakers slam Nvidia CEO Jensen Huang after closed-door hearing",
+    "Nvidia has reduced CEO Jensen Huang’s salary to $1",
+    "Read Nvidia CEO Jensen Huang’s Message to Intelligence Committee"
+   ],
+   "entities": [
+    "Jensen Huang"
+   ],
+   "summary": "Rep. Gottheimer stated that Nvidia CEO Jensen Huang was focused on cash over country.",
+   "meaning": "This points to growing geopolitical and regulatory scrutiny surrounding major AI hardware suppliers.",
+   "importance": 4
+  },
+  {
    "id": "1iobxh0",
    "lastSeen": "2026-12-12",
    "title": "Nvidia’s Jensen Huang forfeited up to $189 million when he resigned, will take $1 salary",
@@ -10211,6 +10493,51 @@
    "importance": 6
   },
   {
+   "id": "1ndvl96",
+   "lastSeen": "2026-12-13",
+   "title": "Google Mastered AI Development Know-How But Halted at Final Stage: What Does Acceleration Faction Representative Demis Hassabis Fear?",
+   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFAzMllkQnptSzdCb1R2UV9uOUlLbTQ3ZERZbUFhOU12Y043RFBLT1lmazZGbXJDS3NNeWY5SWVncjBVc0FXN040dlBKd0RIX3RyQkhB?oc=5",
+   "source": "36Kr",
+   "domain": "eu.36kr.com",
+   "published": "2026-12-09",
+   "outlets": [
+    "36Kr",
+    "36氪"
+   ],
+   "themes": [],
+   "headlines": [
+    "Google Mastered AI Development Know-How But Halted at Final Stage: What Does Acceleration Faction Representative Demis Hassabis Fear?"
+   ],
+   "entities": [
+    "Demis Hassabis"
+   ],
+   "summary": "Demis Hassabis discussed Google mastering AI development know-how while halting at the final stage.",
+   "meaning": "It offers a rare glimpse into the cautious decision-making and safety concerns of top AI research labs near the finish line.",
+   "importance": 6
+  },
+  {
+   "id": "1qajy0c",
+   "lastSeen": "2026-12-12",
+   "title": "马斯克转发的AI游戏，28岁辍学小哥7天收入近千万，可他房租都快交不起了",
+   "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9xV3lhU2hlOUxCejFIM0VCdHl2MFFTZWt1OGQ5RG9uTGJ2RGIwUWFNeW9BWklzMko3a0kzZG5qWk52VHdrZTE5TkEtc3VRdw?oc=5",
+   "source": "36Kr",
+   "domain": "m.36kr.com",
+   "published": "2026-12-09",
+   "outlets": [
+    "36Kr"
+   ],
+   "themes": [],
+   "headlines": [
+    "马斯克转发的AI游戏，28岁辍学小哥7天收入近千万，可他房租都快交不起了"
+   ],
+   "entities": [
+    "Elon Musk"
+   ],
+   "summary": "马斯克转发的一款 AI 游戏让 28 岁辍学小哥在 7 天内收入近千万，但开发者面临交不起房租的困境。",
+   "meaning": "展示了通用 AI 在游戏领域创造的爆发性商业潜力与现实挑战。",
+   "importance": 5
+  },
+  {
    "id": "1yxh3id",
    "lastSeen": "2026-12-09",
    "title": "OpenAI is launching a 'binary scanning service' to help businesses find hidden security flaws in hardware devices",
@@ -10230,28 +10557,6 @@
    ],
    "summary": "OpenAI is launching a binary scanning service to help businesses find hidden security flaws in hardware devices.",
    "meaning": "This marks an expansion of OpenAI's enterprise security offerings into hardware vulnerability detection.",
-   "importance": 6
-  },
-  {
-   "id": "1ndvl96",
-   "lastSeen": "2026-12-09",
-   "title": "Google Mastered AI Development Know-How But Halted at Final Stage: What Does Acceleration Faction Representative Demis Hassabis Fear?",
-   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFAzMllkQnptSzdCb1R2UV9uOUlLbTQ3ZERZbUFhOU12Y043RFBLT1lmazZGbXJDS3NNeWY5SWVncjBVc0FXN040dlBKd0RIX3RyQkhB?oc=5",
-   "source": "36Kr",
-   "domain": "eu.36kr.com",
-   "published": "2026-12-09",
-   "outlets": [
-    "36Kr"
-   ],
-   "themes": [],
-   "headlines": [
-    "Google Mastered AI Development Know-How But Halted at Final Stage: What Does Acceleration Faction Representative Demis Hassabis Fear?"
-   ],
-   "entities": [
-    "Demis Hassabis"
-   ],
-   "summary": "Demis Hassabis discussed Google mastering AI development know-how while halting at the final stage.",
-   "meaning": "It offers a rare glimpse into the cautious decision-making and safety concerns of top AI research labs near the finish line.",
    "importance": 6
   },
   {
@@ -10407,29 +10712,6 @@
    "summary": "有媒体探讨了梁文锋为何偏爱机器人胚胎。",
    "meaning": "这可能涉及中国AI与机器人领域的底层探索和产业布局方向，值得保持关注。",
    "importance": 5
-  },
-  {
-   "id": "12avdvu",
-   "lastSeen": "2026-12-11",
-   "title": "AI制药进入下半场：模型不再稀缺，真正的竞争是做出新药",
-   "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1EaWdSbURqX0dSYlZISzV2eGdtanBOOW03MkVxeTVjVm10VGFjaGR1OGc1SV82T01DeUNWWmFab0JaS3Z1XzBtQktmLXhzNzg?oc=5",
-   "source": "36Kr",
-   "domain": "36kr.com",
-   "published": "2026-12-09",
-   "outlets": [
-    "36Kr",
-    "Jiemian.com"
-   ],
-   "themes": [
-    "医疗 AI"
-   ],
-   "headlines": [
-    "AI制药进入下半场：模型不再稀缺，真正的竞争是做出新药"
-   ],
-   "entities": [],
-   "summary": "AI制药进入下半场，文章指出模型不再稀缺，真正的竞争是做出新药。",
-   "meaning": "这直接关系到医疗AI行业从算法向实际落地和药物研发商业化的转变，对医疗AI赛道具有重要意义。",
-   "importance": 8
   },
   {
    "id": "ivypyi",
@@ -10657,6 +10939,29 @@
    "summary": "Nvidia CEO Jensen Huang 与其首席律师的证词存在差异，Jensen Huang 在闭门听证会后遭到议员抨击。",
    "meaning": "反映了头部 AI 芯片企业面临的监管与法律合规压力。",
    "importance": 6
+  },
+  {
+   "id": "12avdvu",
+   "lastSeen": "2026-12-11",
+   "title": "AI制药进入下半场：模型不再稀缺，真正的竞争是做出新药",
+   "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1EaWdSbURqX0dSYlZISzV2eGdtanBOOW03MkVxeTVjVm10VGFjaGR1OGc1SV82T01DeUNWWmFab0JaS3Z1XzBtQktmLXhzNzg?oc=5",
+   "source": "36Kr",
+   "domain": "36kr.com",
+   "published": "2026-12-08",
+   "outlets": [
+    "36Kr",
+    "Jiemian.com"
+   ],
+   "themes": [
+    "医疗 AI"
+   ],
+   "headlines": [
+    "AI制药进入下半场：模型不再稀缺，真正的竞争是做出新药"
+   ],
+   "entities": [],
+   "summary": "AI制药进入下半场，文章指出模型不再稀缺，真正的竞争是做出新药。",
+   "meaning": "这直接关系到医疗AI行业从算法向实际落地和药物研发商业化的转变，对医疗AI赛道具有重要意义。",
+   "importance": 8
   },
   {
    "id": "gwffb7",
@@ -10892,7 +11197,8 @@
    ],
    "themes": [],
    "headlines": [
-    "史上最大合并案黄了， 马斯克输在估值上"
+    "史上最大合并案黄了， 马斯克输在估值上",
+    "史上最大合并案失败，马斯克输在估值上"
    ],
    "entities": [
     "Elon Musk"
@@ -10925,20 +11231,22 @@
   },
   {
    "id": "1s78p72",
-   "lastSeen": "2026-12-09",
-   "title": "Medical boards group calls for tighter oversight, accountability for autonomous clinical AI",
-   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNek5obkZsN2JlaWpqZEFNdk1nMzEwZGFYOXFIR3c3TXB3TUJ4SmhfZG5haG9BbmFFcVJoa09ZdEVMbXN3UHpZMjU1SEdxYlFaRkJnY1NIN1hSUmVJWUVTRlNwaE9jYV9KaTNtRXpGRjJxOVlBV1FxQUZKcW5EcllGOGxDRktFb2hIa1FYNHVwdThEeHZCd2kzclpBTkhUTDRjTm1TR0RBRmxFWlg0Wk1EdHpzTTd5VEpaOHRaWE1MbWljSHdHVnUyMjBvOA?oc=5",
-   "source": "Fierce Healthcare",
-   "domain": "fiercehealthcare.com",
+   "lastSeen": "2026-12-13",
+   "title": "State medical boards push for AI oversight",
+   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPbG9KV3NPMW1xYnRfdjcxb1BrRUN3SF92cW5TQk5sY0xkQUJLYUhhRXNhbjBaaTZMZmdrbDBBSVlBR1VJQWtoWXl3WWo1cnhyZjdCUU5fbmdRMHhwZVlfV3Y1UGh6bzhXczZZd0lBRW1kT25kNkkxUnEzd0pjZjVBX293?oc=5",
+   "source": "Axios",
+   "domain": "axios.com",
    "published": "2026-12-08",
    "outlets": [
-    "Fierce Healthcare"
+    "Fierce Healthcare",
+    "Axios"
    ],
    "themes": [
     "医疗 AI"
    ],
    "headlines": [
-    "Medical boards group calls for tighter oversight, accountability for autonomous clinical AI"
+    "Medical boards group calls for tighter oversight, accountability for autonomous clinical AI",
+    "State medical boards push for AI oversight"
    ],
    "entities": [],
    "summary": "医疗委员会组织呼吁对自主临床AI加强监管和问责制。",
@@ -11857,170 +12165,25 @@
    "summary": "香港宏利（Manulife）与香港浸会医院在香港新一波 AI 网络攻击潮中受到波及。",
    "meaning": "这警示医疗等机构在推进 AI 和数字化转型时，网络安全与数据隐私面临严峻挑战。",
    "importance": 7
-  },
-  {
-   "id": "fnbcmu",
-   "lastSeen": "2026-12-06",
-   "title": "OpenAI & Elon Musk Officially Reconcile: 96 Days From API Supply Threat To Unveiling The Most Powerful GPT Model",
-   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBBdG02VjZGNE9sV3FJTkVMVVg4ZUY3NmdVeGRCYm9ZNWpHNUNMWGxnLWk4UXZhMnNyVnhobDJOWTl5T1hURGs5RGV1ZDVwN3Q1T3Yw?oc=5",
-   "source": "eu.36kr.com",
-   "domain": "eu.36kr.com",
-   "published": "2026-12-05",
-   "outlets": [
-    "eu.36kr.com",
-    "36Kr"
-   ],
-   "themes": [],
-   "headlines": [
-    "OpenAI & Elon Musk Officially Reconcile: 96 Days From API Supply Threat To Unveiling The Most Powerful GPT Model"
-   ],
-   "entities": [
-    "Elon Musk",
-    "OpenAI"
-   ],
-   "summary": "OpenAI与Elon Musk正式和解，从API供应威胁到揭晓最强大的GPT模型历时96天。",
-   "meaning": "这不仅是行业巨头的握手言和，也消除了顶级开源与商业闭源路线的一大变数，对通用AI生态有深远影响。",
-   "importance": 10
-  },
-  {
-   "id": "19lmc11",
-   "lastSeen": "2026-12-11",
-   "title": "Nvidia Live Updates: House Releases Transcript of Jensen Huang’s Closed-Door Testimony",
-   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBNMkdST0d1ZGhFU0hoeTBzMXA3Qm5yWkdXY2tGS184clFvODJqZC05TTdPMHdjeXNrUWlLQ0hXbG4wWFBncFJlRGpjdVBiM3JLUnRyV0diRHJyUV9TWTV1akZNOERybEdPY0JOejNRUUVGRDZUenFV?oc=5",
-   "source": "The New York Times",
-   "domain": "nytimes.com",
-   "published": "2026-12-05",
-   "outlets": [
-    "The New York Times",
-    "TechCrunch",
-    "CNBC"
-   ],
-   "themes": [],
-   "headlines": [
-    "Nvidia Live Updates: House Releases Transcript of Jensen Huang’s Closed-Door Testimony",
-    "Nvidia has reduced CEO Jensen Huang’s salary to $1",
-    "Lawmakers slam Nvidia CEO Jensen Huang after closed-door hearing"
-   ],
-   "entities": [
-    "Jensen Huang"
-   ],
-   "summary": "The House released the transcript of Jensen Huang’s closed-door testimony.",
-   "meaning": "这为外界提供了了解监管层对 AI 巨头态度的新窗口，有助于评估行业政策走向。",
-   "importance": 6
-  },
-  {
-   "id": "19jc82w",
-   "lastSeen": "2026-12-11",
-   "title": "英伟达CEO黄仁勋在参议院听证会遭严厉质询后，特朗普为其辩护",
-   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPMzdadlRpTnYtLW5DNFFKUk5wNlMtRDVwOVlhZEJtUmF6UHFlTWw3b0hBVmtGOUxTV3B3MnVjX05pWnh5NWw2WG9zNXBkbGNad1VQWEpSWnRuSE9JNVhrSHNyeXpaVkJpdUQ1MGJWQnhQTVltb2NPNTJ1cVhVTVFpMWpTS1l1YWh1TXFPZjlFaFlGRzFQLXdNV3c4Z1lPTVU?oc=5",
-   "source": "华尔街日报中文网",
-   "domain": "cn.wsj.com",
-   "published": "2026-12-05",
-   "outlets": [
-    "华尔街日报中文网"
-   ],
-   "themes": [],
-   "headlines": [
-    "英伟达CEO黄仁勋在参议院听证会遭严厉质询后，特朗普为其辩护"
-   ],
-   "entities": [
-    "Jensen Huang",
-    "NVIDIA Research"
-   ],
-   "summary": "在NVIDIA CEO黄仁勋于参议院听证会遭严厉质询后，特朗普为其进行了辩护。",
-   "meaning": "高层政治表态介入科技监管，凸显了AI核心硬件企业在全球政治经济版图中的关键地位。",
-   "importance": 6
-  },
-  {
-   "id": "1tuqflv",
-   "lastSeen": "2026-12-06",
-   "title": "Jensen Huang’s drubbing in Washington has open-source AI developers on edge",
-   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNcnItV1lkZTN3QWlOcVNjLV9KWGtCM2ZRdm0tbjl6azBScUhqajRHWlZCbGtRaDdQQTZkelFub3c4a05zX3duQUVLLVNUd0NfWjk3MVJSRjVSYzRpOFpzU3V1NmdtdlJFQVdLLThaMWVFUENoUVNEYjNHV3RMSzRYRW4xZ3o4MEpEUGVtc2VQdnBZNEHSAZgBQVVfeXFMT3N1U0xFeGNWT1R3Rm1aMnpERmxyT0tjUnctd19RLURWZm1pcjJPNVlSbVBybS1DQ3lmclBIWVMzRmN6VDVwWDBIcHN3LWxMTXlNSGRCWG00UldtNVk4RlNkMUEzUHdPQ3lKZ01aOU1TbTQ1RGoyZGhVaElIUU10QnVXTDlaSm5qdlVHa0ZOREQyUnB2c2Vab1g?oc=5",
-   "source": "CNBC",
-   "domain": "cnbc.com",
-   "published": "2026-12-05",
-   "outlets": [
-    "CNBC"
-   ],
-   "themes": [],
-   "headlines": [
-    "Jensen Huang’s drubbing in Washington has open-source AI developers on edge"
-   ],
-   "entities": [
-    "Jensen Huang"
-   ],
-   "summary": "Jensen Huang faced criticism in Washington, leaving open-source AI developers on edge.",
-   "meaning": "这反映了开源 AI 发展可能面临的政策和监管风险，值得关注通用 AI 领域的技术生态走向。",
-   "importance": 7
-  },
-  {
-   "id": "j7o1yj",
-   "lastSeen": "2026-12-11",
-   "title": "Trump defends Jensen Huang day after Nvidia CEO's grilling in Congress",
-   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9LZm1tS3kxeVZfdDdHWlJRWXVNNC05aW1oQWRHcXpIR2pDTWpDYU1IOGhOR0tXMXpkdkNkSldhZXUxTkVXVUdxaDAySzU1N0R5cE94S2JzQnVDX1U?oc=5",
-   "source": "BBC",
-   "domain": "bbc.com",
-   "published": "2026-12-05",
-   "outlets": [
-    "BBC"
-   ],
-   "themes": [],
-   "headlines": [
-    "Trump defends Jensen Huang day after Nvidia CEO's grilling in Congress"
-   ],
-   "entities": [
-    "Jensen Huang"
-   ],
-   "summary": "在NVIDIA CEO在国会接受严厉质询的一天后，特朗普为其进行了辩护。",
-   "meaning": "政治人物对芯片领袖的公开支持，可能影响后续AI硬件与半导体产业的政策走向。",
-   "importance": 6
-  },
-  {
-   "id": "15ywmj0",
-   "lastSeen": "2026-12-05",
-   "title": "Ai Tsunoda Roustant: Five languages, three cultures, one Olympic judo dream",
-   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOY2FQd2xXX1pscFlqeFRwSXFydV93UXJtbENsZnJrck93aWN3a1JYcEtrTWdsLU80MW5fcU9heG5wNmR5dVRUR3h4ajZjTHdOY1dsajdtZ2tlUVZFeExCbDhlUnk5d09XdHVvU05HMFRub1NIUTQxdHJMckRSVFByb2RfeGR1SlpZOGRjd3Y0RHF5RGVLaG5kQVBsLUZMeUNSNTVj?oc=5",
-   "source": "Olympics",
-   "domain": "olympics.com",
-   "published": "2026-12-05",
-   "outlets": [
-    "Olympics"
-   ],
-   "themes": [
-    "奥运 AI"
-   ],
-   "headlines": [
-    "Ai Tsunoda Roustant: Five languages, three cultures, one Olympic judo dream"
-   ],
-   "entities": [],
-   "summary": "Ai Tsunoda Roustant展现了五种语言、三种文化以及一个奥运柔道梦想。",
-   "meaning": "这是一则关于奥运选手的个人故事，虽然不直接涉及奥运AI技术，但展现了体育健儿的奋斗历程。",
-   "importance": 2
-  },
-  {
-   "id": "cjah3n",
-   "lastSeen": "2026-12-06",
-   "title": "PE Daily: Reindustrialization Meets AI: GCM Grosvenor Backs Blue Yonder’s Real Estate Manufacturing Push",
-   "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQUzZ3SWc3TEN5dE1CN1c3ZC1lRVJvUWo4X2ZOQmdEVDEtbjEwYnFFZ0FtMFRNWFFRSWppM2pTX3VkMUx5NmNGQ2dmMjRkcTJ2ZWJEaUszaEQ5Z2RpanJVRnZlR0RYaWlzZGpOVFI1bjBrVlMyZ2ZtOEVDeEdRUHgzRVJTOHRZWlY5MW1vZXhiaURVeFpmLXpYZXNMcUpfakhkNDZrS2tIS3VZUFRITVhZLUdfUHRTcUV1b0pYQjJIYnRJOFBTX25Qb0hMelVia3BzSXFLX1RFSWFmM3dXN1VvZnFOSQ?oc=5",
-   "source": "WSJ",
-   "domain": "wsj.com",
-   "published": "2026-12-05",
-   "outlets": [
-    "WSJ"
-   ],
-   "themes": [
-    "房产 AI"
-   ],
-   "headlines": [
-    "PE Daily: Reindustrialization Meets AI: GCM Grosvenor Backs Blue Yonder’s Real Estate Manufacturing Push"
-   ],
-   "entities": [],
-   "summary": "GCM Grosvenor backed Blue Yonder’s real estate manufacturing push, where reindustrialization meets AI.",
-   "meaning": "这展示了房产与工业制造领域结合 AI 的最新投融资动向，属于房产 AI 的实际应用探索。",
-   "importance": 6
   }
  ],
  "digests": [
+  {
+   "date": "2026-12-13",
+   "ids": [
+    "ktedld",
+    "1g3q6sc",
+    "6wm49l",
+    "9oezw9",
+    "1bs16xd",
+    "1kmdj6p",
+    "536rzt",
+    "1qvxicg",
+    "1ndvl96"
+   ],
+   "scanned": 168,
+   "events": 127
+  },
   {
    "date": "2026-12-12",
    "ids": [
@@ -12116,29 +12279,13 @@
    ],
    "scanned": 130,
    "events": 96
-  },
-  {
-   "date": "2026-12-06",
-   "ids": [
-    "2p9s72",
-    "rd2fvc",
-    "1o0ih1q",
-    "18f2kn0",
-    "1tuqflv",
-    "cjah3n",
-    "15ywmj0",
-    "uzrkun",
-    "cydmlp"
-   ],
-   "scanned": 160,
-   "events": 119
   }
  ],
  "weekly": [
   "d6al0i",
-  "1ynvg0h",
+  "1v3348p",
   "tffgc4",
   "1l06md4",
-  "1v3348p"
+  "ktedld"
  ]
 }

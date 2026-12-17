@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T09:53:08.229Z",
+ "updated": "2026-12-17T02:28:15.594Z",
  "items": [
   {
    "key": "youtube:6PahuiibTkk",
@@ -15,7 +15,11 @@
     "法律 AI"
    ],
    "minutes": 56,
-   "found": "2026-12-16"
+   "found": "2026-12-16",
+   "highlight": "Jason Boehmig 在访谈中探讨了 OpenAI 的 Astra for Law 项目及其战略目标。他澄清了 OpenAI 并非要取代法律 AI 公司，而是为律师和科技团队提供开发平台。",
+   "kind": "judgment",
+   "sports": false,
+   "field": "none"
   },
   {
    "key": "youtube:GJPP6OCKa4U",
@@ -33,7 +37,32 @@
    ],
    "minutes": 65,
    "found": "2026-12-16",
-   "via": "person"
+   "via": "person",
+   "highlight": "Nicolai Tangen 对话 Mistral AI 联合创始人兼 CEO Arthur Mensch，探讨了欧洲 AI 主权、开源模型与闭源模型的选择。双方还讨论了 AI 监管、网络安全以及年轻团队的管理与企业文化。",
+   "kind": "judgment",
+   "sports": false,
+   "field": "none"
+  },
+  {
+   "key": "youtube:PPcs5JalycM",
+   "url": "https://www.youtube.com/watch?v=PPcs5JalycM",
+   "title": "Andrew Garfield on 'Artificial,' Sam Altman, & the Future of Humanity",
+   "channel": "Deadline Hollywood",
+   "channelId": "UC0fTbhgouDMneMzSluKaXAA",
+   "published": "2026-12-16",
+   "summary": "Andrew Garfield joins us to discuss his latest film, 'Artificial,' in which he portrays OpenAI CEO Sam Altman, and the questions ...",
+   "about": "Sam Altman：OpenAI CEO。",
+   "tab": "appearances",
+   "tags": [
+    "人物新视频",
+    "Sam Altman"
+   ],
+   "minutes": 26,
+   "found": "2026-12-17",
+   "via": "person",
+   "kind": "judgment",
+   "sports": false,
+   "field": "none"
   },
   {
    "key": "youtube:wUjO8qWBHeg",
@@ -49,7 +78,10 @@
     "关注频道"
    ],
    "minutes": 46,
-   "found": "2026-12-15"
+   "found": "2026-12-15",
+   "kind": "method",
+   "sports": false,
+   "field": "none"
   },
   {
    "key": "youtube:9QQJA_vRe4Y",
@@ -67,7 +99,10 @@
    ],
    "minutes": 44,
    "found": "2026-12-15",
-   "via": "person"
+   "via": "person",
+   "kind": "judgment",
+   "sports": false,
+   "field": "none"
   },
   {
    "key": "youtube:d8nVAowBnv4",
@@ -85,7 +120,10 @@
    ],
    "minutes": 20,
    "found": "2026-12-15",
-   "via": "person"
+   "via": "person",
+   "kind": "judgment",
+   "sports": false,
+   "field": "none"
   },
   {
    "key": "youtube:RCHv_id4yJU",
@@ -101,7 +139,10 @@
     "Podcast"
    ],
    "minutes": 57,
-   "found": "2026-12-16"
+   "found": "2026-12-16",
+   "kind": "method",
+   "sports": false,
+   "field": "none"
   },
   {
    "key": "youtube:drOg1MMECHI",
@@ -119,7 +160,10 @@
    ],
    "minutes": 81,
    "found": "2026-12-14",
-   "via": "person"
+   "via": "person",
+   "kind": "judgment",
+   "sports": false,
+   "field": "none"
   },
   {
    "key": "youtube:oQqn6wHe3wc",
@@ -137,7 +181,10 @@
    ],
    "minutes": 119,
    "found": "2026-12-14",
-   "via": "person"
+   "via": "person",
+   "kind": "judgment",
+   "sports": false,
+   "field": "none"
   },
   {
    "key": "youtube:zqJZkh1ZJgg",
@@ -155,7 +202,10 @@
    ],
    "minutes": 149,
    "found": "2026-12-14",
-   "via": "person"
+   "via": "person",
+   "kind": "judgment",
+   "sports": false,
+   "field": "none"
   },
   {
    "key": "youtube:OczbeQ0r8AE",
@@ -173,7 +223,10 @@
    ],
    "minutes": 288,
    "found": "2026-12-14",
-   "via": "person"
+   "via": "person",
+   "kind": "judgment",
+   "sports": false,
+   "field": "none"
   },
   {
    "key": "youtube:-YnD72eABvk",
@@ -191,7 +244,10 @@
    ],
    "minutes": 268,
    "found": "2026-12-15",
-   "via": "person"
+   "via": "person",
+   "kind": "judgment",
+   "sports": false,
+   "field": "none"
   },
   {
    "key": "youtube:quZGlFPG2cc",
@@ -209,7 +265,11 @@
    ],
    "minutes": 410,
    "found": "2026-12-15",
-   "via": "person"
+   "via": "person",
+   "highlight": "Google CEO Sundar Pichai与印度总理Narendra Modi在迈阿密G20峰会期间会面，讨论了印度的AI发展历程，并通报了Google在Visakhapatnam的大型数据中心项目。两人还回顾了2026年2月在印度AI影响力峰会上的会面。",
+   "kind": "judgment",
+   "sports": false,
+   "field": "none"
   },
   {
    "key": "youtube:vSFaePu1bCI",
@@ -227,7 +287,11 @@
    ],
    "minutes": 30,
    "found": "2026-12-15",
-   "via": "person"
+   "via": "person",
+   "highlight": "Inc.的Bethany McLean探讨了NVIDIA (NVDA)的“危险时期”、财报表现以及Jensen Huang的未来发展。",
+   "kind": "judgment",
+   "sports": false,
+   "field": "none"
   },
   {
    "key": "youtube:-YiBFlKJAgw",
@@ -5770,112 +5834,27 @@
    "highlight": "No Priors节目邀请了OpenEvidence创始人Daniel Nadler，讨论了该公司如何解决医疗领域的语义搜索问题，在短短18个月内被40%的美国医生采用。他们探讨了将医生视为消费者的策略以及技术将如何重塑医学和医学教育。"
   },
   {
-   "key": "youtube:eLt5WCgizT4",
-   "url": "https://www.youtube.com/watch?v=eLt5WCgizT4",
-   "title": "Charlie Munger: 25 Bẫy Tâm Lý Khiến Nhà Đầu Tư Việt Mất Tiền | Tóm Tắt Poor Charlie's Almanack",
-   "channel": "Invest With MrKy -Đầu Tư Giá Trị & Tự Do Tài Chính",
-   "channelId": "UCGRBbXQ1hU_8w0kOUycdS-g",
+   "key": "youtube:p_MYe5NLQnY",
+   "url": "https://www.youtube.com/watch?v=p_MYe5NLQnY",
+   "title": "张雪老板售后直播20261216：风扇异响，竟然是工厂维修的锅！张雪：我们有问题。",
+   "channel": "张雪和他的机车",
+   "channelId": "UCNVq325SdxJcFEr3wjALXkA",
    "published": "2026-12-16",
-   "summary": "Charlie Munger liệt kê 25 khuynh hướng tâm lý khiến người thông minh vẫn phán đoán sai, trong bài nói The Psychology of Human Misjudgment in trong sách Poor Charlie's Almanack. Video tóm tắt 25 bẫy tâm lý theo 10 nhóm và…",
-   "tab": "people",
-   "person": "Charlie Munger",
-   "tags": [
-    "人物访谈",
-    "Charlie Munger"
-   ],
-   "minutes": 41,
-   "found": "2026-12-16",
-   "via": "people"
-  },
-  {
-   "key": "youtube:qOU2PqictrA",
-   "url": "https://www.youtube.com/watch?v=qOU2PqictrA",
-   "title": "The Biggest Retirement Mistake Nobody Talks About | Charlie Munger",
-   "channel": "TOXIC MINDS",
-   "channelId": "UCY0Dj0WAuRXKwZHqUZ1e9qw",
-   "published": "2026-12-15",
    "summary": "",
    "tab": "people",
-   "person": "Charlie Munger",
+   "person": "张雪",
    "tags": [
     "人物访谈",
-    "Charlie Munger"
+    "张雪"
    ],
-   "minutes": 15,
-   "found": "2026-12-15",
-   "via": "people"
-  },
-  {
-   "key": "youtube:XZ58yGRSvyw",
-   "url": "https://www.youtube.com/watch?v=XZ58yGRSvyw",
-   "title": "Charlie Munger : « Ça m'a coûté 30 millions. » Et vous ?",
-   "channel": "Devenir libre",
-   "channelId": "UClBjsBm81XAZ7jLU5Y9Bj6A",
-   "published": "2026-12-15",
-   "summary": "",
-   "tab": "people",
-   "person": "Charlie Munger",
-   "tags": [
-    "人物访谈",
-    "Charlie Munger"
-   ],
-   "minutes": 15,
-   "found": "2026-12-16",
-   "via": "people"
-  },
-  {
-   "key": "youtube:CmUDLgGT9tc",
-   "url": "https://www.youtube.com/watch?v=CmUDLgGT9tc",
-   "title": "Warren Buffett : 100 $ devenus 6,1 millions. Ses leçons pour votre épargne",
-   "channel": "Charles Gave-Université de l'Epargne",
-   "channelId": "UCaqUCTIgFDtMhBeKeeejrkA",
-   "published": "2026-12-13",
-   "summary": "100 dollars confiés à Warren Buffett en 1964 valaient 6,1 millions fin 2025. Sur la même période, l'indice américain, dividendes réinvestis, en donnait 46 000.",
-   "tab": "people",
-   "person": "Warren Buffett",
-   "tags": [
-    "人物访谈",
-    "Warren Buffett"
-   ],
-   "minutes": 62,
-   "found": "2026-12-14",
-   "via": "people"
-  },
-  {
-   "key": "youtube:C4g0m4rM2YA",
-   "url": "https://www.youtube.com/watch?v=C4g0m4rM2YA",
-   "title": "Charlie Munger: The Man Who Sat Through a 53% Crash — 99 Years",
-   "channel": "TALECONOMY",
-   "channelId": "UCLBBUSMydIA5pueUDqpxhuA",
-   "published": "2026-12-13",
-   "summary": "Two weeks before he died, a 99-year-old billionaire sat for one last interview — and talked about his dead son, not money: \"You can cry all right, but you can't quit.\" This is Charlie Munger — who rewired Warren Buffett'…",
-   "tab": "people",
-   "person": "Charlie Munger",
-   "tags": [
-    "人物访谈",
-    "Charlie Munger"
-   ],
-   "minutes": 25,
-   "found": "2026-12-14",
-   "via": "people"
-  },
-  {
-   "key": "youtube:GWleY5Y4obk",
-   "url": "https://www.youtube.com/watch?v=GWleY5Y4obk",
-   "title": "Charlie Munger: How a Lawyer Changed Warren Buffett’s Mind",
-   "channel": "Gilt Trip",
-   "channelId": "UCQoG-LuRjLNYBD4mpsoICkA",
-   "published": "2026-12-12",
-   "summary": "Charlie Munger changed how Warren Buffett invests. So how did a Los Angeles lawyer talk the world's most famous investor out of his own rules?",
-   "tab": "people",
-   "person": "Charlie Munger",
-   "tags": [
-    "人物访谈",
-    "Charlie Munger"
-   ],
-   "minutes": 19,
-   "found": "2026-12-13",
-   "via": "people"
+   "minutes": 27,
+   "found": "2026-12-17",
+   "via": "people",
+   "highlight": "张雪在售后直播中回应了风扇异响问题，坦言是工厂维修环节出现了问题并承认责任。视频记录了相关的处理与说明。",
+   "kind": "method",
+   "sports": false,
+   "firsthand": true,
+   "field": "none"
   },
   {
    "key": "youtube:Fw-0pTNyVqQ",
@@ -5915,8 +5894,13 @@
     "何超琼"
    ],
    "minutes": 61,
-   "found": "2026-12-16",
-   "via": "people"
+   "found": "2026-12-17",
+   "via": "people",
+   "highlight": "梅毅对话何超琼，游览美高梅博物馆并探讨澳门的历史文化变迁。节目梳理了从海上丝路到中西文明交流的深厚历史脉络。",
+   "kind": "judgment",
+   "sports": false,
+   "firsthand": true,
+   "field": "none"
   },
   {
    "key": "bilibili:BV16UknzEEHA",
@@ -9364,90 +9348,96 @@
  "people": {
   "王坚": {
    "keywords": "阿里云 城市大脑 院士 之江实验室 阿里巴巴 云栖",
-   "searched": "2026-12-16",
+   "searched": "2026-12-17",
    "backfill": 2,
    "youtube": "ok",
    "bilibili": "ok"
   },
   "徐新": {
    "keywords": "今日资本 投资 京东 美团 网易严选",
-   "searched": "2026-12-16",
+   "searched": "2026-12-17",
    "backfill": 2,
    "youtube": "ok",
    "bilibili": "ok"
   },
   "何超琼": {
    "keywords": "",
-   "searched": "2026-12-16",
+   "searched": "2026-12-17",
    "backfill": 2,
    "youtube": "ok",
    "bilibili": "ok"
   },
   "施一公": {
    "keywords": "",
-   "searched": "2026-12-16",
+   "searched": "2026-12-17",
    "backfill": 2,
    "youtube": "ok",
    "bilibili": "ok"
   },
   "Warren Buffett": {
    "keywords": "",
-   "searched": "2026-12-16",
+   "searched": "2026-12-17",
    "backfill": 2,
    "youtube": "ok",
    "bilibili": "ok"
   },
   "Charlie Munger": {
    "keywords": "",
-   "searched": "2026-12-16",
+   "searched": "2026-12-17",
    "backfill": 2,
    "youtube": "ok",
    "bilibili": "ok"
   },
   "姚明": {
    "keywords": "",
-   "searched": "2026-12-16",
+   "searched": "2026-12-17",
    "backfill": 2,
    "youtube": "ok",
    "bilibili": "ok"
   },
   "邓亚萍": {
    "keywords": "",
-   "searched": "2026-12-16",
+   "searched": "2026-12-17",
    "backfill": 2,
    "youtube": "ok",
    "bilibili": "ok"
   },
   "杨振宁": {
    "keywords": "",
-   "searched": "2026-12-16",
+   "searched": "2026-12-17",
    "backfill": 2,
    "youtube": "ok",
    "bilibili": "ok"
   },
   "奥尼尔": {
    "keywords": "NBA",
-   "searched": "2026-12-16",
+   "searched": "2026-12-17",
    "backfill": 2,
    "youtube": "ok",
    "bilibili": "ok"
   },
   "刘晓庆": {
    "keywords": "",
-   "searched": "2026-12-16",
+   "searched": "2026-12-17",
    "backfill": 2,
    "youtube": "ok",
    "bilibili": "ok"
   },
   "张雪": {
    "keywords": "机车 摩托车",
-   "searched": "2026-12-16",
+   "searched": "2026-12-17",
    "backfill": 2,
    "youtube": "ok",
    "bilibili": "ok"
   }
  },
  "peopleRejected": [
+  "youtube:eLt5WCgizT4",
+  "youtube:qOU2PqictrA",
+  "youtube:XZ58yGRSvyw",
+  "youtube:CmUDLgGT9tc",
+  "youtube:C4g0m4rM2YA",
+  "youtube:GWleY5Y4obk",
   "youtube:FA8ONE40SY8",
   "youtube:1FTxc_AHGI4",
   "youtube:jZn1FW6yA48",
@@ -9535,6 +9525,53 @@
  "watchAdded": [],
  "news": [
   {
+   "id": "ywqeli",
+   "lastSeen": "2026-12-17",
+   "title": "MiniMax’s New Model Sparks Valuation Rethink With 130% Rally",
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQbjBCeXdDbXpQaGI1TWtkQlRFaU1VMjJ5Z3NzUU0wNXJpajVTQTBUcncxMS11SWVfSzJyaG1ZY1RQMG9wSEpxSDBtMGhiUmJuTzJMVnVwSkpzRHhjWl82WWJtZE1ta1hEZnY4MFBFRmY2bkp4RTlsWmtpZnJTYUNMWlNnNFNOMW5zNkNqNXh1WW1XOVBqN2ZJcUNYVzNhUURMeU93LWIxQ05mNkdGSllR?oc=5",
+   "source": "Bloomberg",
+   "domain": "bloomberg.com",
+   "published": "2026-12-17",
+   "outlets": [
+    "Bloomberg"
+   ],
+   "themes": [],
+   "headlines": [
+    "MiniMax’s New Model Sparks Valuation Rethink With 130% Rally"
+   ],
+   "entities": [
+    "MiniMax"
+   ],
+   "summary": "MiniMax推出新模型后估值引发重新思考，迎来130%的飙升。这展现了中国AI企业在资本和市场上的爆发力。",
+   "meaning": "中国AI公司的快速崛起和估值重估值得持续关注，对于了解国内大模型进展和产业信心有重要参考价值。",
+   "importance": 7
+  },
+  {
+   "id": "carehr",
+   "lastSeen": "2026-12-17",
+   "title": "States sue OpenAI, Anthropic, other labs to halt frontier AI development",
+   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE51UkxPTHlUWnNYc3hQd2g3SllRZ0gyZTNhcHVKX0s1VG1pTnZfVWtuNnhabHMtOWphWVhLcWozX01abklwSUNrM0dCcy1rLUkwVHBHVk5HNVlBUi1NRF9iVHpMcnI1dmxzUWczbE1BUE1zVU5V?oc=5",
+   "source": "Axios",
+   "domain": "axios.com",
+   "published": "2026-12-16",
+   "outlets": [
+    "Axios",
+    "BBC"
+   ],
+   "themes": [],
+   "headlines": [
+    "States sue OpenAI, Anthropic, other labs to halt frontier AI development",
+    "US states sue OpenAI, Anthropic and Google to stop 'ultrahazardous' AI"
+   ],
+   "entities": [
+    "OpenAI",
+    "Anthropic"
+   ],
+   "summary": "美国多州起诉OpenAI、Anthropic等实验室，试图叫停前沿AI开发。诉讼指出其技术涉嫌“超高度危险”。",
+   "meaning": "这反映出法律界对通用AI快速发展的强力干预和合规监管压力，未来AI企业将面临更多法律与政策挑战。",
+   "importance": 6
+  },
+  {
    "id": "96ngzl",
    "lastSeen": "2026-12-16",
    "title": "Apple's AI Officially Launches in China: What Exclusive Advantages Has Alibaba's Qwen Secured?",
@@ -9552,7 +9589,34 @@
    "entities": [
     "Alibaba Qwen",
     "Apple ML Research"
-   ]
+   ],
+   "summary": "苹果AI正式在中国上线，阿里巴巴的Qwen获得了独家优势。中国AI大模型与国际巨头的深度合作落地。",
+   "meaning": "中国AI大模型成功接入国际消费级巨头的生态，标志着国产AI在商业落地和生态出海上取得重要进展。",
+   "importance": 8
+  },
+  {
+   "id": "16yvd3c",
+   "lastSeen": "2026-12-17",
+   "title": "States sue OpenAI, other AI firms alleging they launched dangerous technology",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNUXpfdTRqMEJaR1pSYXg1SG5QYkZ3Zy1xblBMRlRQa1JYTXIybktGRmhTa09KNFpaSW5VYWNfOVBMOFA2bHFLTWpjNkJGUzJXOGVwZVRsSWpWMEt0c2FhNXMtNHk5dTdXbE5vNDREVm5XV1hHVFlLU0RvT1BnOTVkVThPTTJvOWE2MmwxdFlRRHJTNEpWdDB5M2E1V016eWM0VHY4TGJWeW1YNGUxbXZCakwxNkc?oc=5",
+   "source": "The Washington Post",
+   "domain": "washingtonpost.com",
+   "published": "2026-12-16",
+   "outlets": [
+    "The Washington Post",
+    "South China Morning Post"
+   ],
+   "themes": [],
+   "headlines": [
+    "States sue OpenAI, other AI firms alleging they launched dangerous technology",
+    "4 US states sue American and Chinese AI firms over ‘abnormally dangerous’ action"
+   ],
+   "entities": [
+    "OpenAI"
+   ],
+   "summary": "美国数个州起诉美国及中国AI企业，指控其发射危险技术并采取“异常危险”的行动。诉讼矛头直指全球头部AI公司。",
+   "meaning": "跨国法律诉讼升级，对中美两国的顶尖AI研发企业构成了共同的合规与监管警示。",
+   "importance": 6
   },
   {
    "id": "hoq39k",
@@ -9571,7 +9635,10 @@
    ],
    "entities": [
     "Jeff Dean"
-   ]
+   ],
+   "summary": "Jeff Dean押注的AI驱动科学项目正接近220亿美元的估值。该项目在科学研究领域展现出巨大的商业价值。",
+   "meaning": "AI在医疗和科学研发领域的落地正在加速，高估值表明资本市场对AI赋能严肃科学抱有极高期待。",
+   "importance": 5
   },
   {
    "id": "1o99ted",
@@ -9590,7 +9657,231 @@
    ],
    "entities": [
     "Jensen Huang"
+   ],
+   "summary": "G20峰会落幕，涵盖俄乌战争、Jensen Huang（黄仁勋）、对华表态与AI监管等六大看点。全球最高级别会议聚焦AI治理。",
+   "meaning": "全球地缘政治与AI监管交织在一起，未来AI技术的发展将越来越受制于国际政治框架和监管政策。",
+   "importance": 5
+  },
+  {
+   "id": "xix4gm",
+   "lastSeen": "2026-12-17",
+   "title": "Meta planned to scan and destroy books to train AI systems, documents show",
+   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxONEhpZC1uWm14R2szQVBEMFc2akRadlNTV0NlZURKdGpSWkYyNFFKQTMtTFREb05tb1lXa3Byb3VBLThZaWdMZkJGbzhTZUl3bERuVl9YMV9PVkt1WVZ4Q2diTTZfSVVJUWFodjJwSTF6NHNfTmJteVlPQU9DNzdQRzNrWHVxWjhQTkFyZFpMNFRxQVpwUFRzOUV0SVFQSlBlajZvQmVkV3R5Z1o0RkhEeUVVNFM5c2hkSnRLLXBEWWUzQQ?oc=5",
+   "source": "The Guardian",
+   "domain": "theguardian.com",
+   "published": "2026-12-16",
+   "outlets": [
+    "The Guardian"
+   ],
+   "themes": [],
+   "headlines": [
+    "Meta planned to scan and destroy books to train AI systems, documents show"
+   ],
+   "entities": [
+    "Meta GenAI / FAIR"
+   ],
+   "summary": "文件显示Meta曾计划扫描并销毁书籍来训练AI系统。此举引发了关于版权和数据训练合规性的争议。",
+   "meaning": "通用AI发展背后的数据版权问题日益尖锐，直接关系到大模型训练的合法边界。",
+   "importance": 4
+  },
+  {
+   "id": "kim102",
+   "lastSeen": "2026-12-17",
+   "title": "Trump says he spoke to Xi about allegations against Nvidia CEO Jensen Huang",
+   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9CTVRHeTIyaWFfamZUUGJQcF9jWE81bmdMbVJ6VnN4enlTbmJ2M2szNEVTZUw5aU9ldDR0V2dHQjd4VVEwYkotbTFJRlhaYnF0TUJQcVNPRk5iam5oUWFuVHBRcElZM0VRMlHSAW9BVV95cUxNT3NqYkFYN0ZFV0ZJVHprTHpRVzJJZHkwd1IwUTlvWDg1M2xEel84bVFaZnItSy0teE1LTXFqbzJaZUxjUU1YWXpleWYyeEhTNWwtRmpsZkZSN3lHTnlBdWg5UW44TW5abzlqSlpsX2c?oc=5",
+   "source": "CNBC",
+   "domain": "cnbc.com",
+   "published": "2026-12-16",
+   "outlets": [
+    "CNBC"
+   ],
+   "themes": [],
+   "headlines": [
+    "Trump says he spoke to Xi about allegations against Nvidia CEO Jensen Huang"
+   ],
+   "entities": [
+    "Jensen Huang"
+   ],
+   "summary": "特朗普表示他曾就有关Nvidia（英伟达）CEO Jensen Huang（黄仁勋）的指控与习近平进行了交谈。中美高层对话触及芯片与AI领军人物。",
+   "meaning": "AI芯片巨头及其掌门人的动向已直接上升至大国元首外交层面，深刻影响全球AI供应链格局。",
+   "importance": 6
+  },
+  {
+   "id": "wnf5as",
+   "lastSeen": "2026-12-17",
+   "title": "OpenAI Executives Discussed Springtime IPO",
+   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPR0gxekF1OXMta3c5Q1lBa2tyQmNEaF95aWQ1ZXowSC1yWHloQW9xSk1UamN2YkxkUUtzQjRRS2RfcEVGWlpwdldlTlhhQXVkaGctUU9OODBQbFNKSm9leXh0VG44Y0NRc3B4TmRKZHQza2F4YUZpQ3VGeVVGMktPSTczaDZZRGxleUE?oc=5",
+   "source": "The Information",
+   "domain": "theinformation.com",
+   "published": "2026-12-16",
+   "outlets": [
+    "The Information"
+   ],
+   "themes": [],
+   "headlines": [
+    "OpenAI Executives Discussed Springtime IPO"
+   ],
+   "entities": [
+    "OpenAI"
+   ],
+   "summary": "OpenAI高管讨论了在春季进行IPO的可能性。这一动向标志着通用AI行业的头部商业化进入冲刺阶段。",
+   "meaning": "作为全球AI风向标，OpenAI若上市将彻底重塑整个AI行业的资本流向和商业模式。",
+   "importance": 8
+  },
+  {
+   "id": "1rkzio5",
+   "lastSeen": "2026-12-17",
+   "title": "Physical Intelligence unveils a new robot brain as OpenAI’s Skydive fuels talk of a ‘ChatGPT moment’ for robotics",
+   "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNRkVPZVNBbklBa1JYN0lxSldjeG1FVmx2RjQ4c2FURFphUng0UjRXSFhDSXJrMkJ0MFE0OElDZDB1TG5KZ0ZueW1YRGJtUmc2WEljc0pwcW5OZ0MtR2N4RHk0UlNIRUlyRUl6SG1yUUZjOUJ3VjJVYU51Q2ZOZFk5elpZS095ZW9mZWlEM0w4REtaY3dDVGpNc2hvRzFJajhZc1NOOUJaRE1nRURyY1pibEpTemFmNzY5ZjZWXzg2UEhRZEFwX3Y1MHRyUDVGTDRKMUR2N082RVlfdw?oc=5",
+   "source": "Fortune",
+   "domain": "fortune.com",
+   "published": "2026-12-16",
+   "outlets": [
+    "Fortune"
+   ],
+   "themes": [],
+   "headlines": [
+    "Physical Intelligence unveils a new robot brain as OpenAI’s Skydive fuels talk of a ‘ChatGPT moment’ for robotics"
+   ],
+   "entities": [
+    "OpenAI"
+   ],
+   "summary": "Physical Intelligence发布了全新的机器人大脑，同时OpenAI的Skydive引发了关于机器人“ChatGPT时刻”的讨论。",
+   "meaning": "具身智能和机器人AI迎来爆发前夜，这是通用AI向物理世界延伸的关键一步。",
+   "importance": 6
+  },
+  {
+   "id": "lg0r0d",
+   "lastSeen": "2026-12-17",
+   "title": "Anthropic in talks for $17 billion financing to buy Nvidia chips, source says",
+   "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPY1VaeFg4RjUwaDBiQ3I1TTl2VGFXNzh0enBhbk03Vm1EUEFIcXkxazE5aG5xNnN2VmkxY19mOGh6MHVJdjU1T08wckpVek1sQ3ZHb1pWUG0xdDZPYTFMMWMyNU90MldvTHZsMFJ2b2k2VTQwc3pELUh5M3VyQTh4TWE2V2FMSjQ3a2RCYjRxTVR5UzZwU1lHYkJTNnFzNGxrTUR2SDBkTXZkekJoYnJ4MjF5aDZRUmJBaklWa2FZTnRFRjJrcHg4a3NGZS1FdDJrN1E?oc=5",
+   "source": "Reuters",
+   "domain": "reuters.com",
+   "published": "2026-12-16",
+   "outlets": [
+    "Reuters"
+   ],
+   "themes": [],
+   "headlines": [
+    "Anthropic in talks for $17 billion financing to buy Nvidia chips, source says"
+   ],
+   "entities": [
+    "Anthropic"
    ]
+  },
+  {
+   "id": "1i8sika",
+   "lastSeen": "2026-12-17",
+   "title": "Goldman, Apollo Weigh $17 Billion Chip Debt Deal for Anthropic",
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQbks0TkZ0cE5QYUxTcFVxbTNPSkU3OFdkYnBZRERNTzZfUnBnbzdCWmFFckRGcm5PeS1fV0k2TldDcjhXck9BNEpyVndGeDRmb2o4QzhrUHhyV1o3MmxPM2FmeDFNOGVqWU5sV3ZXU1NJdndsYjVveDcxNVRnMFZtVmNTdm5KTjEtNnZjTjdmcVhIdzJUZXBHQmZIODNvN2liRnE1QlpaMXZTTWRKdGxHag?oc=5",
+   "source": "Bloomberg",
+   "domain": "bloomberg.com",
+   "published": "2026-12-16",
+   "outlets": [
+    "Bloomberg"
+   ],
+   "themes": [],
+   "headlines": [
+    "Goldman, Apollo Weigh $17 Billion Chip Debt Deal for Anthropic"
+   ],
+   "entities": [
+    "Anthropic"
+   ]
+  },
+  {
+   "id": "yl1gbf",
+   "lastSeen": "2026-12-17",
+   "title": "Google unveils Gemini Titanium, a cybersecurity AI model that found more than 100 critical vulnerabilities in 48 hours",
+   "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPSGFKV0ZYTFFrbzFjWHFHSEExbTRncVpQaHFpTU53d2pwQ0ZYRlpoczE5X3k3Z0hldV9hOVgwd3JnSXkzU3g5MXNZYUVzTVBHVUxieVRRb1FxMTlvTl9femNIUkd6VUtJRElBOXByRlVONTVJdmRIb1doaGlBSW1aNFNfQjdkMlQzdHFEYnhMY0pNaXJMNVUwOW81M0pPUmNzVVVjWTRDUGN1Xzdqbm9DM1dwdGhDZnNiRE5leWpIRXJxN0M5YUZ2b1dNbU0yX0JjbE9EUlc5VHljUnF2c25mcFJtXzI?oc=5",
+   "source": "VentureBeat",
+   "domain": "venturebeat.com",
+   "published": "2026-12-16",
+   "outlets": [
+    "VentureBeat"
+   ],
+   "themes": [],
+   "headlines": [
+    "Google unveils Gemini Titanium, a cybersecurity AI model that found more than 100 critical vulnerabilities in 48 hours"
+   ],
+   "entities": [
+    "Google DeepMind"
+   ]
+  },
+  {
+   "id": "szhdx",
+   "lastSeen": "2026-12-17",
+   "title": "Watch CNBC's full interview with Ryan Daniels, AI-native law firm Crosby CEO",
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQckpJN0phc25CWjNzd2xqNVpTcnNuUTJGWFZTVjBrS0djTnltMUtVcGJRWHFkSHRvMGw4M2VxRnl4d1VYX3R4ZXFDbkx2NzlKR1BCRVRnR0swYy0xcGpSdGI5a0RMZ2FuUnRrTFJ5SDV5V1hhV3hKUjdGT0lZZzM2TUFLNVZJdlZkbExEdnpwWVEyMFpEdjN1b2tmTTNwQ19NeV9jLU5CSWhLZ0RzNS1EODFINDVNN2ho?oc=5",
+   "source": "CNBC",
+   "domain": "cnbc.com",
+   "published": "2026-12-16",
+   "outlets": [
+    "CNBC"
+   ],
+   "themes": [
+    "法律 AI"
+   ],
+   "headlines": [
+    "Watch CNBC's full interview with Ryan Daniels, AI-native law firm Crosby CEO"
+   ],
+   "entities": []
+  },
+  {
+   "id": "te1xgh",
+   "lastSeen": "2026-12-17",
+   "title": "Buying Legal AI Starts Before the Demo",
+   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNMnJ5UzZIOE91QktVZmkwSGx4UEtlZ2x5U0xyWW1JT3pxQllqb0M0V3EtRG90VmY4SV9fdlVCQU9fNWpnMnBZN0VFN3pwYWRkNlZ5Y0ZlUTZrckJaMGc4dmRhMFVrMDBZeVphNkpBOEFxRHZnWDFhQUF6dGJXZm00ZmpaWGc1YmhoOWNJ?oc=5",
+   "source": "Artificial Lawyer",
+   "domain": "artificiallawyer.com",
+   "published": "2026-12-16",
+   "outlets": [
+    "Artificial Lawyer"
+   ],
+   "themes": [
+    "法律 AI"
+   ],
+   "headlines": [
+    "Buying Legal AI Starts Before the Demo"
+   ],
+   "entities": []
+  },
+  {
+   "id": "3u48ox",
+   "lastSeen": "2026-12-17",
+   "title": "Australian ‘AI Law Firm' Bonsai Raises $2M in Seed Round",
+   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOS1k1MGo1RmZOQm5pNXMyLU5MdEhTWGtDWk9VeTk1Wmg2NW1EWENyZUFDUkpUSlB3bDVBYXF2WlF6Rjk0TC1xd3lPc1hRd1VwSy1WN2hHRnZJX0JhV2VpZlBrQ2JlZVZFMlgybTJPeVpuc1BPUmFIRGhHZEZWY3E3QVp3YjZkU3M1WTZPQkJBZVdaVlNvNEZQV3R2MXhmdnhT?oc=5",
+   "source": "Law.com",
+   "domain": "law.com",
+   "published": "2026-12-16",
+   "outlets": [
+    "Law.com"
+   ],
+   "themes": [
+    "法律 AI"
+   ],
+   "headlines": [
+    "Australian ‘AI Law Firm' Bonsai Raises $2M in Seed Round"
+   ],
+   "entities": []
+  },
+  {
+   "id": "1xykge5",
+   "lastSeen": "2026-12-17",
+   "title": "Nvidia-backed Terray pulls in $157M series C to fuel AI drug discovery efforts",
+   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNNWtvSWpzSl9XUEZTU0xKSHptWEJOaUxWcU9ORFo0RE1NWndMVG9BekEwc21HN2k2bGpLWllJQmZvSHZ1enF6REhBMXRJNjZjQmlvdGN0VlNqYWJJOU1JRFpQUDFCMUhtdHQ4NFVwUjZneWM3QUZNeXh4bnVra0phSzdKVGpjZTduWHRpOEVuSEJEMW9BZ3NWOE51YmVrYldlZHc?oc=5",
+   "source": "Fierce Biotech",
+   "domain": "fiercebiotech.com",
+   "published": "2026-12-16",
+   "outlets": [
+    "Fierce Biotech"
+   ],
+   "themes": [
+    "医疗 AI"
+   ],
+   "headlines": [
+    "Nvidia-backed Terray pulls in $157M series C to fuel AI drug discovery efforts"
+   ],
+   "entities": []
   },
   {
    "id": "hqc1el",
@@ -9662,6 +9953,26 @@
    "summary": "OpenAI pitched new federal and global AI agencies in an exclusive report.",
    "meaning": "头部大厂积极参与推动全球与联邦级别的 AI 治理机构建立，将对未来 AI 监管政策产生深远影响。",
    "importance": 6
+  },
+  {
+   "id": "1m07oor",
+   "lastSeen": "2026-12-17",
+   "title": "Sam Altman Discussing ‘Common Limits’ on AI With US Lawmakers",
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPbHJXblNBaXhWdy1ybm1OZER4YjNvdnZzLVlDQjNGZGxPTkJ6X1RSeEtpT3M3UmltZG5kZkFqdzdMZ01sVHRRRGhiQjhJSU96aVg3Qko5b0VmWl9ENWNQbzN3dnh6N0tvLWxIai1LWVRacXJOZ18zWG1FNHBIc2J2Q0R3c1lReGQ1UkRSbEtXMV9idVZFbG5iOEpqWHVGenZWOVJEVHlHZm1fRVgwMVVNOTJ3?oc=5",
+   "source": "Bloomberg.com",
+   "domain": "bloomberg.com",
+   "published": "2026-12-15",
+   "outlets": [
+    "Bloomberg.com",
+    "Bloomberg"
+   ],
+   "themes": [],
+   "headlines": [
+    "Sam Altman Discussing ‘Common Limits’ on AI With US Lawmakers"
+   ],
+   "entities": [
+    "Sam Altman"
+   ]
   },
   {
    "id": "1t99fkj",
@@ -9796,25 +10107,6 @@
    "importance": 10
   },
   {
-   "id": "1m07oor",
-   "lastSeen": "2026-12-16",
-   "title": "Sam Altman Discussing ‘Common Limits’ on AI With US Lawmakers",
-   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPbHJXblNBaXhWdy1ybm1OZER4YjNvdnZzLVlDQjNGZGxPTkJ6X1RSeEtpT3M3UmltZG5kZkFqdzdMZ01sVHRRRGhiQjhJSU96aVg3Qko5b0VmWl9ENWNQbzN3dnh6N0tvLWxIai1LWVRacXJOZ18zWG1FNHBIc2J2Q0R3c1lReGQ1UkRSbEtXMV9idVZFbG5iOEpqWHVGenZWOVJEVHlHZm1fRVgwMVVNOTJ3?oc=5",
-   "source": "Bloomberg.com",
-   "domain": "bloomberg.com",
-   "published": "2026-12-15",
-   "outlets": [
-    "Bloomberg.com"
-   ],
-   "themes": [],
-   "headlines": [
-    "Sam Altman Discussing ‘Common Limits’ on AI With US Lawmakers"
-   ],
-   "entities": [
-    "Sam Altman"
-   ]
-  },
-  {
    "id": "1c0e4zf",
    "lastSeen": "2026-12-16",
    "title": "OpenAI built up to Skydive through voice, agents and a browser",
@@ -9872,34 +10164,16 @@
    ]
   },
   {
-   "id": "1fl87rt",
-   "lastSeen": "2026-12-16",
-   "title": "Why OpenAI's GPT-6.3 Astra, Skydive releases make me more bullish on the future of voice AI",
-   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPTE11Q2E0RkJ6VEtfQ2s4ejFjYV9Ocm5FZUJTWEw1dEd1UmhBZ3NxdERsam1EZmlWQ0R2RDUzZUQwSnRZLW9RN2lyYm9zQzVSREZpbGlPQklOTGJjclQwbXg1Y09ZUWt3TnNabENDRDV0cUVFa19tamcwbGFQbjRVREl2RUVrUDI3cXVLN3g0bkpmX3RXNkduM0p3THJFd3ljU2ZRY1pucE5mb2ZfaW84RmFGWC1YWXZtc0pKMlFn?oc=5",
-   "source": "Fortune",
-   "domain": "fortune.com",
-   "published": "2026-12-15",
-   "outlets": [
-    "Fortune"
-   ],
-   "themes": [],
-   "headlines": [
-    "Why OpenAI's GPT-6.3 Astra, Skydive releases make me more bullish on the future of voice AI"
-   ],
-   "entities": [
-    "OpenAI"
-   ]
-  },
-  {
    "id": "1f3jcou",
-   "lastSeen": "2026-12-15",
+   "lastSeen": "2026-12-17",
    "title": "China law firm blames lawyer’s exhaustion death on AI-fuelled client harassment",
    "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQRHoteUpwTGpoUGtqVC1DZjB6Ny1xRXpCWHFIVEZ3M0J0MEJDTVRnYVBQWkJLeDkxN1JTbVh6U0tBZUZsc3RSOGIyZ3hVcmVpeEpNOFNiRThWU0FQZjFPU3VrdWtlc0hKN2R6ZGI2S054bS12WWNGWEtEUWhFTW9SdWstVXZSbm1sQW1RN2xIOWZJWU42cHRsRWNieF9kLWl4V1YwZS00VlBDeE5UUEM3Y0xlOG40Z0RfY0RRSy1XNHhWY0xuVUlKWlM3Ylh4Y3JzQmhoWkdDUnI1azlJNFdwNmx6WmRRNFJXdlYwcmN4ONIB7wFBVV95cUxObmN1blAybzZoOU1TVlhPaFBZeDZwVndFUkJYVjVzRW9uUW1ZbTV1MUZwcUlVQmpUamNQQk85aEJ5YzlCZ2dqcUl4UWRDVDhuMGdUMWJld1ZsaUVXUDA3T3ZnSVNQR0ZqUnZwaW0weUJkcHhWSTIwUllWUFhPVWRIY0xaeHZrSU5VZTZZeE13QmV5ZjdxaW5rNlBMYmJ1V1R2b2t6VlRzTnpSVzBoajhSZi0zbmwwYW4xZVh0SGZkV1BKVmU0ME9OTGw3UjRJU3puVEE2Q1ZhQ0hRZzV1TGtILWNJN2lNUDdEVDMyOGllOA?oc=5",
    "source": "South China Morning Post",
    "domain": "scmp.com",
    "published": "2026-12-15",
    "outlets": [
-    "South China Morning Post"
+    "South China Morning Post",
+    "SCMP"
    ],
    "themes": [
     "法律 AI"
@@ -9911,6 +10185,82 @@
    "summary": "A China law firm blamed a lawyer's exhaustion death on AI-fuelled client harassment.",
    "meaning": "这直接关联法律 AI 与职场法律风险，反映了技术普及给法律从业者带来的全新压力与伦理挑战。",
    "importance": 9
+  },
+  {
+   "id": "lwixo4",
+   "lastSeen": "2026-12-17",
+   "title": "OpenAI’s leaders are pushing for a new federal agency to regulate AI tech",
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPODlrZF9hTHl0ZGJPSGVaR2lmaWZMU3U3OHpfZmcxdVRSbXFJLTMtQjNHLVM0dDlBTWRxUVFiQ0hGLThHX1pBS3k4UVBQcUNUX0x5cVZPUU9vcFg1VTlCczQ0c1VSR2FyMmxvOE9sZGNBSWs3TmJXM01BVWJDbHJ5Q2ozdHpQNkZ2MWlLYU5rS2dBZUdMSE8tSEZmaw?oc=5",
+   "source": "AP News",
+   "domain": "apnews.com",
+   "published": "2026-12-15",
+   "outlets": [
+    "AP News"
+   ],
+   "themes": [],
+   "headlines": [
+    "OpenAI’s leaders are pushing for a new federal agency to regulate AI tech"
+   ],
+   "entities": [
+    "OpenAI"
+   ]
+  },
+  {
+   "id": "f9posv",
+   "lastSeen": "2026-12-17",
+   "title": "OpenAI wants Congress to do something about the US startups helping train Chinese tech companies' AI",
+   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNS1lUaHdGYk0zLVFUZFp1Uy1TM3lTZGJndjlIemVXNE51QmZGdk5RMjZVdTdZenJvZ0ZmZFFzS2cwSkhFUnpQWHJJZ01QSGVQOGExYmtLYkp1Z2FLZHhiTVFXVjRKV3NMZEo3OFM4bXh3dWg4SUJLalhpRkZ3T2RGckpma2FDNmN6VkZkWllkSkI3RWp2d1R2OTZoRW42Q3c?oc=5",
+   "source": "Business Insider",
+   "domain": "businessinsider.com",
+   "published": "2026-12-15",
+   "outlets": [
+    "Business Insider"
+   ],
+   "themes": [],
+   "headlines": [
+    "OpenAI wants Congress to do something about the US startups helping train Chinese tech companies' AI"
+   ],
+   "entities": [
+    "OpenAI"
+   ]
+  },
+  {
+   "id": "17ut2zy",
+   "lastSeen": "2026-12-17",
+   "title": "马斯克转发的AI游戏，28岁辍学小哥7天收入近千万",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5SZzJxeUJWbmFNQU8tNU9LZ3N1Z3dpU2JaRE1EWGxBRG41bGkxeEFhLTBvb2xSeG4zeXFOSUlIVFZPWUtLUkYzNzZ5TUJIejZnZWwySjQyR0dQejFMM2U2Ng?oc=5",
+   "source": "ThePaper.cn",
+   "domain": "thepaper.cn",
+   "published": "2026-12-15",
+   "outlets": [
+    "ThePaper.cn"
+   ],
+   "themes": [],
+   "headlines": [
+    "马斯克转发的AI游戏，28岁辍学小哥7天收入近千万"
+   ],
+   "entities": [
+    "Elon Musk"
+   ]
+  },
+  {
+   "id": "1adcddk",
+   "lastSeen": "2026-12-17",
+   "title": "Anthropic CEO Spending More Time on AI Lab’s Biology Work",
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNQXZnR3p6cVVPVmtKb09rcFhrSnhTZmp1RnhwN016b0M4WnlOS0IyNXJ4QVdGTmVWWE54WkNKOXlLRjB1V24xQWlmWXZXaW9jODZpR2d2VDlZZ0U2QnQ1a3ZFdkJIRmI0VDBSNWg2MHJpR1NHbmw1WmlVRmVtUXZsSkhMMHBLaE81ZUJZMDAzWGVwMk1oQ1pjSWdNNGdzNGR1TVBCVUtJUnFDc2VoRmpZdDlkM1M4dw?oc=5",
+   "source": "Bloomberg",
+   "domain": "bloomberg.com",
+   "published": "2026-12-15",
+   "outlets": [
+    "Bloomberg"
+   ],
+   "themes": [],
+   "headlines": [
+    "Anthropic CEO Spending More Time on AI Lab’s Biology Work"
+   ],
+   "entities": [
+    "Anthropic"
+   ]
   },
   {
    "id": "9knq98",
@@ -10008,6 +10358,48 @@
    "entities": []
   },
   {
+   "id": "tufgd9",
+   "lastSeen": "2026-12-17",
+   "title": "'Housing recession' goes viral: What real estate agents need to know now",
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFA3ZnpkODdqX09MaGZMdXlQVDJJeVpVSXNrcFRDZlJaeVBST1dTcEwwYk5QcnZnRldVeGtyT3NoYXRUX2Z0aGc5X3BDS2NkZFBBTUVKczcyOWxPdlN5VkF4ZUY0TXEzcnM?oc=5",
+   "source": "Inman Real Estate News",
+   "domain": "inman.com",
+   "published": "2026-12-15",
+   "outlets": [
+    "Inman Real Estate News"
+   ],
+   "themes": [
+    "房产 AI"
+   ],
+   "headlines": [
+    "'Housing recession' goes viral: What real estate agents need to know now"
+   ],
+   "entities": []
+  },
+  {
+   "id": "o8pg5m",
+   "lastSeen": "2026-12-17",
+   "title": "Google Launches Gemini AI Agent to Compete With Meta, OpenAI",
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQR3JxNzNvVEc4Z2hGS2lUM1ZWSDNubTRoSVFveVd1YlJ3VF9GRXpBT3d2aGowTGVLS3M3b3JIdDJxSkJvRzBfZ1E4UDBScjBtWVRGQVNnTU0xdTF1OGp5bnFKRDNrQkRjckxhajFEZWU3LU9BZkJYSWpTVGM4SWx4QjlfcXBET0kzZUlxRUs0em9NYmJMM21IVU9OZFNyZkdqTUwtZlZBRjM0bHNJX0Iw?oc=5",
+   "source": "Bloomberg",
+   "domain": "bloomberg.com",
+   "published": "2026-12-14",
+   "outlets": [
+    "Business Insider",
+    "Bloomberg"
+   ],
+   "themes": [],
+   "headlines": [
+    "Google's new Gemini AI agent is betting on a killer advantage over Meta's Muse",
+    "Google Launches Gemini AI Agent to Compete With Meta, OpenAI"
+   ],
+   "entities": [
+    "OpenAI",
+    "Google DeepMind",
+    "Meta GenAI / FAIR"
+   ]
+  },
+  {
    "id": "1j0oa4u",
    "lastSeen": "2026-12-16",
    "title": "DeepSeek Releases AI Upgrade Trained on Nvidia, Huawei Chips",
@@ -10031,14 +10423,15 @@
   },
   {
    "id": "1ev59mh",
-   "lastSeen": "2026-12-14",
+   "lastSeen": "2026-12-17",
    "title": "OpenAI Bombshell: Sam Altman Poised to Lose CEO Position Again - Latest Leadership Shakeup News",
    "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1iSzdUcjYwLWh3d3UwYkN3UnBZX3hqX0R6VkZ5YzhGLWlaM0JIUG5yRlFtbGhJdXpHMzRqRHJJbG1GeGpmY0VvVWRuaEpfcUt6Yk1v?oc=5",
    "source": "eu.36kr.com",
    "domain": "eu.36kr.com",
    "published": "2026-12-14",
    "outlets": [
-    "eu.36kr.com"
+    "eu.36kr.com",
+    "36Kr"
    ],
    "themes": [],
    "headlines": [
@@ -10270,7 +10663,10 @@
    ],
    "entities": [
     "Anthropic"
-   ]
+   ],
+   "summary": "多家主流银行近期开始对Anthropic进行股票研究覆盖，并给出了买入评级。",
+   "meaning": "这反映出资本市场对Anthropic商业价值的高度认可，作为通用AI领域的头部企业，其发展动向值得持续关注。",
+   "importance": 7
   },
   {
    "id": "13fqtzg",
@@ -10291,7 +10687,10 @@
    ],
    "entities": [
     "Anthropic"
-   ]
+   ],
+   "summary": "Legal AI Insider报道称，Anthropic正在吸引注重氛围编程的律师群体。",
+   "meaning": "展示了法律AI在细分律师群体中的应用进展，说明AI工具正更深入地渗透到法律行业日常工作中。",
+   "importance": 6
   },
   {
    "id": "kqglp3",
@@ -10311,7 +10710,10 @@
    "headlines": [
     "十年内治愈癌症？AI制药生成分子时间缩至原来三分之一，临床成功率或仍有待验证"
    ],
-   "entities": []
+   "entities": [],
+   "summary": "有观点探讨十年内治愈癌症的可能性，指出AI制药生成分子的时间缩短至原来的三分之一，但临床成功率仍有待验证。",
+   "meaning": "这是医疗AI和药物研发领域的重要进展与现实挑战，直接关系到AI在医疗行业落地的实际成效。",
+   "importance": 8
   },
   {
    "id": "1c5lbho",
@@ -10330,7 +10732,54 @@
    ],
    "entities": [
     "Microsoft AI"
-   ]
+   ],
+   "summary": "Microsoft尽管承认其AI技术落后于行业同行，但其股价仍然上涨。",
+   "meaning": "说明资本市场对微软的整体商业生态信心依然较强，通用AI竞争格局复杂，技术落后暂未直接拖累股价。",
+   "importance": 5
+  },
+  {
+   "id": "bng3lm",
+   "lastSeen": "2026-12-17",
+   "title": "梁文锋，来抢机器人的饭碗了",
+   "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1FcUtFcVI4d281aE1PTjdLSEpyR2RwUHo0d1ZYcEMxRzM5LVpHWDg0RFZmSVFYZkpPZG5OOGtHSUtObmJuQ08zRmVybDJTdw?oc=5",
+   "source": "36氪",
+   "domain": "m.36kr.com",
+   "published": "2026-12-14",
+   "outlets": [
+    "36氪"
+   ],
+   "themes": [],
+   "headlines": [
+    "梁文锋，来抢机器人的饭碗了"
+   ],
+   "entities": [
+    "Liang Wenfeng"
+   ],
+   "summary": "梁文锋相关动态显示其正切入机器人领域。",
+   "meaning": "中国AI领军人物的跨界动作值得关注，可能带来AI与具身智能结合的新突破。",
+   "importance": 6
+  },
+  {
+   "id": "36bxnf",
+   "lastSeen": "2026-12-17",
+   "title": "Anthropic CEO Says Risk Of AI Wiping Out Humanity Is ‘Much Lower’ Than 10%",
+   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNczA0THNOcmloYXFQRFV2eUUzN1hEOEdNWkZNbG4zWnZuWE5ic0tyYzB5X0E0RTBfY1dWVDFWQTBXaEVGRm9OcGNhQ0pxUFVJekJhNFhBR3pjSXFLRUNMcDVlWGh5QWRkQkFJMnpWMkhDNDlWTUExNEZpVjIyem5YNmQ4TmUyWGZ2ZGpfekk5bmVLNnUxeVQyckEyczVBUThIRWJNN1ducDA0R0lCMUlBQXgxYVFod2VrbDZZNlVvZDlUTUk?oc=5",
+   "source": "Forbes",
+   "domain": "forbes.com",
+   "published": "2026-12-14",
+   "outlets": [
+    "Forbes"
+   ],
+   "themes": [],
+   "headlines": [
+    "Anthropic CEO Says Risk Of AI Wiping Out Humanity Is ‘Much Lower’ Than 10%"
+   ],
+   "entities": [
+    "Anthropic"
+   ],
+   "summary": "Anthropic CEO表示，AI消灭人类的风险远低于10%。",
+   "meaning": "行业领军人物对AI安全风险的最新评估，有助于缓解公众焦虑并引导理性看待AI发展。",
+   "importance": 4
   },
   {
    "id": "q281fc",
@@ -10371,7 +10820,10 @@
    "headlines": [
     "I’m a legal AI CEO, and I believe that AI watermarks are missing the mark, and will be irrelevant in a year"
    ],
-   "entities": []
+   "entities": [],
+   "summary": "某法律AI公司CEO认为，AI水印没有达到预期效果，且一年内将变得无关紧要。",
+   "meaning": "来自法律AI从业者的行业反思，提示我们审视当前AI监管和技术标识的实际效用。",
+   "importance": 4
   },
   {
    "id": "1a2w9zl",
@@ -10390,7 +10842,10 @@
    "headlines": [
     "Legal AI’s Adoption Gap Is Turning Software Vendors Into Service Firms"
    ],
-   "entities": []
+   "entities": [],
+   "summary": "法律AI的采用差距正迫使软件供应商转型为服务公司。",
+   "meaning": "揭示了法律AI在医院或企业落地过程中的现实阻碍与商业模式调整，对理解垂直行业AI落地很有参考价值。",
+   "importance": 5
   },
   {
    "id": "1xpxri7",
@@ -10409,7 +10864,10 @@
    "headlines": [
     "2000亿AI制药实验室红利 注定仅少数玩家可抢占行业风口"
    ],
-   "entities": []
+   "entities": [],
+   "summary": "行业分析指出2000亿AI制药实验室红利注定仅少数玩家可抢占。",
+   "meaning": "医疗AI和药物研发领域的资本与市场集中度高，提示行业竞争的残酷性。",
+   "importance": 7
   },
   {
    "id": "ohknrf",
@@ -10520,7 +10978,10 @@
    "headlines": [
     "AI智能床垫：舒达们的“睡眠革命”，还是万元智商税？"
    ],
-   "entities": []
+   "entities": [],
+   "summary": "市场探讨AI智能床垫究竟是睡眠革命还是智商税。",
+   "meaning": "直接关系到个人健康AI和智能家居产品在普通消费者日常生活中的实用性与真实价值。",
+   "importance": 8
   },
   {
    "id": "5q2z9u",
@@ -10894,6 +11355,49 @@
    "importance": 6
   },
   {
+   "id": "1wxgufz",
+   "lastSeen": "2026-12-17",
+   "title": "马斯克：未来两至三年AI智能体Token消耗量将达人类用户1000倍",
+   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5iNFoxN3UzUm5WN0U3MEV5YUF3TjR1UTV1MlBCZkx3QkFDMng5dFo1ZEdGaDhnUTIzcklPUDJ1cGZtOUZBZGNPWTJqNmJpa3NJOHdjUldWSnlkdEk?oc=5",
+   "source": "36氪",
+   "domain": "m.36kr.com",
+   "published": "2026-12-11",
+   "outlets": [
+    "36氪",
+    "36Kr"
+   ],
+   "themes": [],
+   "headlines": [
+    "马斯克：未来两至三年AI智能体Token消耗量将达人类用户1000倍"
+   ],
+   "entities": [
+    "Elon Musk"
+   ],
+   "summary": "马斯克表示，未来两至三年内AI智能体（Agent）的Token消耗量将达到人类用户的1000倍。",
+   "meaning": "揭示了AI智能体算力和资源需求的爆发式增长趋势，对理解通用AI的发展规模极具参考价值。",
+   "importance": 8
+  },
+  {
+   "id": "1fl87rt",
+   "lastSeen": "2026-12-16",
+   "title": "Why OpenAI's GPT-6.3 Astra, Skydive releases make me more bullish on the future of voice AI",
+   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPTE11Q2E0RkJ6VEtfQ2s4ejFjYV9Ocm5FZUJTWEw1dEd1UmhBZ3NxdERsam1EZmlWQ0R2RDUzZUQwSnRZLW9RN2lyYm9zQzVSREZpbGlPQklOTGJjclQwbXg1Y09ZUWt3TnNabENDRDV0cUVFa19tamcwbGFQbjRVREl2RUVrUDI3cXVLN3g0bkpmX3RXNkduM0p3THJFd3ljU2ZRY1pucE5mb2ZfaW84RmFGWC1YWXZtc0pKMlFn?oc=5",
+   "source": "Fortune",
+   "domain": "fortune.com",
+   "published": "2026-12-11",
+   "outlets": [
+    "Fortune"
+   ],
+   "themes": [],
+   "headlines": [
+    "Why OpenAI's GPT-6.3 Astra, Skydive releases make me more bullish on the future of voice AI",
+    "OpenAI launches new flagship model GPT-6.3 Astra"
+   ],
+   "entities": [
+    "OpenAI"
+   ]
+  },
+  {
    "id": "11tkrlj",
    "lastSeen": "2026-12-11",
    "title": "Why Reid Hoffman and Greg Brockman think AI could force us to rewrite the internet before a 2027 ‘cyber hurricane’",
@@ -11181,50 +11685,6 @@
    "importance": 5
   },
   {
-   "id": "1wxgufz",
-   "lastSeen": "2026-12-15",
-   "title": "马斯克：未来两至三年AI智能体Token消耗量将达人类用户1000倍",
-   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5iNFoxN3UzUm5WN0U3MEV5YUF3TjR1UTV1MlBCZkx3QkFDMng5dFo1ZEdGaDhnUTIzcklPUDJ1cGZtOUZBZGNPWTJqNmJpa3NJOHdjUldWSnlkdEk?oc=5",
-   "source": "36氪",
-   "domain": "m.36kr.com",
-   "published": "2026-12-11",
-   "outlets": [
-    "36氪"
-   ],
-   "themes": [],
-   "headlines": [
-    "马斯克：未来两至三年AI智能体Token消耗量将达人类用户1000倍"
-   ],
-   "entities": [
-    "Elon Musk"
-   ],
-   "summary": "马斯克表示，未来两至三年内AI智能体（Agent）的Token消耗量将达到人类用户的1000倍。",
-   "meaning": "揭示了AI智能体算力和资源需求的爆发式增长趋势，对理解通用AI的发展规模极具参考价值。",
-   "importance": 8
-  },
-  {
-   "id": "d6al0i",
-   "lastSeen": "2026-12-16",
-   "title": "TIME 2026 Person of the Year: Exclusive Honor for the Father of Claude",
-   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9JVk1wWjgyZ2MtdjdfN195a0hzTDV6OXFFMFZJTFZUM1R1eXJ6R0Mzbm0za244TGxCZUczMVNhWWs2OUJDdXVwMWhWYnFVbjY1Y2Jn?oc=5",
-   "source": "36Kr",
-   "domain": "eu.36kr.com",
-   "published": "2026-12-11",
-   "outlets": [
-    "36Kr"
-   ],
-   "themes": [],
-   "headlines": [
-    "TIME 2026 Person of the Year: Exclusive Honor for the Father of Claude"
-   ],
-   "entities": [
-    "Anthropic"
-   ],
-   "summary": "《时代》杂志将Claude之父评为2026年度人物。",
-   "meaning": "标志着AI大模型领军人物及大模型技术在社会和主流文化中达到了极高的认可度。",
-   "importance": 5
-  },
-  {
    "id": "1umhywe",
    "lastSeen": "2026-12-16",
    "title": "英国云服务商项目融资受阻，马斯克称AI数据中心债务危机“已经来了”",
@@ -11245,6 +11705,25 @@
    "summary": "英国云服务商项目融资受阻，马斯克称AI数据中心债务危机“已经来了”。",
    "meaning": "提示了AI基础设施建设面临的资金与债务风险，对行业底层投资具有警示意义。",
    "importance": 6
+  },
+  {
+   "id": "19oyicv",
+   "lastSeen": "2026-12-17",
+   "title": "梁文锋为何偏爱机器人“胚胎”？",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9xWjl1STl5aWFwZ2FPcW1kQTk2UEVMbXVJVkdjYTMydTRTZE8tTllpNW56U1dIaDJFc3k4Q1lMa0VsdzlnSm5Zd1NXVW1EQUt6ZE5TMVNrQmNSSmg5Wl91aA?oc=5",
+   "source": "ThePaper.cn",
+   "domain": "thepaper.cn",
+   "published": "2026-12-11",
+   "outlets": [
+    "ThePaper.cn"
+   ],
+   "themes": [],
+   "headlines": [
+    "梁文锋为何偏爱机器人“胚胎”？"
+   ],
+   "entities": [
+    "Liang Wenfeng"
+   ]
   },
   {
    "id": "1puz23g",
@@ -11380,7 +11859,7 @@
   },
   {
    "id": "d6al0i",
-   "lastSeen": "2026-12-15",
+   "lastSeen": "2026-12-17",
    "title": "Anthropic CEO Dario Amodei named Time's 'Person of the Year'",
    "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQMjV6WG1BUDY5eGE1SWFZX1NwTV9WRDVLNEd1b0U5NFZ6UTdZaWVLMEQ2OExRQ2xiLUxmUFlZSVl4V1hRWHF5dkZ3ZzNmUElocXBXWXVmcERvdUFDWnB2ZVVuUlVCN3ZPZWtacEpVd1FVa3JySmRLbkZORGthVUdpekpQaU41YXJFUFlCanFaVE1hUF9IUE1LSTJWWkVQQzF5ejBIVHlTZkpab0ZTX2c?oc=5",
    "source": "Reuters",
@@ -11397,7 +11876,8 @@
     "Forbes",
     "Quartz",
     "Business Insider",
-    "Axios"
+    "Axios",
+    "SCMP"
    ],
    "themes": [],
    "headlines": [
@@ -11417,6 +11897,37 @@
    "summary": "Anthropic 的创始人被 TIME 评为 2026 年度人物并获得独家荣誉。",
    "meaning": "这标志着 Anthropic 及其掌门人在全球科技话语权和通用 AI 领域的影响力达到了新高度。",
    "importance": 6
+  },
+  {
+   "id": "d6al0i",
+   "lastSeen": "2026-12-17",
+   "title": "Anthropic CEO Dario Amodei named Time's 'Person of the Year'",
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQMjV6WG1BUDY5eGE1SWFZX1NwTV9WRDVLNEd1b0U5NFZ6UTdZaWVLMEQ2OExRQ2xiLUxmUFlZSVl4V1hRWHF5dkZ3ZzNmUElocXBXWXVmcERvdUFDWnB2ZVVuUlVCN3ZPZWtacEpVd1FVa3JySmRLbkZORGthVUdpekpQaU41YXJFUFlCanFaVE1hUF9IUE1LSTJWWkVQQzF5ejBIVHlTZkpab0ZTX2c?oc=5",
+   "source": "Reuters",
+   "domain": "reuters.com",
+   "published": "2026-12-10",
+   "outlets": [
+    "36Kr",
+    "The Washington Post",
+    "Reuters",
+    "Business Insider",
+    "The Guardian"
+   ],
+   "themes": [],
+   "headlines": [
+    "TIME 2026 Person of the Year: Exclusive Honor for the Father of Claude",
+    "Time magazine names Anthropic CEO Dario Amodei its 2026 Person of the Year",
+    "Anthropic CEO Dario Amodei named Time's 'Person of the Year'",
+    "12 Takeaways From Anthropic CEO Dario Amodei's '60 Minutes' Interview",
+    "Time magazine names Anthropic CEO Dario Amodei ‘Person of the Year’"
+   ],
+   "entities": [
+    "Dario Amodei",
+    "Anthropic"
+   ],
+   "summary": "《时代》杂志将Claude之父评为2026年度人物。",
+   "meaning": "标志着AI大模型领军人物及大模型技术在社会和主流文化中达到了极高的认可度。",
+   "importance": 5
   },
   {
    "id": "d6al0i",
@@ -11538,6 +12049,33 @@
    "importance": 8
   },
   {
+   "id": "1g3q6sc",
+   "lastSeen": "2026-12-17",
+   "title": "Anthropic’s Rally and OpenAI’s IPO Timing",
+   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOcU1ZQ1Z6Vi04cGhCQ0JFa2tBdnNMVnhxdnZrYi1nSGg1a2diMEg5dk9HSURzcS1zUTM4dnpZQkNVcE9Xd0IyYWk5bGU3RExaTVVkaEM2NFVxNGJsNHdXUExYWHpqd21kYWpmUjJCRjhGSGVnQXdEd2wyanNWM194U3N1UVJfQkdlbEFrRWpwSWR5YndSd2c?oc=5",
+   "source": "The Information",
+   "domain": "theinformation.com",
+   "published": "2026-12-10",
+   "outlets": [
+    "qz.com",
+    "The Information",
+    "Business Insider"
+   ],
+   "themes": [],
+   "headlines": [
+    "Dario Amodei built Anthropic from an OpenAI exit to a Nasdaq IPO",
+    "Anthropic’s Rally and OpenAI’s IPO Timing",
+    "OpenAI Eyes Early 2027 IPO After Anthropic's Successful Debut"
+   ],
+   "entities": [
+    "OpenAI",
+    "Anthropic"
+   ],
+   "summary": "Dario Amodei built Anthropic from an OpenAI exit to a Nasdaq IPO. This traces the massive financial and corporate trajectory of the company.",
+   "meaning": "A major milestone in the commercialization of generative AI, demonstrating the massive valuation and market readiness of top AI labs.",
+   "importance": 6
+  },
+  {
    "id": "14kdvfm",
    "lastSeen": "2026-12-10",
    "title": "T早报｜黄仁勋工资降为1美元；阿里巴巴成立企业AI事业部；ChatGPT新增危险对话干预机制",
@@ -11586,28 +12124,27 @@
    "importance": 8
   },
   {
-   "id": "1g3q6sc",
-   "lastSeen": "2026-12-13",
-   "title": "Dario Amodei built Anthropic from an OpenAI exit to a Nasdaq IPO",
-   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9jRmJqTW12NWNmX3M4SGJKdUw2dVF5NXk3RDBJN1piVVFET1VtVFNOSExXNmR0OVFGRmFQUV9nazVvTkVLRDlYMU0xeDk0bThkUTlCV0RiU2VhTTg?oc=5",
-   "source": "qz.com",
-   "domain": "qz.com",
+   "id": "1qvxicg",
+   "lastSeen": "2026-12-17",
+   "title": "Read Nvidia CEO Jensen Huang’s Message to Intelligence Committee",
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQcHFSVk85NWlfWUZIUXNWb2QzREZZak5teE9CVVRFTHBRSy0tbEo1aGtRUHZheF9WemJOVXE0VWtNd19BQVRxdVlPNl9HNThDcDFsMXdxbVZua0FXbjFkTFFSSTQ0QThVampDenFldmRBMVZGb2RCR0JPa3hNWU9PeWxuSGxQdUZMV0pIc1h5eTBzWWx4Ym1IVEVrTGFkRnQtTVpucUVfLVJUVzdnZlhzaUI4Z2hVdw?oc=5",
+   "source": "Bloomberg",
+   "domain": "bloomberg.com",
    "published": "2026-12-10",
    "outlets": [
-    "qz.com"
+    "CNBC",
+    "Bloomberg",
+    "Business Insider"
    ],
    "themes": [],
    "headlines": [
-    "Dario Amodei built Anthropic from an OpenAI exit to a Nasdaq IPO"
+    "Nvidia CEO 'Jensen Huang was focused on one thing: cash over country,' Rep. Gottheimer says",
+    "Read Nvidia CEO Jensen Huang’s Message to Intelligence Committee",
+    "Read CEO Jensen Huang's statement to Congress, which outlines a major shift in Nvidia's business model"
    ],
    "entities": [
-    "Dario Amodei",
-    "OpenAI",
-    "Anthropic"
-   ],
-   "summary": "Dario Amodei built Anthropic from an OpenAI exit to a Nasdaq IPO. This traces the massive financial and corporate trajectory of the company.",
-   "meaning": "A major milestone in the commercialization of generative AI, demonstrating the massive valuation and market readiness of top AI labs.",
-   "importance": 6
+    "Jensen Huang"
+   ]
   },
   {
    "id": "2ydfvh",
@@ -11835,6 +12372,44 @@
    "importance": 4
   },
   {
+   "id": "1iobxh0",
+   "lastSeen": "2026-12-17",
+   "title": "Jensen Huang unveils sweeping plan to combat Nvidia chip diversion",
+   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPaHEtUm95bzl1dDVzaTd1eEVsYjctdF9hcGo5bTdrLWlnWWt1VEwwOFNrWS1WR2lzdlUtM0Q3Q2JkLTk3MWdSWkFqUGFGXzIwekFMY2t2NFdPSTFyUzlDMHlFTS1aVlJzNHhaMXdLcFQ0SnR2T1FtUEdKNmpWNUcxWHVB?oc=5",
+   "source": "Axios",
+   "domain": "axios.com",
+   "published": "2026-12-10",
+   "outlets": [
+    "Axios"
+   ],
+   "themes": [],
+   "headlines": [
+    "Jensen Huang unveils sweeping plan to combat Nvidia chip diversion"
+   ],
+   "entities": [
+    "Jensen Huang"
+   ]
+  },
+  {
+   "id": "ddm38c",
+   "lastSeen": "2026-12-17",
+   "title": "Nvidia’s Jensen Huang forfeited up to $189 million when he resigned, will take $1 salary",
+   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBzTjR6THFhMHlqM0NSSC1mWjZBTnU1Z3FUazNPLWZiV01UcTRCdGpwTWlnMW16MERHRkF3aUF1dGc2SEtfTE9zR0U1NERyZUlzN1lTNG9TaXIySXBVa2p3WUdTTXVyeFA00gFuQVVfeXFMT2Jla0RHODFsdURna2tpWF9ZMmJUVXRGNGZtQ2c1dEUtZVo1aXg2Ui03LU5OTWRIV3BJZjZXWW9RMzNySmQ3Y2oyQ3ZJU2RRQ2Y0ODZiZzV3UGF4emxlZDlLaVBkMU9tUk9pTmxtUFE?oc=5",
+   "source": "CNBC",
+   "domain": "cnbc.com",
+   "published": "2026-12-10",
+   "outlets": [
+    "CNBC"
+   ],
+   "themes": [],
+   "headlines": [
+    "Nvidia’s Jensen Huang forfeited up to $189 million when he resigned, will take $1 salary"
+   ],
+   "entities": [
+    "Jensen Huang"
+   ]
+  },
+  {
    "id": "ng9hh2",
    "lastSeen": "2026-12-10",
    "title": "大模型说错话，能告平台吗？#田间问诊",
@@ -11987,643 +12562,25 @@
    "summary": "Medscape扩展了其临床AI功能，旨在帮助医生应对相互冲突的临床证据。这为临床决策支持提供了新的AI工具。",
    "meaning": "展示了医疗AI在辅助诊断和处理复杂临床证据上的具体落地，有助于提升医疗行业的诊断效率和准确性。",
    "importance": 8
-  },
-  {
-   "id": "yq87vs",
-   "lastSeen": "2026-12-16",
-   "title": "Read Nvidia CEO Jensen Huang’s Message to Intelligence Committee",
-   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQcHFSVk85NWlfWUZIUXNWb2QzREZZak5teE9CVVRFTHBRSy0tbEo1aGtRUHZheF9WemJOVXE0VWtNd19BQVRxdVlPNl9HNThDcDFsMXdxbVZua0FXbjFkTFFSSTQ0QThVampDenFldmRBMVZGb2RCR0JPa3hNWU9PeWxuSGxQdUZMV0pIc1h5eTBzWWx4Ym1IVEVrTGFkRnQtTVpucUVfLVJUVzdnZlhzaUI4Z2hVdw?oc=5",
-   "source": "Bloomberg",
-   "domain": "bloomberg.com",
-   "published": "2026-12-09",
-   "outlets": [
-    "36Kr",
-    "TechCrunch",
-    "Bloomberg",
-    "AP News",
-    "Business Insider",
-    "The New York Times",
-    "CNBC"
-   ],
-   "themes": [],
-   "headlines": [
-    "Following Jensen Huang, Sam Altman Faces Potential CEO Ouster – Is a Massive AI Industry Shake-Up Imminent?",
-    "Nvidia has reduced CEO Jensen Huang’s salary to $1",
-    "Read Nvidia CEO Jensen Huang’s Message to Intelligence Committee",
-    "Nvidia CEO Jensen Huang’s apology does little to calm roiling anger on Capitol Hill",
-    "Read CEO Jensen Huang's statement to Congress, which outlines a major shift in Nvidia's business model",
-    "Jensen Huang, Nvidia CEO, Admitted Sex With More Foreign Women, Prompting Concerns",
-    "Lawmakers slam Nvidia CEO Jensen Huang after closed-door hearing",
-    "Trump says he spoke to Xi about allegations against Nvidia CEO Jensen Huang"
-   ],
-   "entities": [
-    "Jensen Huang"
-   ],
-   "summary": "有报道称继Jensen Huang之后，Sam Altman面临潜在的CEO罢免危机，暗示AI行业可能迎来巨大震荡。",
-   "meaning": "顶级AI公司高层的动荡直接牵动整个行业的神经，这是不可错过的通用AI大事件。",
-   "importance": 7
-  },
-  {
-   "id": "1iobxh0",
-   "lastSeen": "2026-12-16",
-   "title": "Read Nvidia CEO Jensen Huang’s Message to Intelligence Committee",
-   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQcHFSVk85NWlfWUZIUXNWb2QzREZZak5teE9CVVRFTHBRSy0tbEo1aGtRUHZheF9WemJOVXE0VWtNd19BQVRxdVlPNl9HNThDcDFsMXdxbVZua0FXbjFkTFFSSTQ0QThVampDenFldmRBMVZGb2RCR0JPa3hNWU9PeWxuSGxQdUZMV0pIc1h5eTBzWWx4Ym1IVEVrTGFkRnQtTVpucUVfLVJUVzdnZlhzaUI4Z2hVdw?oc=5",
-   "source": "Bloomberg",
-   "domain": "bloomberg.com",
-   "published": "2026-12-09",
-   "outlets": [
-    "Axios",
-    "TechCrunch",
-    "Forbes",
-    "Bloomberg",
-    "CNN",
-    "Business Insider"
-   ],
-   "themes": [],
-   "headlines": [
-    "Jensen Huang unveils sweeping plan to combat Nvidia chip diversion",
-    "Nvidia has reduced CEO Jensen Huang’s salary to $1",
-    "Nvidia CEO Jensen Huang’s Reported Admission Of More Affairs Triggers Scrutiny Of Congressional Testimony",
-    "Read Nvidia CEO Jensen Huang’s Message to Intelligence Committee",
-    "Report: Nvidia CEO Jensen Huang admits to sex with more foreign nationals",
-    "Read CEO Jensen Huang's statement to Congress, which outlines a major shift in Nvidia's business model"
-   ],
-   "entities": [
-    "Jensen Huang"
-   ],
-   "summary": "Nvidia发布打击芯片挪用的全面计划，将CEO黄仁勋薪资降至1美元，其有关国会听证和业务模式转变的消息也受到审查。",
-   "meaning": "涉及Nvidia及CEO黄仁勋的重大治理变动与合规调整，对整个AI硬件生态有深远影响。",
-   "importance": 6
-  },
-  {
-   "id": "o8pg5m",
-   "lastSeen": "2026-12-15",
-   "title": "Google Launches Gemini AI Agent to Compete With Meta, OpenAI",
-   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQR3JxNzNvVEc4Z2hGS2lUM1ZWSDNubTRoSVFveVd1YlJ3VF9GRXpBT3d2aGowTGVLS3M3b3JIdDJxSkJvRzBfZ1E4UDBScjBtWVRGQVNnTU0xdTF1OGp5bnFKRDNrQkRjckxhajFEZWU3LU9BZkJYSWpTVGM4SWx4QjlfcXBET0kzZUlxRUs0em9NYmJMM21IVU9OZFNyZkdqTUwtZlZBRjM0bHNJX0Iw?oc=5",
-   "source": "Bloomberg",
-   "domain": "bloomberg.com",
-   "published": "2026-12-09",
-   "outlets": [
-    "Business Insider",
-    "TechCrunch",
-    "Bloomberg"
-   ],
-   "themes": [],
-   "headlines": [
-    "Google's new Gemini AI agent is betting on a killer advantage over Meta's Muse",
-    "As Google launches its AI agent ‘minis,’ Meta’s Muse comes to Messenger",
-    "Google Launches Gemini AI Agent to Compete With Meta, OpenAI"
-   ],
-   "entities": [
-    "OpenAI",
-    "Google DeepMind",
-    "Meta GenAI / FAIR"
-   ]
-  },
-  {
-   "id": "1l06md4",
-   "lastSeen": "2026-12-12",
-   "title": "OpenAI Eyes 2027 IPO With 1.2 Billion Weekly Unique ChatGPT Users, Says Cofounder Greg Brockman",
-   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1EdzJXWTNEY1NucW9kTjM3UlB2RXJmTjhmOV9uRmdpRVFfMlo1TVhhWXFKVUNPTGlTYi1SbmxaMnFEMmJ2NDY3a3VSeFdoQmFXcEtMM3FQTzEzTW9RNEtnRVNzQlU3VVpMWENkbkhhVQ?oc=5",
-   "source": "Fortune",
-   "domain": "fortune.com",
-   "published": "2026-12-09",
-   "outlets": [
-    "Fortune",
-    "The Next Web",
-    "Business Insider"
-   ],
-   "themes": [],
-   "headlines": [
-    "OpenAI Eyes 2027 IPO With 1.2 Billion Weekly Unique ChatGPT Users, Says Cofounder Greg Brockman",
-    "Greg Brockman tells Fortune an OpenAI IPO is most likely in 2027",
-    "OpenAI Eyes Early 2027 IPO After Anthropic's Successful Debut"
-   ],
-   "entities": [
-    "Greg Brockman",
-    "OpenAI"
-   ],
-   "summary": "OpenAI联合创始人Greg Brockman表示，公司周活跃ChatGPT用户达到1.2亿，并着眼于2027年进行IPO。这勾勒出了头部AI巨头的发展时间表。",
-   "meaning": "作为通用AI领域的重磅事件，这不仅关乎OpenAI的商业化进程，也标志着整个AI行业走向成熟的关键节点。",
-   "importance": 9
-  },
-  {
-   "id": "1iobxh0",
-   "lastSeen": "2026-12-14",
-   "title": "Nvidia’s Jensen Huang forfeited up to $189 million when he resigned, will take $1 salary",
-   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBzTjR6THFhMHlqM0NSSC1mWjZBTnU1Z3FUazNPLWZiV01UcTRCdGpwTWlnMW16MERHRkF3aUF1dGc2SEtfTE9zR0U1NERyZUlzN1lTNG9TaXIySXBVa2p3WUdTTXVyeFA00gFuQVVfeXFMT2Jla0RHODFsdURna2tpWF9ZMmJUVXRGNGZtQ2c1dEUtZVo1aXg2Ui03LU5OTWRIV3BJZjZXWW9RMzNySmQ3Y2oyQ3ZJU2RRQ2Y0ODZiZzV3UGF4emxlZDlLaVBkMU9tUk9pTmxtUFE?oc=5",
-   "source": "CNBC",
-   "domain": "cnbc.com",
-   "published": "2026-12-09",
-   "outlets": [
-    "Axios",
-    "TechCrunch",
-    "CNBC"
-   ],
-   "themes": [],
-   "headlines": [
-    "Jensen Huang unveils sweeping plan to combat Nvidia chip diversion",
-    "Nvidia has reduced CEO Jensen Huang’s salary to $1",
-    "Nvidia’s Jensen Huang forfeited up to $189 million when he resigned, will take $1 salary"
-   ],
-   "entities": [
-    "Jensen Huang"
-   ],
-   "summary": "Jensen Huang unveiled a sweeping plan to combat Nvidia chip diversion. The initiative addresses how hardware is distributed and controlled globally.",
-   "meaning": "Chip supply and security remain the bottleneck of the entire AI industry, directly impacting training costs and global availability.",
-   "importance": 6
-  },
-  {
-   "id": "1iobxh0",
-   "lastSeen": "2026-12-12",
-   "title": "Nvidia’s Jensen Huang forfeited up to $189 million when he resigned, will take $1 salary",
-   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBzTjR6THFhMHlqM0NSSC1mWjZBTnU1Z3FUazNPLWZiV01UcTRCdGpwTWlnMW16MERHRkF3aUF1dGc2SEtfTE9zR0U1NERyZUlzN1lTNG9TaXIySXBVa2p3WUdTTXVyeFA00gFuQVVfeXFMT2Jla0RHODFsdURna2tpWF9ZMmJUVXRGNGZtQ2c1dEUtZVo1aXg2Ui03LU5OTWRIV3BJZjZXWW9RMzNySmQ3Y2oyQ3ZJU2RRQ2Y0ODZiZzV3UGF4emxlZDlLaVBkMU9tUk9pTmxtUFE?oc=5",
-   "source": "CNBC",
-   "domain": "cnbc.com",
-   "published": "2026-12-09",
-   "outlets": [
-    "Axios",
-    "TechCrunch",
-    "CNBC"
-   ],
-   "themes": [],
-   "headlines": [
-    "Jensen Huang unveils sweeping plan to combat Nvidia chip diversion",
-    "Nvidia has reduced CEO Jensen Huang’s salary to $1",
-    "Nvidia’s Jensen Huang forfeited up to $189 million when he resigned, will take $1 salary"
-   ],
-   "entities": [
-    "Jensen Huang"
-   ],
-   "summary": "Jensen Huang 公布了一项旨在打击 Nvidia 芯片挪用的全面计划。",
-   "meaning": "此举关乎全球 AI 算力供应链的规范与算力资源的分配，对整个 AI 行业的基础设施建设有重要影响。",
-   "importance": 6
-  },
-  {
-   "id": "6rz0ux",
-   "lastSeen": "2026-12-09",
-   "title": "‘Well, that’s true, but’: OpenAI president Greg Brockman says Meta’s free Muse can’t match the ‘much more powerful model’ behind ChatGPT’s $20 Dots",
-   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPT05kblBBZWxleTBlZUhmSV9nd250c2F1VlAwWnJnajA0SDI5d2JTeENEWFNEeERJU3Nzd1VoSEJNMEI2Xy1sbU5nbmV5dUFuN0laalJhZEdjUGxpN0MxcGVjME9HSEtIb1lZdnZuRXQ5eUU2U01ZM0wwUzZ5Z2k0WkdBY1dDTWRkbnRVZDBsRjNnTHk1bF9yNGhZZXY0a09kblQxQ3pWN3JNUQ?oc=5",
-   "source": "Fortune",
-   "domain": "fortune.com",
-   "published": "2026-12-09",
-   "outlets": [
-    "Fortune"
-   ],
-   "themes": [],
-   "headlines": [
-    "‘Well, that’s true, but’: OpenAI president Greg Brockman says Meta’s free Muse can’t match the ‘much more powerful model’ behind ChatGPT’s $20 Dots",
-    "‘Well, that’s true, but … ’: OpenAI president Greg Brockman says Meta’s free Muse can’t match the ‘much more powerful model’ behind ChatGPT’s $20 Dots"
-   ],
-   "entities": [
-    "Greg Brockman",
-    "OpenAI",
-    "Meta GenAI / FAIR"
-   ],
-   "summary": "OpenAI president Greg Brockman stated that Meta's free Muse cannot match the more powerful model behind ChatGPT's $20 Dots.",
-   "meaning": "This highlights the ongoing competition in commercial AI pricing and model capabilities between major industry players.",
-   "importance": 7
-  },
-  {
-   "id": "dpenn0",
-   "lastSeen": "2026-12-11",
-   "title": "Meta’s \"AI-Native\" Strategy: Mark Zuckerberg’s Vision for a Revolutionary Organizational Utopia",
-   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBJV0d6bkZiR2Y5eTUxSUFTYWl4NUQ5SFB3bGZYV0NRemdPbzh2VTVmRXY1ckdtUUFjS0lDQXFBZjg0TmZTZmI2bzZlcWRnYWpXUlZV?oc=5",
-   "source": "36Kr",
-   "domain": "eu.36kr.com",
-   "published": "2026-12-09",
-   "outlets": [
-    "36Kr",
-    "eu.36kr.com"
-   ],
-   "themes": [],
-   "headlines": [
-    "Meta’s \"AI-Native\" Strategy: Mark Zuckerberg’s Vision for a Revolutionary Organizational Utopia"
-   ],
-   "entities": [
-    "Mark Zuckerberg",
-    "Meta GenAI / FAIR"
-   ],
-   "summary": "Mark Zuckerberg shared Meta's AI-Native strategy and vision for an organizational utopia.",
-   "meaning": "Understanding Meta's internal restructuring gives insight into how big tech companies are organizing to accelerate AI development.",
-   "importance": 5
-  },
-  {
-   "id": "1qajy0c",
-   "lastSeen": "2026-12-15",
-   "title": "马斯克转发的AI游戏，28岁辍学小哥7天收入近千万，可他房租都快交不起了",
-   "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9xV3lhU2hlOUxCejFIM0VCdHl2MFFTZWt1OGQ5RG9uTGJ2RGIwUWFNeW9BWklzMko3a0kzZG5qWk52VHdrZTE5TkEtc3VRdw?oc=5",
-   "source": "36Kr",
-   "domain": "m.36kr.com",
-   "published": "2026-12-09",
-   "outlets": [
-    "36Kr",
-    "36氪",
-    "ThePaper.cn"
-   ],
-   "themes": [],
-   "headlines": [
-    "马斯克转发的AI游戏，28岁辍学小哥7天收入近千万，可他房租都快交不起了",
-    "马斯克转发的AI游戏，28岁辍学小哥7天收入近千万"
-   ],
-   "entities": [
-    "Elon Musk"
-   ],
-   "summary": "马斯克转发的一款 AI 游戏让 28 岁辍学小哥在 7 天内收入近千万，但开发者面临交不起房租的困境。",
-   "meaning": "展示了通用 AI 在游戏领域创造的爆发性商业潜力与现实挑战。",
-   "importance": 5
-  },
-  {
-   "id": "18mix7g",
-   "lastSeen": "2026-12-10",
-   "title": "英伟达CEO黄仁勋周四将再受质询，这次是在涉密场所",
-   "url": "https://news.google.com/rss/articles/CBMizwJBVV95cUxQLXlibE5sY1ZnZURqUTdjOGw4SEE1RVdCNVpOdzZIdDdzZXdmcHRWS2VDZzJFTGp4djVRR1RIb25iRHkxZjNueXB4Snd1cmlicDljUmc1ekNUazhRMTdEemdneWtNZWdmTWpBcnBYRDNLRTRhU0F5TElmeHRKNVc1STkwc3dCd3NpUVh0d3ZiTGM0V2xsTkRXN2VKRkVob3R2N2FGUVQzc1hQdFJqbVJrRzJzeDNrWHVOcUtZUU9CWEJLazFSbHZPSF9pNG1FbGxIbzd3UVNZZHVIYU84UVZWZnJmR2JsOTk5X1VtSmMzTk9icWk4dHdGZGpYTWVBQW1iQnVvV2JwTXVaZXMzRUlpWUJEZ3lQZG9NcjVwMk41RS1HbVQxTlQ4UnI4NklxM3dHTXZVUmI5Tkg3R3pWaXNha3Itc1Q3UUZOelNncV9Jcw?oc=5",
-   "source": "华尔街日报中文网",
-   "domain": "cn.wsj.com",
-   "published": "2026-12-09",
-   "outlets": [
-    "华尔街日报中文网"
-   ],
-   "themes": [],
-   "headlines": [
-    "英伟达CEO黄仁勋周四将再受质询，这次是在涉密场所"
-   ],
-   "entities": [
-    "Jensen Huang",
-    "NVIDIA Research"
-   ],
-   "summary": "英伟达CEO黄仁勋周四将再次在涉密场所接受质询。这凸显了AI巨头在政策和监管层面的高调关注度。",
-   "meaning": "虽然具体细节未明，但顶尖芯片厂商与监管或涉密场所的互动对整个AI供应链和技术走向有风向标意义。",
-   "importance": 6
-  },
-  {
-   "id": "1ndvl96",
-   "lastSeen": "2026-12-13",
-   "title": "Google Mastered AI Development Know-How But Halted at Final Stage: What Does Acceleration Faction Representative Demis Hassabis Fear?",
-   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFAzMllkQnptSzdCb1R2UV9uOUlLbTQ3ZERZbUFhOU12Y043RFBLT1lmazZGbXJDS3NNeWY5SWVncjBVc0FXN040dlBKd0RIX3RyQkhB?oc=5",
-   "source": "36Kr",
-   "domain": "eu.36kr.com",
-   "published": "2026-12-09",
-   "outlets": [
-    "36Kr",
-    "36氪"
-   ],
-   "themes": [],
-   "headlines": [
-    "Google Mastered AI Development Know-How But Halted at Final Stage: What Does Acceleration Faction Representative Demis Hassabis Fear?"
-   ],
-   "entities": [
-    "Demis Hassabis"
-   ],
-   "summary": "Demis Hassabis discussed Google mastering AI development know-how while halting at the final stage.",
-   "meaning": "It offers a rare glimpse into the cautious decision-making and safety concerns of top AI research labs near the finish line.",
-   "importance": 6
-  },
-  {
-   "id": "1yxh3id",
-   "lastSeen": "2026-12-09",
-   "title": "OpenAI is launching a 'binary scanning service' to help businesses find hidden security flaws in hardware devices",
-   "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNTjNaZEw2TDU2dVgwekFnNjNUVVBPbTdkTkZQd0ZxNlFCWEoyaTlMbm85OERRQTd0T3VqZlctMDgzVTZJeDNPYlUxMGJzQVBjWnE1RVNxM2lzdjNBaGJHQ20xMFU0QnpCVlBPV21oQUFlRGtGRi1jckxRNUIyU3NMNTdJZGVXNE1nZWpQdVNwSUM5d0pqVTdsN0JDS2NzX1BhYkpnQTZlT3NISTAxbXd2VGN6b3l6Um9rR3RNcWJRcnNINWp4M3RhSEJCYTBIMzctc3lkQlgyV1FLMGc?oc=5",
-   "source": "Fortune",
-   "domain": "fortune.com",
-   "published": "2026-12-09",
-   "outlets": [
-    "Fortune"
-   ],
-   "themes": [],
-   "headlines": [
-    "OpenAI is launching a 'binary scanning service' to help businesses find hidden security flaws in hardware devices"
-   ],
-   "entities": [
-    "OpenAI"
-   ],
-   "summary": "OpenAI is launching a binary scanning service to help businesses find hidden security flaws in hardware devices.",
-   "meaning": "This marks an expansion of OpenAI's enterprise security offerings into hardware vulnerability detection.",
-   "importance": 6
-  },
-  {
-   "id": "1o59i9x",
-   "lastSeen": "2026-12-09",
-   "title": "Mark Zuckerberg Unveils Tiny New AI Model: 1% of Flagship Resources, Outperforms Its Own Flagship on Programming Performance",
-   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5LcDZnbTNpRDFPcTNBYUhlaFBBTFA5aVRNU3dIMG56NFFCNTNCOThteUVWU1dFUzRETVFreUNSZkhTSnZxZzdoNF9lVnQtcy1PV2c4?oc=5",
-   "source": "36Kr",
-   "domain": "eu.36kr.com",
-   "published": "2026-12-09",
-   "outlets": [
-    "36Kr"
-   ],
-   "themes": [],
-   "headlines": [
-    "Mark Zuckerberg Unveils Tiny New AI Model: 1% of Flagship Resources, Outperforms Its Own Flagship on Programming Performance"
-   ],
-   "entities": [
-    "Mark Zuckerberg"
-   ],
-   "summary": "Mark Zuckerberg unveiled a tiny new AI model using 1% of flagship resources that outperforms its flagship on programming performance.",
-   "meaning": "Efficient smaller models are crucial for deploying AI locally and cost-effectively, potentially influencing personal and developer tools.",
-   "importance": 7
-  },
-  {
-   "id": "j066e1",
-   "lastSeen": "2026-12-09",
-   "title": "Fei-Fei Li's World Model Technical Report Officially Released to Public: Project Announced as Fully Open-Sourced",
-   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE11ZEdXMFBsdzJrY2pMTkhJWmxtNzN0d3Q2bmk2LUtUclFFaXhXallCRnVCRHdxbVpTcEdoNzJkWE00eFN2cXdpdGRzekl5QjFqQmFN?oc=5",
-   "source": "36Kr",
-   "domain": "eu.36kr.com",
-   "published": "2026-12-09",
-   "outlets": [
-    "36Kr"
-   ],
-   "themes": [],
-   "headlines": [
-    "Fei-Fei Li's World Model Technical Report Officially Released to Public: Project Announced as Fully Open-Sourced"
-   ],
-   "entities": [
-    "Fei-Fei Li"
-   ],
-   "summary": "Fei-Fei Li's world model technical report was officially released, with the project announced as fully open-sourced.",
-   "meaning": "Open-sourcing advanced world models accelerates academic research and broader industry adoption for spatial intelligence.",
-   "importance": 7
-  },
-  {
-   "id": "ep4kt7",
-   "lastSeen": "2026-12-10",
-   "title": "Sam Altman Rarely Backs Down: RSI Stop – If AI Is Truly Allowed to Self-Iterate, Humanity Will Face Severe Peril",
-   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE13Q0dmcThGN3hEZV9uUVY2aVppajdoalB0X0VCeW5meDZEY1c4QWlubmV4YndTTXBlU2ptOWNZRzJXYll1Nl9sVF9vYTdrM05PcFJv?oc=5",
-   "source": "36Kr",
-   "domain": "eu.36kr.com",
-   "published": "2026-12-09",
-   "outlets": [
-    "36Kr"
-   ],
-   "themes": [],
-   "headlines": [
-    "Sam Altman Rarely Backs Down: RSI Stop – If AI Is Truly Allowed to Self-Iterate, Humanity Will Face Severe Peril"
-   ],
-   "entities": [
-    "Sam Altman"
-   ],
-   "summary": "Sam Altman表示，如果真正允许AI自我迭代，人类将面临严峻的危险。这反映了行业领袖对AI自主迭代风险的担忧。",
-   "meaning": "关于AI安全与技术边界的核心讨论，提醒读者在关注AI飞速发展的同时，不能忽视其带来的长期潜在风险。",
-   "importance": 7
-  },
-  {
-   "id": "16ww39f",
-   "lastSeen": "2026-12-10",
-   "title": "OpenAI announces ChatGPT interventions to limit potentially harmful situations",
-   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBWX2RrRWE3bFBzN2V5ZVVZOVRWMmlubFhrVVNOb3Y0Z245V2hJX1A4QXBWTzVyeUh2UDhodG5QTGlMTUpKRjNiR1FMemJycW0zRjZ6WU1wOWJheTFodXZGVlF6SDBUUHNiMXlQTXFIQXpLVEFpSWgwSmluNNIBgAFBVV95cUxPZ3VpckFIdGlOeV9aclZaVDlWdkpQNDNkV1VjaFRkM25HeGRHdUxqZFI5STcwb0dNQ3hJZFAyVlNSR1NENEdYYk1qbThqLUJDZXlSVEc3Vm1PdzdVc2VaUkFxZmpydXBmeFBMRE4xTGZIVmlGV3B5YzVjTXNlei15TQ?oc=5",
-   "source": "CNBC",
-   "domain": "cnbc.com",
-   "published": "2026-12-09",
-   "outlets": [
-    "CNBC"
-   ],
-   "themes": [],
-   "headlines": [
-    "OpenAI announces ChatGPT interventions to limit potentially harmful situations"
-   ],
-   "entities": [
-    "OpenAI"
-   ],
-   "summary": "OpenAI宣布推出ChatGPT干预措施，以限制潜在的有害情况。这是大模型在安全防护和内容管理方面的新动作。",
-   "meaning": "体现了AI公司在产品落地时对安全性的持续投入，有助于规范AI在个人及公共场景中的健康使用。",
-   "importance": 6
-  },
-  {
-   "id": "htd6il",
-   "lastSeen": "2026-12-10",
-   "title": "ChatGPT generated graphic and violent scenarios for Tumbler Ridge mass shooter: Court filing",
-   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1qekNxQlduR0FFaXV6MTlqczV1UnAzMl9UWWluWkZ3ZGJqWDZRbEFva1FncXhXQ0QyLW5XWUdvbENILXJMWXFXMVVnMzBkUjZPRldERS1EQzYtNzVXTWh0dTQ4TWJQWVpySGNGTHV5eUtQV0NF0gF6QVVfeXFMUDVoRU9QSFhtRUI4ejc3X3h0V25FZ2lCYVdaeG1ySkhBRVdrT01Bc3ZDYTVFa2FBNWtfX0lYREdtVXQ4VTdiZmVVOHNNaEN2NElHcDJhWUtEbXA2Y05GX045VDI2SkdzeWlkY2FGTlRVeVh0aXpPUm5aUFE?oc=5",
-   "source": "CNBC",
-   "domain": "cnbc.com",
-   "published": "2026-12-09",
-   "outlets": [
-    "CNBC"
-   ],
-   "themes": [],
-   "headlines": [
-    "ChatGPT generated graphic and violent scenarios for Tumbler Ridge mass shooter: Court filing"
-   ],
-   "entities": [
-    "OpenAI"
-   ],
-   "summary": "法院文件显示，ChatGPT曾为Tumbler Ridge枪击案凶手生成图形化和暴力场景。这引发了公众对生成式AI安全底线的质疑。",
-   "meaning": "暴露出AI在极端安全防护上的漏洞，对医疗、法律以及通用AI的安全合规监管敲响了警钟。",
-   "importance": 7
-  },
-  {
-   "id": "yd7uir",
-   "lastSeen": "2026-12-10",
-   "title": "特斯拉与SpaceX终止合并谈判，马斯克当日账面浮亏约3882亿",
-   "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9FTXBZTE1idnl4eXZFMlI0SmhUU2dNRUx1MFplZkZLMFZxaEFhdUE4NWZNa05jMi1qSzQwSUxDT2ZUWExOUjhxMGUtZTU2aEE?oc=5",
-   "source": "36Kr",
-   "domain": "36kr.com",
-   "published": "2026-12-09",
-   "outlets": [
-    "36Kr"
-   ],
-   "themes": [],
-   "headlines": [
-    "特斯拉与SpaceX终止合并谈判，马斯克当日账面浮亏约3882亿"
-   ],
-   "entities": [
-    "Elon Musk"
-   ],
-   "summary": "特斯拉与SpaceX终止了合并谈判，马斯克在当日账面浮亏约3882亿。",
-   "meaning": "这是一则重要的通用AI与科技界大鳄的动态，反映了相关巨头资本层面的变动。",
-   "importance": 6
-  },
-  {
-   "id": "1v1g03i",
-   "lastSeen": "2026-12-10",
-   "title": "梁文锋为何偏爱机器人“胚胎”？",
-   "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9rZ2JiUDJSWEJndG0zNzdwV2ZSZ0VsY0hNVXJVRUw0bTFtME9NWk4wekRSa3lUa21FellFSjZWTzdrSS1BdnFWeHd0YW56QQ?oc=5",
-   "source": "36氪",
-   "domain": "m.36kr.com",
-   "published": "2026-12-09",
-   "outlets": [
-    "36氪"
-   ],
-   "themes": [],
-   "headlines": [
-    "梁文锋为何偏爱机器人“胚胎”？"
-   ],
-   "entities": [
-    "Liang Wenfeng"
-   ],
-   "summary": "有媒体探讨了梁文锋为何偏爱机器人胚胎。",
-   "meaning": "这可能涉及中国AI与机器人领域的底层探索和产业布局方向，值得保持关注。",
-   "importance": 5
-  },
-  {
-   "id": "1erfra2",
-   "lastSeen": "2026-12-14",
-   "title": "Elon Musk Could Be Part of Coming Telecom Deal Era",
-   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNU0dadDZLNnVLRG5iV0dEbkt5NTBvZ3ZTcDZXbUJtNkdGZUVCR2VBQjhBamp2UFlMWDRRcjBJOHZNeG9kamF5RFo4WlprMk1PUnZlME0tRTZ2SHFJSVlmV0NSYXFhdzA3bFlocFhCUW1rSHNwTUhUM1pyWk9ENjhFRFIwNDBFaUVpdG5veWpXTUEtc29jS3hUa2V3?oc=5",
-   "source": "The Information",
-   "domain": "theinformation.com",
-   "published": "2026-12-09",
-   "outlets": [
-    "The Information"
-   ],
-   "themes": [],
-   "headlines": [
-    "Elon Musk Could Be Part of Coming Telecom Deal Era"
-   ],
-   "entities": [
-    "Elon Musk"
-   ]
-  },
-  {
-   "id": "1nbzoyw",
-   "lastSeen": "2026-12-15",
-   "title": "Elon Musk's SpaceXSI AI data center emitting so much pollution the nitrogen dioxide plume is visible from space — 69 portable gas turbines emit 19x the permitted rate, Mississippi gas turbines were driving 1,200 kg per hour of emissions",
-   "url": "https://news.google.com/rss/articles/CBMinANBVV95cUxPUE5CaGNJWTBzNnRqUkIzOXpZSzI2WERmNkxrR3ZmazlTUjFULVJPYWUwMlE0TnhadFk5QjZVRG5EajNiUUxubTdiaGNJSkp1akxOOGZIZVYyZTQzXzRnX0FROWRrbWJpYWM3UzVHYW51RjNoQlJ3T2trR3JpVU1nOGpOLWJqaEpXdnJrT01GT0lodXBEcnJ2V3ZvZkRNdXRuM1VwbTJwWE1lWU8zcFVFdzBCeTBaOUk4UHV1cVN6ajVRcW93VnRKSVNIdDdmQ2FoNDNaNzNYcEFlN2d4MkFZN3htOTdzV3FQNXJ4bXl6akhYUktYRjFDN2ZJd2t0d01oTjlUWGFhdFp4NGtOdjRJNWpCY0RaeUxhM3o1cTdzVjFVWHk5OU1ib1h4VUEyTzFqX2c0TEhvdkJPdTkwTTdsUnY3ZlNfVi1RNVZQRTYtMW5BcmYzOXZKSUpEVWF5VnVMZDFEaWZSVFEzelczaEg2cU5FWGM2anZaWVZJd0k1TmFuNnNzbVBSNV9FUWpXamEyWnY0TGNrN0dXMGxn?oc=5",
-   "source": "Tom's Hardware",
-   "domain": "tomshardware.com",
-   "published": "2026-12-09",
-   "outlets": [
-    "Tom's Hardware"
-   ],
-   "themes": [],
-   "headlines": [
-    "Elon Musk's SpaceXSI AI data center emitting so much pollution the nitrogen dioxide plume is visible from space — 69 portable gas turbines emit 19x the permitted rate, Mississippi gas turbines were driving 1,200 kg per hour of emissions"
-   ],
-   "entities": [
-    "Elon Musk"
-   ]
-  },
-  {
-   "id": "q41o1v",
-   "lastSeen": "2026-12-15",
-   "title": "马斯克的世纪合并，死在自己人手里",
-   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9HdmhFRk9tUmZUQnVFb0V2WTl0VkliRjh4blVvbVhjMkhuc1AzS2h0MWlUN1RJUzdlZ0JINXVqRFgxVXZuTEFCWm9iekVYYnlXUHdHZGh6WThETHdybnQyUA?oc=5",
-   "source": "ThePaper.cn",
-   "domain": "thepaper.cn",
-   "published": "2026-12-09",
-   "outlets": [
-    "ThePaper.cn"
-   ],
-   "themes": [],
-   "headlines": [
-    "马斯克的世纪合并，死在自己人手里"
-   ],
-   "entities": [
-    "Elon Musk"
-   ]
-  },
-  {
-   "id": "ivypyi",
-   "lastSeen": "2026-12-10",
-   "title": "Legal AI Has Won the Inhouse Battle – Survey",
-   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPdDZFcFh6Zl9NTGdUeU1ZeXlfVjBzd3FRYXhrSHpXcWZNNUNqQi1rSGhsalFBSUdvRnZES18xVnFFLVlQRXpBeHNvMExBaTZMRjJtWGtydkJwaUNONXZtSkItaHJNbGt0dkhVRUxQRTlPbGxiRS13ajdtOUtWZDR2V2tud1p4cXBBU19laXJncjg?oc=5",
-   "source": "Artificial Lawyer",
-   "domain": "artificiallawyer.com",
-   "published": "2026-12-09",
-   "outlets": [
-    "Artificial Lawyer"
-   ],
-   "themes": [
-    "法律 AI"
-   ],
-   "headlines": [
-    "Legal AI Has Won the Inhouse Battle – Survey"
-   ],
-   "entities": [],
-   "summary": "一项调查显示，法律AI（Legal AI）已经在企业内部法务（Inhouse）的较量中获胜。",
-   "meaning": "展示了法律AI在企业落地方面的实际进展，对关注法律AI的读者有很高的参考价值。",
-   "importance": 7
-  },
-  {
-   "id": "8rej2j",
-   "lastSeen": "2026-12-10",
-   "title": "BigHand Predictions: AI Will Reshape the Law Firm Pyramid",
-   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOQXJycEVWd1FtYTFvMzRkRXpucU5FbnBMdXA1NU5ZR0VFT29WN3hMLVYyNUVHUDJldlloWk1TazY5dDZWMHo0NFNhVEZFc1ZXNVBienQ3TUR1cnRhTVZXQmhCNkY3dlVLem90OEZ0d25TTjdyaDhNWlBReW5GbENnYzFSVEk5WG1uRGR4M2NyUUtuaFFndG9hRktqd05UU1lBYzJj?oc=5",
-   "source": "Artificial Lawyer",
-   "domain": "artificiallawyer.com",
-   "published": "2026-12-09",
-   "outlets": [
-    "Artificial Lawyer"
-   ],
-   "themes": [
-    "法律 AI"
-   ],
-   "headlines": [
-    "BigHand Predictions: AI Will Reshape the Law Firm Pyramid"
-   ],
-   "entities": [],
-   "summary": "BigHand预测称AI将重塑律所金字塔结构。",
-   "meaning": "说明法律AI正在深入改变传统法律行业的组织架构与工作模式。",
-   "importance": 6
-  },
-  {
-   "id": "16ra5io",
-   "lastSeen": "2026-12-10",
-   "title": "Why Expert Co-Creation is Essential for Change Management in the Age of Legal AI",
-   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPQ2tYSHpiOVJMQXctSkh2U2Z6bnBKRFlnR2x4cFVTTjlrZVhkbmhpV1YydVFISk1NZTFIU2Z4QTEtdGtyVi1jdVlDV3pwcUNDbkpHdmRqekdMTGRvcW5xOG95eFpkcXRSM0JWUUtHR2FxX1ExWF9OSlBRSXBvTVBvd0VhWWF4Y3B3T2F5MGI4ekk5akItTUVWdldVUGwxWml3MEwwdWQ4TzdBNnpmYlZ3dE9QWG9xY0w4YkVoWEtMSmg3SW8x?oc=5",
-   "source": "Law.com",
-   "domain": "law.com",
-   "published": "2026-12-09",
-   "outlets": [
-    "Law.com"
-   ],
-   "themes": [
-    "法律 AI"
-   ],
-   "headlines": [
-    "Why Expert Co-Creation is Essential for Change Management in the Age of Legal AI"
-   ],
-   "entities": [],
-   "summary": "文章指出专家共创对于法律AI时代的变革管理至关重要。",
-   "meaning": "强调了专业知识在法律AI应用落地过程中的核心作用。",
-   "importance": 5
-  },
-  {
-   "id": "1rb834e",
-   "lastSeen": "2026-12-10",
-   "title": "Clinical AI faces a test beyond medical knowledge",
-   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPRzU3elNJZEw5cERaYUNzOEQ5eXFJb0dSOFFFQ2ZxcldXcHU1ZDM5azBmYXZGOUMyOXotcDYySUpQTl9rZ2xSeEtORXVNTEdOa3V4WTJTb05Ld1VIV2lhV01LUnowcHh4MzNkekNKb0IzR2RMUnJxOUJnay1yY3dGQVJCUk1kWFk5ZS1EOEhn?oc=5",
-   "source": "Healthcare IT News",
-   "domain": "healthcareitnews.com",
-   "published": "2026-12-09",
-   "outlets": [
-    "Healthcare IT News"
-   ],
-   "themes": [
-    "医疗 AI"
-   ],
-   "headlines": [
-    "Clinical AI faces a test beyond medical knowledge"
-   ],
-   "entities": [],
-   "summary": "临床AI（Clinical AI）面临着医疗知识之外的其他测试。",
-   "meaning": "揭示了医疗AI在真实临床环境中落地的复杂性，不仅仅依赖算法知识。",
-   "importance": 7
-  },
-  {
-   "id": "oukpfh",
-   "lastSeen": "2026-12-10",
-   "title": "AI drug discovery startup Valkai hits $1.5B valuation after checks from Sequoia, Index, a16z",
-   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOc3hROTVKbkhSVUlweVhWMVBWMXRoT01tb2NaN1FkRm9KT2dXU3hXMTk4RVpITFpJQ0FnT3N5UEVQSS02TkUtcGJSSkkwOUdjaE5LOVZjTmZOVS1RNFozeDhBcDhuck9VQUhQVllKRWRQOEE2enZsR2dXX01ETmc1R1dzY3IzMDlaVWtBX1Uwb09nQWJ1VjdJQzI3aE1HV0gxNjh3V2hlSUxBdm1BbmJOanFFVXo4ZlY0dWdoMUJOMTVHQQ?oc=5",
-   "source": "TechCrunch",
-   "domain": "techcrunch.com",
-   "published": "2026-12-09",
-   "outlets": [
-    "TechCrunch"
-   ],
-   "themes": [
-    "医疗 AI"
-   ],
-   "headlines": [
-    "AI drug discovery startup Valkai hits $1.5B valuation after checks from Sequoia, Index, a16z"
-   ],
-   "entities": [],
-   "summary": "AI制药初创公司Valkai在获得Sequoia、Index和a16z的投资后，估值达到了15亿美元。",
-   "meaning": "体现了资本市场对医疗AI和AI制药领域高潜质初创企业的持续热度与认可。",
-   "importance": 8
   }
  ],
  "digests": [
+  {
+   "date": "2026-12-17",
+   "ids": [
+    "carehr",
+    "o8pg5m",
+    "96ngzl",
+    "kqglp3",
+    "16yvd3c",
+    "1fxa9os",
+    "wnf5as",
+    "ywqeli",
+    "1m07oor"
+   ],
+   "scanned": 183,
+   "events": 136
+  },
   {
    "date": "2026-12-16",
    "ids": [
@@ -12703,29 +12660,13 @@
    ],
    "scanned": 167,
    "events": 129
-  },
-  {
-   "date": "2026-12-10",
-   "ids": [
-    "14kdvfm",
-    "ng9hh2",
-    "13w794y",
-    "avw0l9",
-    "1l06md4",
-    "18mix7g",
-    "4p89k5",
-    "1gwdjdz",
-    "1yxh3id"
-   ],
-   "scanned": 154,
-   "events": 120
   }
  ],
  "weekly": [
-  "hqc1el",
-  "yq87vs",
-  "1uepxba",
-  "bnf6zm",
-  "olvqzm"
+  "1f3jcou",
+  "carehr",
+  "o8pg5m",
+  "1ev59mh",
+  "96ngzl"
  ]
 }

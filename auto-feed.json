@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T01:20:08.729Z",
+ "updated": "2026-12-20T01:00:34.132Z",
  "items": [
   {
    "key": "youtube:wUvn3hFNzZQ",
@@ -61,6 +61,28 @@
    "replaces": "youtube:ejHFzjKjTVg",
    "highlight": "节目展示了GPT-6.3 Astra在自动剪口播、纯文字直出3D长片以及复刻黑神话等方面的效果和提示词。",
    "kind": "product",
+   "sports": false,
+   "field": "none"
+  },
+  {
+   "key": "youtube:TA4Kq4hKK0E",
+   "url": "https://www.youtube.com/watch?v=TA4Kq4hKK0E",
+   "title": "Elon Musk Biopic Series | Episode 5- The Millionaire | WillStar Films",
+   "channel": "WillStar Films",
+   "channelId": "UChJdx8vlNQFLDpStPpeikWw",
+   "published": "2026-12-18",
+   "summary": "Elon Musk biopic Episode 5, The Millionaire. A notebook, a pencil and one question at a college lecture: what if the Yellow Pages ...",
+   "about": "Elon Musk：xAI / Tesla。",
+   "tab": "appearances",
+   "tags": [
+    "人物新视频",
+    "Elon Musk"
+   ],
+   "minutes": 24,
+   "found": "2026-12-20",
+   "via": "person",
+   "highlight": "本视频为 Elon Musk 传记系列短片第五集，讲述了他早年在大学演讲中的一个问题演变为 Zip2 公司的历程，以及在 28 岁之前赚取 2200 万美元的故事。该片包含 AI 生成的视觉效果和合成媒体。",
+   "kind": "judgment",
    "sports": false,
    "field": "none"
   },
@@ -143,7 +165,8 @@
    "via": "person",
    "kind": "judgment",
    "sports": false,
-   "field": "none"
+   "field": "none",
+   "highlight": "Anthropic CEO Dario Amodei 与主持人 Cleo Abram 展开深度对话。作为既在构建前沿 AI 工具、又在警告极端风险（如失业和网络安全）的 AI 领导者，他探讨了我们在接下来的选择中将面临的关键时刻与影响。"
   },
   {
    "key": "youtube:UUjxCkLQQn4",
@@ -186,7 +209,8 @@
    "via": "person",
    "kind": "judgment",
    "sports": false,
-   "field": "none"
+   "field": "none",
+   "highlight": "美国商务部长 Howard Lutnick 作为主要证人，在参议院银行、住房和城市事务委员会面前，就不断扩大的 Nvidia 丑闻公开宣誓作证。"
   },
   {
    "key": "youtube:WRhmz6BL9pw",
@@ -207,7 +231,8 @@
    "via": "person",
    "kind": "judgment",
    "sports": false,
-   "field": "none"
+   "field": "none",
+   "highlight": "CBS News 带来了关于 Jensen Huang 事务的纽约时报新报道，以及商务部长 Lutnick 准备就 Nvidia 相关问题作证的最新动态。"
   },
   {
    "key": "youtube:6PahuiibTkk",
@@ -270,7 +295,8 @@
    "via": "person",
    "kind": "judgment",
    "sports": false,
-   "field": "none"
+   "field": "none",
+   "highlight": "Andrew Garfield 做客节目，讨论他在电影《Artificial》中饰演 OpenAI CEO Sam Altman 的经历。他分享了塑造这位科技界最具影响力人物之一时的心理体验，以及对人工智能快速崛起、权力和人类未来的看法。"
   },
   {
    "key": "youtube:wUjO8qWBHeg",
@@ -289,7 +315,8 @@
    "found": "2026-12-15",
    "kind": "method",
    "sports": false,
-   "field": "none"
+   "field": "none",
+   "highlight": "前 Yahoo CEO Marissa Mayer 在访谈中探讨了 AI 带来的巨大变革、如何寻找有价值的 AI 创业点子以及 AI 尚无法做到的事情。她还分享了自己正在构建的个人 AI 助手 Dazzle，并讨论了团队不再手写代码等行业现象。"
   },
   {
    "key": "youtube:9QQJA_vRe4Y",
@@ -310,7 +337,8 @@
    "via": "person",
    "kind": "judgment",
    "sports": false,
-   "field": "none"
+   "field": "none",
+   "highlight": "视频回顾了 OpenAI 历史上曾震惊硅谷的 72 小时权力危机，聚焦联合创始人 Ilya Sutskever 参与罢免 Sam Altman 后不久公开道歉、反转立场并最终离职创立 Safe Superintelligence (SSI) 的过程。"
   },
   {
    "key": "youtube:d8nVAowBnv4",
@@ -331,7 +359,8 @@
    "via": "person",
    "kind": "judgment",
    "sports": false,
-   "field": "none"
+   "field": "none",
+   "highlight": "美国总统唐纳德·特朗普和第一夫人梅兰妮亚·特朗普在佛罗里达州棕榈滩的马阿拉歌庄园举办了G20领导人晚宴。俄罗斯外长谢尔盖·拉夫罗夫与美国国务卿马可·鲁比奥、Neuralink高管希冯·扎利斯、特斯拉首席执行官埃隆·马斯克以及美国特使史蒂夫·维特科夫进行了交流。"
   },
   {
    "key": "youtube:RCHv_id4yJU",
@@ -350,7 +379,8 @@
    "found": "2026-12-16",
    "kind": "method",
    "sports": false,
-   "field": "none"
+   "field": "none",
+   "highlight": "Manifest联合创始人Alex Shaw做客播客，探讨了AI Agent评估工具Harbor的发展历程。访谈内容涵盖了从沙盒环境、验证器设计、任务演练到处理代理作弊等技术细节与评估标准。"
   },
   {
    "key": "youtube:drOg1MMECHI",
@@ -371,7 +401,8 @@
    "via": "person",
    "kind": "judgment",
    "sports": false,
-   "field": "none"
+   "field": "none",
+   "highlight": "Anthropic首席执行官Dario Amodei接受《60分钟》长访谈，讨论了人工智能的风险与收益、医疗突破潜力，以及对递归自我改进进行安全防护的必要性。"
   },
   {
    "key": "youtube:oQqn6wHe3wc",
@@ -392,7 +423,8 @@
    "via": "person",
    "kind": "judgment",
    "sports": false,
-   "field": "none"
+   "field": "none",
+   "highlight": "印度总理纳伦德拉·莫迪在2026年美国迈阿密G20峰会期间会见了谷歌首席执行官Sundar Pichai。双方围绕人工智能、数字转型、技术投资以及印度的数字经济发展展开了交流。"
   },
   {
    "key": "youtube:zqJZkh1ZJgg",
@@ -6067,6 +6099,28 @@
    "highlight": "No Priors节目邀请了OpenEvidence创始人Daniel Nadler，讨论了该公司如何解决医疗领域的语义搜索问题，在短短18个月内被40%的美国医生采用。他们探讨了将医生视为消费者的策略以及技术将如何重塑医学和医学教育。"
   },
   {
+   "key": "bilibili:BV1TAmZzVErX",
+   "url": "https://www.bilibili.com/video/BV1TAmZzVErX",
+   "title": "【完整版】施一公：剪接体与前体 mRNA 剪接的机制",
+   "channel": "Bili_求真讲座",
+   "published": "2026-12-17",
+   "summary": "HKUST IAS Distinguished Lecture（2018）。施一公讲述剪接体与前体 mRNA 剪接机制。中英双语字幕。充电专属，可免费试看前5分钟。",
+   "tab": "people",
+   "person": "施一公",
+   "tags": [
+    "人物访谈",
+    "施一公"
+   ],
+   "minutes": 67,
+   "found": "2026-12-20",
+   "via": "people",
+   "highlight": "施一公在讲座中详细讲述了剪接体与前体 mRNA 剪接的机制。内容包含中英双语字幕。",
+   "kind": "method",
+   "sports": false,
+   "firsthand": true,
+   "field": "none"
+  },
+  {
    "key": "youtube:p_MYe5NLQnY",
    "url": "https://www.youtube.com/watch?v=p_MYe5NLQnY",
    "title": "张雪老板售后直播20261216：风扇异响，竟然是工厂维修的锅！张雪：我们有问题。",
@@ -6081,9 +6135,9 @@
     "张雪"
    ],
    "minutes": 27,
-   "found": "2026-12-19",
+   "found": "2026-12-20",
    "via": "people",
-   "highlight": "张雪在售后直播中回应了风扇异响问题，坦言是工厂维修环节的问题并表示公司有责任。",
+   "highlight": "张雪在售后直播中回应风扇异响问题，坦言是工厂维修的锅并承认“我们有问题”。",
    "kind": "method",
    "sports": false,
    "firsthand": true,
@@ -9558,90 +9612,91 @@
  "people": {
   "王坚": {
    "keywords": "阿里云 城市大脑 院士 之江实验室 阿里巴巴 云栖",
-   "searched": "2026-12-19",
+   "searched": "2026-12-20",
    "backfill": 2,
    "youtube": "ok",
    "bilibili": "ok"
   },
   "徐新": {
    "keywords": "今日资本 投资 京东 美团 网易严选",
-   "searched": "2026-12-19",
+   "searched": "2026-12-20",
    "backfill": 2,
    "youtube": "ok",
    "bilibili": "ok"
   },
   "何超琼": {
    "keywords": "",
-   "searched": "2026-12-19",
+   "searched": "2026-12-20",
    "backfill": 2,
    "youtube": "ok",
    "bilibili": "ok"
   },
   "施一公": {
    "keywords": "",
-   "searched": "2026-12-19",
+   "searched": "2026-12-20",
    "backfill": 2,
    "youtube": "ok",
    "bilibili": "ok"
   },
   "Warren Buffett": {
    "keywords": "",
-   "searched": "2026-12-19",
+   "searched": "2026-12-20",
    "backfill": 2,
    "youtube": "ok",
    "bilibili": "ok"
   },
   "Charlie Munger": {
    "keywords": "",
-   "searched": "2026-12-19",
+   "searched": "2026-12-20",
    "backfill": 2,
    "youtube": "ok",
    "bilibili": "ok"
   },
   "姚明": {
    "keywords": "",
-   "searched": "2026-12-19",
+   "searched": "2026-12-20",
    "backfill": 2,
    "youtube": "ok",
    "bilibili": "ok"
   },
   "邓亚萍": {
    "keywords": "",
-   "searched": "2026-12-19",
+   "searched": "2026-12-20",
    "backfill": 2,
    "youtube": "ok",
    "bilibili": "ok"
   },
   "杨振宁": {
    "keywords": "",
-   "searched": "2026-12-19",
+   "searched": "2026-12-20",
    "backfill": 2,
    "youtube": "ok",
    "bilibili": "ok"
   },
   "奥尼尔": {
    "keywords": "NBA",
-   "searched": "2026-12-19",
+   "searched": "2026-12-20",
    "backfill": 2,
    "youtube": "ok",
    "bilibili": "ok"
   },
   "刘晓庆": {
    "keywords": "",
-   "searched": "2026-12-19",
+   "searched": "2026-12-20",
    "backfill": 2,
    "youtube": "ok",
    "bilibili": "ok"
   },
   "张雪": {
    "keywords": "机车 摩托车",
-   "searched": "2026-12-19",
+   "searched": "2026-12-20",
    "backfill": 2,
    "youtube": "ok",
    "bilibili": "ok"
   }
  },
  "peopleRejected": [
+  "youtube:3_ZNBxLJTM0",
   "youtube:MMRdT9Frapc",
   "youtube:BzpJBYmcTA0",
   "youtube:CfOtv0ivZmI",
@@ -9739,6 +9794,29 @@
  "watchAdded": [],
  "news": [
   {
+   "id": "4btn8c",
+   "lastSeen": "2026-12-20",
+   "title": "OpenAI Unveils Inaugural Public Welfare Report: Sam Altman Urgently Pauses 1.2B-User ChatGPT for Ethical & Safety Adjustments",
+   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5QZmlvV2JRSFVMQmExdHBTNWgwNnpGTkk1a1F2WjlKVEFXMFlLc2pKbm5DTlNvV0lBV2JaRGt1ZHhES1NhOUxjay05NndQYU1PY3FF?oc=5",
+   "source": "36Kr",
+   "domain": "eu.36kr.com",
+   "published": "2026-12-19",
+   "outlets": [
+    "36Kr"
+   ],
+   "themes": [],
+   "headlines": [
+    "OpenAI Unveils Inaugural Public Welfare Report: Sam Altman Urgently Pauses 1.2B-User ChatGPT for Ethical & Safety Adjustments"
+   ],
+   "entities": [
+    "Sam Altman",
+    "OpenAI"
+   ],
+   "summary": "OpenAI发布首份公共福利报告，并宣布Sam Altman因道德与安全调整紧急暂停拥有1.2亿用户的ChatGPT。",
+   "meaning": "通用AI巨头主动因安全问题暂停核心产品，展示了行业对风险管控的重视，这是不可错过的通用AI大事件。",
+   "importance": 9
+  },
+  {
    "id": "tmjdt3",
    "lastSeen": "2026-12-19",
    "title": "Gemini Helium Official Release: What You Need to Know About Google’s Newly Launched AI Model",
@@ -9759,6 +9837,72 @@
    "summary": "Google推出了全新的AI模型Gemini Helium。相关内容介绍了该模型发布后的核心须知信息。",
    "meaning": "这是通用AI领域的新进展，反映了大模型技术的持续演进。",
    "importance": 7
+  },
+  {
+   "id": "1248zyv",
+   "lastSeen": "2026-12-20",
+   "title": "Meet Noah Shinn: The 24-year-old college dropout whose viral AI assistant is taking on Meta’s Muse",
+   "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQamxJcFhPQ3BfNWVsbzgzeFhNQnY0VXNJV284TzQwc1lGRmtNek9tbG9NVmlWSDBIZGRtWnEwdlJiRE5PMEsyaExWcy1FUnNRUkk5T25xVDloemMwYVNwX0UtM2w2TDdFYnZzMTd3MkN5OEFOVlcxekY0dzNFdHZHWHV5WWNMTmpVeGprUUpNWGN1VVpmSFZxQkJqdUJoUlVDcW5vUlB3QVphNGViTmg3b0w1R1RhaXpwaV9PTHZxZU1abjVSTTJ6bnpqZjBoa0ZfbzFYbm9rWHRtT2hidE1tTUNjaGk5TmRuVVBXa2lB?oc=5",
+   "source": "Fortune",
+   "domain": "fortune.com",
+   "published": "2026-12-19",
+   "outlets": [
+    "Fortune"
+   ],
+   "themes": [],
+   "headlines": [
+    "Meet Noah Shinn: The 24-year-old college dropout whose viral AI assistant is taking on Meta’s Muse"
+   ],
+   "entities": [
+    "Meta GenAI / FAIR"
+   ],
+   "summary": "24岁大学中途退学者Noah Shinn推出的病毒式AI助手正与Meta的Muse展开竞争。",
+   "meaning": "展示了年轻开发者在AI领域的创新活力，以及对科技巨头产品的直接挑战。",
+   "importance": 4
+  },
+  {
+   "id": "ghu1xq",
+   "lastSeen": "2026-12-20",
+   "title": "Nvidia brought Jensen Huang back as CEO. Why give him a board seat the same day?",
+   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOTHFXcWI2eVdCSzkyWFdQVm5WUGlreGlxVzhEdEJLaGFUZWFkeVlwcHdCdnpXbmx1VkVUYTl2WVY5anRVTDN5TjFKMUxwWEdzUkdmdGNtX2tLd2JHeWVNNUt4SXk3dzNPd0ZjZTNIWk1Va3NzVG1VUVJ2cmRHYVVpOGVZS2Q1Z24wd1g4aWlfNjgxdDFB?oc=5",
+   "source": "Fortune",
+   "domain": "fortune.com",
+   "published": "2026-12-19",
+   "outlets": [
+    "Fortune"
+   ],
+   "themes": [],
+   "headlines": [
+    "Nvidia brought Jensen Huang back as CEO. Why give him a board seat the same day?"
+   ],
+   "entities": [
+    "Jensen Huang"
+   ],
+   "summary": "Nvidia（英伟达）重新任命Jensen Huang（黄仁勋）为CEO，并在同日授予其董事会席位。",
+   "meaning": "巩固了核心领导层在AI芯片领头羊企业中的控制权，对整个AI硬件生态具有风向标意义。",
+   "importance": 6
+  },
+  {
+   "id": "1nsyosv",
+   "lastSeen": "2026-12-20",
+   "title": "Anthropic Hobbles Claude’s Research Skills, Frustrating Researchers",
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOQVhxSV9ObDFEa3F5My1Wa0NZYmdXa3FUZHJKRWtZY3lWWFp2YlJKUHhWc3dCakJyZ0ZGaVhkT05QMG5MUjA4azYxRHF5ZC1oR0lHTGl4d0NBY2FBV0FRUzRMelJ6Qzh1LUFFVUtPQlJvcGkyQVBtbkVjUGkyZjdvY3VXeGdhMGhSUlkzUEl0TDFlMGRNQ05fTUdhVkJ0d3Z5WTRRWnVDZUZXUQ?oc=5",
+   "source": "The Information",
+   "domain": "theinformation.com",
+   "published": "2026-12-19",
+   "outlets": [
+    "The Information"
+   ],
+   "themes": [],
+   "headlines": [
+    "Anthropic Hobbles Claude’s Research Skills, Frustrating Researchers"
+   ],
+   "entities": [
+    "Anthropic"
+   ],
+   "summary": "Anthropic削弱了Claude的研究技能，引发了研究人员的不满。",
+   "meaning": "体现了头部模型厂商在能力开放与安全限制之间的艰难平衡，可能影响科研人员的使用体验。",
+   "importance": 5
   },
   {
    "id": "13bef4j",
@@ -10027,6 +10171,28 @@
    "entities": [],
    "summary": "Fangzhou advances AI-powered chronic care, joining WIM2026 China Healthcare AI Productivity Top 10.",
    "meaning": "This highlights progress in Chinese medical AI and chronic disease management, showing how AI is being deployed in clinical and healthcare settings.",
+   "importance": 8
+  },
+  {
+   "id": "q8do1d",
+   "lastSeen": "2026-12-20",
+   "title": "AMA seeks common foundations for state health AI sandboxes",
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOQVIzWGd2VGpQTnJCRTlXek14R20yNlNoSWo2SFR0d0tTWnJFY1RyMktiU2d3ZzdDbHV6ZmlIZDM1dVhmUjN3aFNuNm9ISC0yTGtBeHdMcGVrdlFCMlpJcFJsLThsQk9IbkV6SjVKQjRGbVVHaHI0RGZBZGRDNVhSM3ZCdzMyUzVmRllGVEw3cnNtS3p2REc0?oc=5",
+   "source": "Healthcare IT News",
+   "domain": "healthcareitnews.com",
+   "published": "2026-12-18",
+   "outlets": [
+    "Healthcare IT News"
+   ],
+   "themes": [
+    "医疗 AI"
+   ],
+   "headlines": [
+    "AMA seeks common foundations for state health AI sandboxes"
+   ],
+   "entities": [],
+   "summary": "AMA（美国医学会）正为各州的健康AI沙盒寻找共同的基础。",
+   "meaning": "医疗AI正在规范化落地，有助于推动医疗行业对AI诊断和工具的统一监管与安全应用。",
    "importance": 8
   },
   {
@@ -10349,6 +10515,50 @@
    "importance": 8
   },
   {
+   "id": "18syza7",
+   "lastSeen": "2026-12-20",
+   "title": "How Nvidia CEO Jensen Huang got entangled in China chip and spy scandal",
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNaGNnVGkyNllMc2owdmFnSkd4THJCd1NUYUliQnNlcGFiMDdOVVg2eXlzOENqT1pFVVBlZHA2aUJhaTM2Y19YNm1JTmhpYlFpQ2ZhMVl0U1Y5ZElpWHJPT25DVGxkUlVSUG1fdGt0dmRBRE9hc3Y0dHBTVGk5YVZlVDJ0UjkyNkhhb2EwaTZ1cXhRcHh3TUIyVGhHRkd1RWg0dGtMMXB0Q0wteC1neTVsRkxB?oc=5",
+   "source": "Reuters",
+   "domain": "reuters.com",
+   "published": "2026-12-17",
+   "outlets": [
+    "Reuters"
+   ],
+   "themes": [],
+   "headlines": [
+    "How Nvidia CEO Jensen Huang got entangled in China chip and spy scandal"
+   ],
+   "entities": [
+    "Jensen Huang"
+   ],
+   "summary": "Nvidia CEO Jensen Huang（黄仁勋）被卷入中国芯片和间谍丑闻的相关报道中。",
+   "meaning": "涉及地缘政治与芯片供应链安全，对关注中国AI与硬件发展的读者具有重要参考价值。",
+   "importance": 7
+  },
+  {
+   "id": "18czli1",
+   "lastSeen": "2026-12-20",
+   "title": "全球造芯潮来袭 AI巨头为何纷纷与黄仁勋“为敌”",
+   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE04azZibjc4Y2MtQXZxVzZ4b0pTOGV6OHN4WTFDMFdPQ1A4bUNGdU8yRG9HOVE2U2RpVVRiM1N4TnpXX3lVcW15VG1iVkRJSC1zejZv?oc=5",
+   "source": "36Kr",
+   "domain": "eu.36kr.com",
+   "published": "2026-12-17",
+   "outlets": [
+    "36Kr"
+   ],
+   "themes": [],
+   "headlines": [
+    "全球造芯潮来袭 AI巨头为何纷纷与黄仁勋“为敌”"
+   ],
+   "entities": [
+    "Jensen Huang"
+   ],
+   "summary": "在全球造芯潮背景下，AI巨头纷纷与Jensen Huang（黄仁勋）产生竞争或对立。",
+   "meaning": "反映了AI底层硬件竞争白热化，芯片格局正面临深刻重组。",
+   "importance": 6
+  },
+  {
    "id": "13qa8jc",
    "lastSeen": "2026-12-19",
    "title": "Legal AI reaches 'the end of the beginning' as cost, value become focus in 2027",
@@ -10369,6 +10579,28 @@
    "summary": "Legal AI reaches 'the end of the beginning' as cost and value become the focus in 2027.",
    "meaning": "Indicates that legal AI is transitioning from initial hype to practical, cost-efficiency evaluations in professional settings.",
    "importance": 7
+  },
+  {
+   "id": "pinms9",
+   "lastSeen": "2026-12-20",
+   "title": "AI Law Update: Federal Decisions on Experts and AI Tools Illustrate Why Lawyers Say, 'It Depends",
+   "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNaW9FaWpJbzJrczJUUDZrZ3pDQVkwUDVRNEJYUFZNTUNkbFVTYWNXd2NDZm1OVG5BdmJOSllDR3AxOXJRZEFmMGdCOU9GSGIwR09pUE1KZWU5WkJxQVY3Qm5OWGdMWnktM3VqUE5JejRDa2tkdDRWQm5KWVYwUFh3ZjhvRmxGejVkN3hrMnRDN2czR25ESER3bHZjbG4tLXg2TkVfQjREY2t4bDFSTGQxeFZEc3AzNnVEVk55U2lEd0ZYNkw2aHJPWVNaZ3pYa3JEWm1DbXR3?oc=5",
+   "source": "Law.com",
+   "domain": "law.com",
+   "published": "2026-12-17",
+   "outlets": [
+    "Law.com"
+   ],
+   "themes": [
+    "法律 AI"
+   ],
+   "headlines": [
+    "AI Law Update: Federal Decisions on Experts and AI Tools Illustrate Why Lawyers Say, 'It Depends"
+   ],
+   "entities": [],
+   "summary": "最新的AI法律更新显示，联邦关于专家和AI工具的裁决表明律师们认为情况“视情况而定”。",
+   "meaning": "法律AI在司法实务中的应用边界与规则仍处于探索期，对了解法律科技落地有一定参考价值。",
+   "importance": 6
   },
   {
    "id": "carehr",
@@ -10491,6 +10723,30 @@
    "importance": 6
   },
   {
+   "id": "ulelr0",
+   "lastSeen": "2026-12-20",
+   "title": "马斯克夜巡全球第一AI超算！官宣30天内算力翻倍 供电量可覆盖250万户家庭",
+   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBMUWF3RVJkODZSR3VGYkNDTlZ3R3AyQ25yMGEwajY2SWI5a21zdkl4SG1YcFJKUDZZVUJfcEZtY2tYQXFuMGplUkpuZWlKX1RVRlhB?oc=5",
+   "source": "eu.36kr.com",
+   "domain": "eu.36kr.com",
+   "published": "2026-12-16",
+   "outlets": [
+    "eu.36kr.com",
+    "36氪"
+   ],
+   "themes": [],
+   "headlines": [
+    "马斯克夜巡全球第一AI超算！官宣30天内算力翻倍 供电量可覆盖250万户家庭",
+    "马斯克夜巡全球第一AI超算，放话约30天翻倍，够250万户用电"
+   ],
+   "entities": [
+    "Elon Musk"
+   ],
+   "summary": "马斯克夜巡全球第一AI超算，并官宣在30天内实现算力翻倍，其供电量可覆盖250万户家庭。这展示了超大规模算力建设的最新进展。",
+   "meaning": "算力和基础设施是所有AI（包括医疗、法律和通用AI）发展的基石，巨额算力投入预示着大模型能力将进一步突破。",
+   "importance": 8
+  },
+  {
    "id": "hoq39k",
    "lastSeen": "2026-12-16",
    "title": "Jeff Dean's bet on AI-powered science is closing in on a $22 billion valuation",
@@ -10591,7 +10847,8 @@
    ],
    "themes": [],
    "headlines": [
-    "Physical Intelligence unveils a new robot brain as OpenAI’s Skydive fuels talk of a ‘ChatGPT moment’ for robotics"
+    "Physical Intelligence unveils a new robot brain as OpenAI’s Skydive fuels talk of a ‘ChatGPT moment’ for robotics",
+    "Physical Intelligence unveils π1 as OpenAI’s Skydive sparks robotics debate"
    ],
    "entities": [
     "OpenAI"
@@ -10645,48 +10902,26 @@
    "importance": 6
   },
   {
-   "id": "ulelr0",
-   "lastSeen": "2026-12-18",
-   "title": "马斯克夜巡全球第一AI超算！官宣30天内算力翻倍 供电量可覆盖250万户家庭",
-   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBMUWF3RVJkODZSR3VGYkNDTlZ3R3AyQ25yMGEwajY2SWI5a21zdkl4SG1YcFJKUDZZVUJfcEZtY2tYQXFuMGplUkpuZWlKX1RVRlhB?oc=5",
-   "source": "eu.36kr.com",
-   "domain": "eu.36kr.com",
+   "id": "go4ls3",
+   "lastSeen": "2026-12-20",
+   "title": "Nvidia CEO Jensen Huang’s Reported Admission Of More Affairs Triggers Scrutiny Of Congressional Testimony",
+   "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxORzdPeHhfaU5aSUNuVEdwM2VfT0JsdmRWRjM1b3BGY2ZRemxFS0lIRU9YNlNwZWlWbkxPbGw5bHowVEUzQmdlbkdrNGQyVzdKWTgwQklfOVFPVnhnVHA4T2FTWG5faV9Bb1MtdEktb3VneEZNNzUxa25sTmI3Nmh3WDRYUTJTS2RiWGVCZ29rS0JtREw1UExYbmdWbkFmelUtSzRIM1Z6SGs5V1BTS2NMT1BXYVl5cl9CaHgwOXhtTlJDYVB1ZHdNVkZqTHJLbHJEbHBGRE00cG0?oc=5",
+   "source": "Forbes",
+   "domain": "forbes.com",
    "published": "2026-12-16",
    "outlets": [
-    "eu.36kr.com"
+    "Forbes"
    ],
    "themes": [],
    "headlines": [
-    "马斯克夜巡全球第一AI超算！官宣30天内算力翻倍 供电量可覆盖250万户家庭"
-   ],
-   "entities": [
-    "Elon Musk"
-   ],
-   "summary": "马斯克夜巡全球第一AI超算，并官宣在30天内实现算力翻倍，其供电量可覆盖250万户家庭。这展示了超大规模算力建设的最新进展。",
-   "meaning": "算力和基础设施是所有AI（包括医疗、法律和通用AI）发展的基石，巨额算力投入预示着大模型能力将进一步突破。",
-   "importance": 8
-  },
-  {
-   "id": "1eo2dc",
-   "lastSeen": "2026-12-19",
-   "title": "Jensen Huang, Nvidia CEO, Admitted Sex With More Foreign Women, Prompting Concerns",
-   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPSDJtYnBGX2I0TEpROWdHUFdPNlh4WDYtc21UclJxWHZlYkNBVFcxaGE4MFVzcHBKLWRoUHpUUjZlMFFoT0hRT2c5dHBYejV2U0tSLWZhaUc5TElPRHpPS21jRUhDUGJkMzhjdDBoX1c3VG8xSXlTam1aUmg2SUxkMTg0R3d4eUViOGc?oc=5",
-   "source": "The New York Times",
-   "domain": "nytimes.com",
-   "published": "2026-12-16",
-   "outlets": [
-    "The New York Times"
-   ],
-   "themes": [],
-   "headlines": [
-    "Jensen Huang, Nvidia CEO, Admitted Sex With More Foreign Women, Prompting Concerns"
+    "Nvidia CEO Jensen Huang’s Reported Admission Of More Affairs Triggers Scrutiny Of Congressional Testimony"
    ],
    "entities": [
     "Jensen Huang"
    ],
-   "summary": "Nvidia CEO Jensen Huang admitted sex with more foreign women, prompting concerns.",
-   "meaning": "A leadership controversy for a foundational hardware supplier, though not directly related to AI technical progress.",
-   "importance": 2
+   "summary": "有报道称Nvidia CEO Jensen Huang（黄仁勋）承认了更多婚外情，引发了对其国会证词的审查。",
+   "meaning": "属于科技领袖的个人丑闻与合规审查，对业务本身的直接影响有限。",
+   "importance": 3
   },
   {
    "id": "szhdx",
@@ -11996,6 +12231,29 @@
    "importance": 2
   },
   {
+   "id": "1xpxri7",
+   "lastSeen": "2026-12-20",
+   "title": "2000亿AI制药实验室红利 注定仅少数玩家可抢占行业风口",
+   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBlSzNzbGJlaTZEMFNHTy1BLUZLakhjMnRFY28xd0tYTmw2VGxBWjlIOHNQVDJBdENFM01tUHhLMnBmTU1RZjgteHIxNVBpQkhuY2I0?oc=5",
+   "source": "eu.36kr.com",
+   "domain": "eu.36kr.com",
+   "published": "2026-12-14",
+   "outlets": [
+    "eu.36kr.com",
+    "36Kr"
+   ],
+   "themes": [
+    "医疗 AI"
+   ],
+   "headlines": [
+    "2000亿AI制药实验室红利 注定仅少数玩家可抢占行业风口"
+   ],
+   "entities": [],
+   "summary": "行业分析指出2000亿AI制药实验室红利注定仅少数玩家可抢占。",
+   "meaning": "医疗AI和药物研发领域的资本与市场集中度高，提示行业竞争的残酷性。",
+   "importance": 7
+  },
+  {
    "id": "q281fc",
    "lastSeen": "2026-12-14",
    "title": "Absorb the Knowledge! – The Borg Understand Legal AI",
@@ -12062,28 +12320,6 @@
    "importance": 5
   },
   {
-   "id": "1xpxri7",
-   "lastSeen": "2026-12-15",
-   "title": "2000亿AI制药实验室红利 注定仅少数玩家可抢占行业风口",
-   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBlSzNzbGJlaTZEMFNHTy1BLUZLakhjMnRFY28xd0tYTmw2VGxBWjlIOHNQVDJBdENFM01tUHhLMnBmTU1RZjgteHIxNVBpQkhuY2I0?oc=5",
-   "source": "eu.36kr.com",
-   "domain": "eu.36kr.com",
-   "published": "2026-12-14",
-   "outlets": [
-    "eu.36kr.com"
-   ],
-   "themes": [
-    "医疗 AI"
-   ],
-   "headlines": [
-    "2000亿AI制药实验室红利 注定仅少数玩家可抢占行业风口"
-   ],
-   "entities": [],
-   "summary": "行业分析指出2000亿AI制药实验室红利注定仅少数玩家可抢占。",
-   "meaning": "医疗AI和药物研发领域的资本与市场集中度高，提示行业竞争的残酷性。",
-   "importance": 7
-  },
-  {
    "id": "1xykxcb",
    "lastSeen": "2026-12-19",
    "title": "Law Firms Plan to Reduce Junior Associate Ranks, as AI Reshapes Big Law Pyramid",
@@ -12126,6 +12362,28 @@
    "summary": "AI will not transform legal services unless clients take the lead.",
    "meaning": "客户的推动作用是决定法律行业AI落地成效的关键，这表明法律AI的应用普及仍高度依赖需求端的引导。",
    "importance": 7
+  },
+  {
+   "id": "1bxyg8",
+   "lastSeen": "2026-12-20",
+   "title": "Lobster salad, anyone? The Ivy's lesson for real estate agents",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5tQ3dnTlNYVkdJWWt3VWNXQ1l1RDh5ODBoaG9wekZVX2dMdzQ2RWdRb2lkU3ZLdUdHaDVWNHRzNzVKdzBlN0xRZnpXdW9lWGl2YTlTbTVKYlI5VGpYNGFaNmVES2hzR002cGxzRFFWODZFRTB1WnFaM01VcnZsM1k?oc=5",
+   "source": "Inman Real Estate News",
+   "domain": "inman.com",
+   "published": "2026-12-14",
+   "outlets": [
+    "Inman Real Estate News"
+   ],
+   "themes": [
+    "房产 AI"
+   ],
+   "headlines": [
+    "Lobster salad, anyone? The Ivy's lesson for real estate agents"
+   ],
+   "entities": [],
+   "summary": "The Ivy餐厅的案例为房地产经纪人上了生动的一课。",
+   "meaning": "探讨了传统服务业如何结合特定场景进行创新，对房产AI或实体行业运营有一定跨界启发。",
+   "importance": 3
   },
   {
    "id": "ohknrf",
@@ -12284,121 +12542,25 @@
    "summary": "Dario Amodei says AI is unpredictable.",
    "meaning": "头部 AI 领袖坦言技术发展具有不可预测性，提醒业界在享受 AI 红利的同时需要警惕潜在的不确定风险。",
    "importance": 6
-  },
-  {
-   "id": "j2qhsr",
-   "lastSeen": "2026-12-15",
-   "title": "AI早报 | Anthropic首席执行官：黄仁勋、扎克伯格不了解AI的复杂性；OpenAI聘请Uber高管担任首席营销官",
-   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9ZNl84emdsdm9YSm9EbUNnd2hCVjZ6TkV5RjhmaEZPWUlVMmZtYU5SenBJdVU3RlFHN0VYNGROelh1NXNGUzlzM3pvSll4ZzZBVnIzZElnaUE?oc=5",
-   "source": "Jiemian.com",
-   "domain": "jiemian.com",
-   "published": "2026-12-12",
-   "outlets": [
-    "Jiemian.com"
-   ],
-   "themes": [],
-   "headlines": [
-    "AI早报 | Anthropic首席执行官：黄仁勋、扎克伯格不了解AI的复杂性；OpenAI聘请Uber高管担任首席营销官"
-   ],
-   "entities": [
-    "Jensen Huang",
-    "OpenAI",
-    "Anthropic"
-   ],
-   "summary": "Anthropic首席执行官表示黄仁勋和扎克伯格不了解AI的复杂性，同时OpenAI聘请了Uber高管担任首席营销官。",
-   "meaning": "这反映了顶尖AI公司高层对行业发展路径的分歧与竞争加剧，属于不可错过的通用AI大事件。",
-   "importance": 7
-  },
-  {
-   "id": "jaw95u",
-   "lastSeen": "2026-12-13",
-   "title": "Billionaire AI mogul Dario Amodei says he talks to his horse when making big decisions — ‘you can just...ask them what they think and read the expression on their face",
-   "url": "https://news.google.com/rss/articles/CBMizgJBVV95cUxOQ1ZFbHY1dGhuRDJnd2M0c2ZZQ2NDOXJBM253LXRWNjMtNmpVeDlPR0ctMUQ0MVJoQTFsMUJab0liMlJpVk5XSzlTeFNfNUdwcTNEcnBaMUJjVGVHRmZqb3Q4TXRUWlhZUkltZk9VUHNVZl9wczBfb2cwaGNMRHlPdjZlMVBRY05peGNlZ2FWWDIyUHh4a0QycVhQR005VXF1cHJKbmZVY1JtalVCSTF3MVI4c3dQeDVTWlpZcHg3TFJGaTNNamctLUZ2MldVcU1MYTlEQXZwRDd2SVNWX3Z4NGdJYTZxYmkwazQ2a1pVZGNZNkVETXhQZDdfaktfa1NQdnc0UHZQbnNkS3diM2pOTFQybFZhS2lIS3dkUWtmTmJWV1AtZ0xxY3N6TlpzYUNWbXdYSXktWmtJa1RTX2NaNjd6Y3JVOFVXWF9hcHVn?oc=5",
-   "source": "Tom's Hardware",
-   "domain": "tomshardware.com",
-   "published": "2026-12-12",
-   "outlets": [
-    "Tom's Hardware"
-   ],
-   "themes": [],
-   "headlines": [
-    "Billionaire AI mogul Dario Amodei says he talks to his horse when making big decisions — ‘you can just...ask them what they think and read the expression on their face"
-   ],
-   "entities": [
-    "Dario Amodei"
-   ],
-   "summary": "Billionaire AI mogul Dario Amodei shared that he talks to his horse when making big decisions to read its expression. This offers a rare personal glimpse into the mindset of a top industry leader.",
-   "meaning": "While more of a personal anecdote than a direct tech breakthrough, understanding the quirky habits of leading AI figures provides context on the culture at the top of major labs.",
-   "importance": 3
-  },
-  {
-   "id": "1ehsncw",
-   "lastSeen": "2026-12-13",
-   "title": "OpenAI Just Released a Bunch of New Math Solutions",
-   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFA5VjdoRDFfSk5DV01pTF9CaDQzSW5iV2JJS1FtZHVMTlNTdGViVHdxRUZ2MEJSSnlZN051am8tMTNNQWdVUi1hNXRrRS1IZkVLdXV1ZmNKT0h4eU90aWVaSG1qTXdhaTFmSUd6b0ZTLUtFOGZp?oc=5",
-   "source": "Business Insider",
-   "domain": "businessinsider.com",
-   "published": "2026-12-12",
-   "outlets": [
-    "Business Insider"
-   ],
-   "themes": [],
-   "headlines": [
-    "OpenAI Just Released a Bunch of New Math Solutions"
-   ],
-   "entities": [
-    "OpenAI"
-   ],
-   "summary": "OpenAI has released a new batch of math solutions. This expands the reasoning capabilities of their models.",
-   "meaning": "Improved math and reasoning capabilities form the foundation for more advanced AI assistants, which eventually trickle down into general productivity and specialized tooling.",
-   "importance": 6
-  },
-  {
-   "id": "2ijmhd",
-   "lastSeen": "2026-12-15",
-   "title": "The Epicenter of the A.I. Boom Hosts a Jensen Huang Look-Alike Contest",
-   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNVWZUZTJiLTFWUm1yMEhkLVdTNEczbDBYdjZyTno1NktmUnFPQmlOS0hDbTZMdWxkYzQtb3dtX0toRVBqM2IwNElpLTVDMV9PdTNWbWkxd3h5VExuOVBOWnd3TVhOc3dxa3ZkN1ZiU0hJcWo5c2NPclZVUVpQeWloeXdieFgxRWthc0s5d25GVGcweUtmaG5vTU1MZWY?oc=5",
-   "source": "The New York Times",
-   "domain": "nytimes.com",
-   "published": "2026-12-12",
-   "outlets": [
-    "The New York Times"
-   ],
-   "themes": [],
-   "headlines": [
-    "The Epicenter of the A.I. Boom Hosts a Jensen Huang Look-Alike Contest"
-   ],
-   "entities": [
-    "Jensen Huang"
-   ],
-   "summary": "AI热潮中心举办了一场黄仁勋（Jensen Huang）模仿秀大赛。",
-   "meaning": "展示了AI行业领袖在流行文化中的热度，与技术和读者核心关心的关联较低。",
-   "importance": 2
-  },
-  {
-   "id": "6wm49l",
-   "lastSeen": "2026-12-13",
-   "title": "NYC’s “housefishing” crackdown turns up scrutiny on AI in real estate",
-   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPV3F2TUJWLWM1Qzdjc3J6Zy16emRpVDN0RFc5X0YwNV9na001SzdBa1FVSklZbnhDa2I0emg3R05FWFFKUTY5cnQ5aXFSaWZlTkZ2eU1vODBzQmRuZ09ydHRYYTdRSVVqaXdaNUJjNjc3cC1pTU5rUkJCc1ktcS1GWXgxeDFCTjZXQjhMaTJLa2tNVUE?oc=5",
-   "source": "The Real Deal",
-   "domain": "therealdeal.com",
-   "published": "2026-12-12",
-   "outlets": [
-    "The Real Deal"
-   ],
-   "themes": [
-    "房产 AI"
-   ],
-   "headlines": [
-    "NYC’s “housefishing” crackdown turns up scrutiny on AI in real estate"
-   ],
-   "entities": [],
-   "summary": "NYC's housefishing crackdown has led to increased regulatory scrutiny on the use of AI in real estate. Authorities are closely monitoring automated practices in the housing market.",
-   "meaning": "As real estate AI adoption grows, regulatory pushback and compliance challenges are becoming prominent, directly impacting how property tech is deployed.",
-   "importance": 7
   }
  ],
  "digests": [
+  {
+   "date": "2026-12-20",
+   "ids": [
+    "4btn8c",
+    "ulelr0",
+    "q8do1d",
+    "1adcddk",
+    "qfbv66",
+    "tmjdt3",
+    "1xpxri7",
+    "13qa8jc",
+    "ghu1xq"
+   ],
+   "scanned": 146,
+   "events": 116
+  },
   {
    "date": "2026-12-19",
    "ids": [
@@ -12478,29 +12640,13 @@
    ],
    "scanned": 169,
    "events": 125
-  },
-  {
-   "date": "2026-12-13",
-   "ids": [
-    "ktedld",
-    "1g3q6sc",
-    "6wm49l",
-    "9oezw9",
-    "1bs16xd",
-    "1kmdj6p",
-    "536rzt",
-    "1qvxicg",
-    "1ndvl96"
-   ],
-   "scanned": 168,
-   "events": 127
   }
  ],
  "weekly": [
   "1ldoujp",
   "o8pg5m",
   "1q6zrzd",
-  "kle5o8",
-  "oidmlo"
+  "4btn8c",
+  "kle5o8"
  ]
 }

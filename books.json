@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-12T11:58:14.978Z",
+  "updated": "2026-12-26T01:48:09.260Z",
   "books": {
     "book:第一性原理, first principles": {
       "title": "第一性原理, first principles",
@@ -7,8 +7,8 @@
       "explain": [],
       "judged": true,
       "status": "none",
-      "searched": "2026-12-12",
-      "checked": "2026-12-12"
+      "searched": "2026-12-26",
+      "checked": "2026-12-26"
     }
   }
 }

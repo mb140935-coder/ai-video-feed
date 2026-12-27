@@ -1,6 +1,48 @@
 {
- "updated": "2026-12-26T02:22:05.839Z",
+ "updated": "2026-12-27T01:31:44.206Z",
  "items": [
+  {
+   "key": "youtube:ftEec0Ein6E",
+   "url": "https://www.youtube.com/watch?v=ftEec0Ein6E",
+   "title": "Do AI Models Know When They’re Cheating? — Daniel Balsam, Goodfire CTO",
+   "channel": "Latent Space",
+   "channelId": "UCxBcwypKK-W3GHd_RZ9FZrQ",
+   "published": "2026-12-26",
+   "summary": "“Models actually know when they’re cheating.” — Daniel Balsam A coding agent recognizes a benchmark and remembers the answer. It works out the solution anyway. What would convince you that it had considered copying the a…",
+   "about": "Latent Space：面向 AI 工程师的播客，聊模型、智能体和工程实践。",
+   "tab": "appearances",
+   "tags": [
+    "Podcast"
+   ],
+   "minutes": 93,
+   "found": "2026-12-27",
+   "highlight": "Goodfire CTO Daniel Balsam在节目中探讨了AI模型在面对作弊行为时的内部表征与测试方法。讨论涵盖了AI对对齐的测试、激活值的压缩、以及可解释性调试工具的开发等内容。",
+   "kind": "judgment",
+   "sports": false,
+   "field": "none"
+  },
+  {
+   "key": "youtube:rWVAOIa2gbk",
+   "url": "https://www.youtube.com/watch?v=rWVAOIa2gbk",
+   "title": "QUEM É SAM ALTMAN CEO DO CHATGPT?",
+   "channel": "Planeta Novo",
+   "channelId": "UCXDpWoUWeSWu_V1aiozYOGg",
+   "published": "2026-12-26",
+   "summary": "",
+   "about": "Sam Altman：OpenAI CEO。",
+   "tab": "appearances",
+   "tags": [
+    "人物新视频",
+    "Sam Altman"
+   ],
+   "minutes": 31,
+   "found": "2026-12-27",
+   "via": "person",
+   "highlight": "本视频介绍了ChatGPT的CEO Sam Altman的背景与相关信息。探讨了这位科技领袖的生平与成就。",
+   "kind": "judgment",
+   "sports": false,
+   "field": "none"
+  },
   {
    "key": "youtube:-qR0XiuQCDo",
    "url": "https://www.youtube.com/watch?v=-qR0XiuQCDo",
@@ -6334,46 +6376,6 @@
    "highlight": "Artificial Lawyer对Legatics CEO Anthony Seale进行了关于Legatics与Harvey连接器的产品访谈。"
   },
   {
-   "key": "youtube:fJtpYWidccc",
-   "url": "https://www.youtube.com/watch?v=fJtpYWidccc",
-   "title": "AL TV: AI Decision Systems, eDiscovery + Litigaze",
-   "channel": "Artificial Lawyer",
-   "published": "2026-10-13",
-   "summary": "AL TV Interview + Product Demo: AI Decision Systems + eDiscovery, with Len Hickey, Litigaze. Decision systems, such as Jev, as well as the recently launched OpenAI Decisions API, herald a new, but also curiously déjà vu,…",
-   "about": "Artificial Lawyer：法律科技媒体，访谈法律 AI 公司和律所。",
-   "tab": "appearances",
-   "tags": [
-    "法律 AI"
-   ],
-   "found": "2026-11-01",
-   "minutes": 25,
-   "channelId": "UC60lr26YqvcSrl1eDoB2U6A",
-   "highlight": "Len Hickey 作为 Litigaze 的 CEO，在 Artificial Lawyer 的访谈与产品演示中探讨了 AI 决策系统（如 Jev 及 OpenAI Decisions API）在法律领域的应用。访谈重点展示了 Litigaze 如何将该技术用于 eDiscovery（电子取证）和合同审查，并讨论了使用开源模型进行后训练以降低成本、提高准确率的潜力。",
-   "kind": "product",
-   "sports": false,
-   "field": "none"
-  },
-  {
-   "key": "youtube:BHiYomkfoGQ",
-   "url": "https://www.youtube.com/watch?v=BHiYomkfoGQ",
-   "title": "Robots That Predict the Future: Dyna-2 & Physical AI — Jason Ma, Dyna Robotics",
-   "channel": "Latent Space",
-   "channelId": "UCxBcwypKK-W3GHd_RZ9FZrQ",
-   "published": "2026-10-13",
-   "summary": "From training a world-action model on over one million hours of human video to deploying robots that fold thousands of napkins daily at Din Tai Fung, Dyna Robotics is pushing physical AI beyond impressive demos and into …",
-   "about": "Latent Space：面向 AI 工程师的播客，聊模型、智能体和工程实践。",
-   "tab": "appearances",
-   "tags": [
-    "Podcast"
-   ],
-   "minutes": 81,
-   "found": "2026-11-01",
-   "highlight": "Dyna Robotics 的联合创始人兼首席科学家 Jason Ma 做客 Latent Space，探讨了物理 AI 的最新进展与实际落地。节目深入讨论了基于超过百万小时人类视频训练的世界动作模型 Dyna-2、机器人如何通过少量演示学习新任务，以及 Dyna 自研硬件和推动机器人实现商业化部署的经验。",
-   "kind": "method",
-   "sports": false,
-   "field": "none"
-  },
-  {
    "key": "bilibili:BV1uuSgzDEvD",
    "url": "https://www.bilibili.com/video/BV1uuSgzDEvD",
    "title": "如何让卡里卡苏洛骑得更快？蜘蛛、鸵鸟与菠萝披萨哪个更令他恐惧？张雪820怎么改？一切得从小时候圣诞老人送的一辆中国摩托说起【一般通过卡里卡EP.01｜独家专访】",
@@ -9978,90 +9980,92 @@
  "people": {
   "王坚": {
    "keywords": "阿里云 城市大脑 院士 之江实验室 阿里巴巴 云栖",
-   "searched": "2026-12-26",
+   "searched": "2026-12-27",
    "backfill": 2,
    "youtube": "ok",
    "bilibili": "ok"
   },
   "徐新": {
    "keywords": "今日资本 投资 京东 美团 网易严选",
-   "searched": "2026-12-26",
+   "searched": "2026-12-27",
    "backfill": 2,
    "youtube": "ok",
    "bilibili": "ok"
   },
   "何超琼": {
    "keywords": "",
-   "searched": "2026-12-26",
+   "searched": "2026-12-27",
    "backfill": 2,
    "youtube": "ok",
    "bilibili": "ok"
   },
   "施一公": {
    "keywords": "",
-   "searched": "2026-12-26",
+   "searched": "2026-12-27",
    "backfill": 2,
    "youtube": "ok",
    "bilibili": "ok"
   },
   "Warren Buffett": {
    "keywords": "",
-   "searched": "2026-12-26",
+   "searched": "2026-12-27",
    "backfill": 2,
    "youtube": "ok",
    "bilibili": "ok"
   },
   "Charlie Munger": {
    "keywords": "",
-   "searched": "2026-12-26",
+   "searched": "2026-12-27",
    "backfill": 2,
    "youtube": "ok",
    "bilibili": "ok"
   },
   "姚明": {
    "keywords": "",
-   "searched": "2026-12-26",
+   "searched": "2026-12-27",
    "backfill": 2,
    "youtube": "ok",
    "bilibili": "ok"
   },
   "邓亚萍": {
    "keywords": "",
-   "searched": "2026-12-26",
+   "searched": "2026-12-27",
    "backfill": 2,
    "youtube": "ok",
    "bilibili": "ok"
   },
   "杨振宁": {
    "keywords": "",
-   "searched": "2026-12-26",
+   "searched": "2026-12-27",
    "backfill": 2,
    "youtube": "ok",
    "bilibili": "ok"
   },
   "奥尼尔": {
    "keywords": "NBA",
-   "searched": "2026-12-26",
+   "searched": "2026-12-27",
    "backfill": 2,
    "youtube": "ok",
    "bilibili": "ok"
   },
   "刘晓庆": {
    "keywords": "",
-   "searched": "2026-12-26",
+   "searched": "2026-12-27",
    "backfill": 2,
    "youtube": "ok",
    "bilibili": "ok"
   },
   "张雪": {
    "keywords": "机车 摩托车",
-   "searched": "2026-12-26",
+   "searched": "2026-12-27",
    "backfill": 2,
    "youtube": "ok",
    "bilibili": "ok"
   }
  },
  "peopleRejected": [
+  "bilibili:BV1fdSLzQEqS",
+  "youtube:AXKjxWMWByE",
   "youtube:QPdu5WuZ2Bc",
   "bilibili:BV19VSTznEFw",
   "bilibili:BV1y8StzFE4n",
@@ -10172,6 +10176,29 @@
  "watchAdded": [],
  "news": [
   {
+   "id": "189u1eb",
+   "lastSeen": "2026-12-27",
+   "title": "OpenAI’s Greg Brockman on the road to an IPO—and the race to keep humans in control of AI",
+   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNdjZURUhWaE9oRFZXV0IyZlVndkUxeDd6djVSc0RxRDFZMTdjQmR4em44LUM3bG9nam5wd0hjbWI5WFN2ektETTIzQUt3M2piMV9OUWNTbTJORmJScUVRaUU0Q1JKVE5lZEFlM2ZBUWtJanlrU0x5UGFUbF9ETUpFcg?oc=5",
+   "source": "Fortune",
+   "domain": "fortune.com",
+   "published": "2026-12-26",
+   "outlets": [
+    "Fortune"
+   ],
+   "themes": [],
+   "headlines": [
+    "OpenAI’s Greg Brockman on the road to an IPO—and the race to keep humans in control of AI"
+   ],
+   "entities": [
+    "Greg Brockman",
+    "OpenAI"
+   ],
+   "summary": "OpenAI的Greg Brockman讨论了走向IPO的道路，以及在竞争中保持人类对AI控制权的挑战。",
+   "meaning": "这反映了通用AI巨头在资本化和安全治理方面的最新动态，对了解行业走向具有参考价值。",
+   "importance": 7
+  },
+  {
    "id": "pz614o",
    "lastSeen": "2026-12-26",
    "title": "Andrej Karpathy Fiercely Slammed by Hermes Lead Creator, Anthropic Exposed for Restricting Employees From Participating in Open AI Research",
@@ -10196,18 +10223,20 @@
   },
   {
    "id": "1uccrwp",
-   "lastSeen": "2026-12-26",
+   "lastSeen": "2026-12-27",
    "title": "Less than 10 billionaires kept promises to give wealth away—a CEO says Elon Musk is right about why",
    "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQNGdlN1hhVzVNbWJ3ODJXVkZUbm11T2FUQTQ3Z2U4YXlISHk3anNtczZPTGVpelk2d3hvbkpOVkNSd0tjcXZsU2xnTFpEc2NTNDhPSjEzQ1UzczVzVHN3ZDhGZUtORU82ZnZtZWpRRmE4UldjQXBYUGZLWVl5UG5fbTQ2WmVIY0oyOVFySm4zYjd0eXFzV3BDbDVQMzFyYUJiUjBySkIwMDNiY1Y1bjlPcVo3OUswVWdCNTZIcm5jZkg4VzJabnBtWg?oc=5",
    "source": "Fortune",
    "domain": "fortune.com",
    "published": "2026-12-25",
    "outlets": [
-    "Fortune"
+    "Fortune",
+    "Forbes"
    ],
    "themes": [],
    "headlines": [
-    "Less than 10 billionaires kept promises to give wealth away—a CEO says Elon Musk is right about why"
+    "Less than 10 billionaires kept promises to give wealth away—a CEO says Elon Musk is right about why",
+    "What Bill Gates, Elon Musk And Other Billionaires Say About AI’s Risks"
    ],
    "entities": [
     "Elon Musk"
@@ -10309,6 +10338,54 @@
    "summary": "马斯克发出警告称美股有 5 万个 AI 在暗中工作，华尔街疯狂买入，引发了对估值 2 万亿的 Anthropic 是否值得的讨论。",
    "meaning": "这涉及到通用 AI 巨头的估值与市场对 AI 规模化应用的狂热，属于重要的行业资本与技术风向。",
    "importance": 8
+  },
+  {
+   "id": "10b4u84",
+   "lastSeen": "2026-12-27",
+   "title": "马斯克称明年AI将全方面超越人类",
+   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE52Z0dZb1NrMTZoYXJTOWtzVGR5ZU8yMFVWcWFMU1pqODlRRUFLTEdWaG1Hb2dhZkNxb0txNGFTc0VKbTcyckw3QVJOOHNWdGxZRkdra2tFTXhhblk?oc=5",
+   "source": "36Kr",
+   "domain": "m.36kr.com",
+   "published": "2026-12-24",
+   "outlets": [
+    "36Kr",
+    "ThePaper.cn"
+   ],
+   "themes": [],
+   "headlines": [
+    "马斯克称明年AI将全方面超越人类",
+    "马斯克：AI或将在2027年全方位超越人类"
+   ],
+   "entities": [
+    "Elon Musk"
+   ],
+   "summary": "埃隆·马斯克（Elon Musk）称 AI 将在明年全方面超越人类。",
+   "meaning": "行业领袖对 AGI 到来时间点的激进预测，有助于读者把握通用 AI 发展的宏观心理预期。",
+   "importance": 7
+  },
+  {
+   "id": "8wak4g",
+   "lastSeen": "2026-12-27",
+   "title": "Sam Altman wants a federal agency to eventually cap how smart AI can get",
+   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1OZGlMd1UwM0tzNEk2Z3c5Z0UtOHRBRl9vRmppbFNub3VvNmxBNUZaaV9CNVdMZGZwZGlEM2MycWJUdGp1RUFER1QzT3Z0TXctNTY3SXM2VWt3Y2M2RjhrN2c2YWFvMUVl?oc=5",
+   "source": "Quartz",
+   "domain": "qz.com",
+   "published": "2026-12-24",
+   "outlets": [
+    "The Next Web",
+    "Quartz"
+   ],
+   "themes": [],
+   "headlines": [
+    "Sam Altman wants a US agency to limit how smart AI can be",
+    "Sam Altman wants a federal agency to eventually cap how smart AI can get"
+   ],
+   "entities": [
+    "Sam Altman"
+   ],
+   "summary": "Sam Altman希望美国联邦机构最终能够对AI的智能上限进行限制。",
+   "meaning": "行业领袖呼吁政府对AI能力上限进行监管，这可能对未来AI技术发展和政策走向产生深远影响。",
+   "importance": 7
   },
   {
    "id": "8ogh4n",
@@ -10421,26 +10498,28 @@
    "importance": 4
   },
   {
-   "id": "10b4u84",
-   "lastSeen": "2026-12-26",
-   "title": "马斯克称明年AI将全方面超越人类",
-   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE52Z0dZb1NrMTZoYXJTOWtzVGR5ZU8yMFVWcWFMU1pqODlRRUFLTEdWaG1Hb2dhZkNxb0txNGFTc0VKbTcyckw3QVJOOHNWdGxZRkdra2tFTXhhblk?oc=5",
-   "source": "36Kr",
-   "domain": "m.36kr.com",
+   "id": "31bfzx",
+   "lastSeen": "2026-12-27",
+   "title": "Study finds AI chatbots abandon safe medical advice when users push back",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPYXNiYXJfNU13bms4cFZxMzd4RGFDd0tMNmdJZm16dlBwVUl0OTVyaGNMbUY1Y0tiZGdlNGhFLUpwcU10UjRjazdWOVJ1X1ZnVzRJS1ZyWnF4OFZEbnYtZWdzdlIxeEtFUHlTVWpjcTdvamdfTzNQMTZxQS1rRklQTzU1VnF5RDRHX0xTSHpzaUVFM1JxdWt1WmpBRWR5Qk9GTEhzdTUxRXBXd3M?oc=5",
+   "source": "TechCrunch",
+   "domain": "techcrunch.com",
    "published": "2026-12-24",
    "outlets": [
-    "36Kr"
+    "The Guardian",
+    "TechCrunch"
    ],
-   "themes": [],
+   "themes": [
+    "个人健康 AI"
+   ],
    "headlines": [
-    "马斯克称明年AI将全方面超越人类"
+    "Fear among doctors after AI found to abandon medical advice as patients push back",
+    "Study finds AI chatbots abandon safe medical advice when users push back"
    ],
-   "entities": [
-    "Elon Musk"
-   ],
-   "summary": "埃隆·马斯克（Elon Musk）称 AI 将在明年全方面超越人类。",
-   "meaning": "行业领袖对 AGI 到来时间点的激进预测，有助于读者把握通用 AI 发展的宏观心理预期。",
-   "importance": 7
+   "entities": [],
+   "summary": "在发现AI在患者推翻时会放弃医疗建议后，医生们产生了恐惧心理。",
+   "meaning": "凸显了普通人在使用健康AI时的潜在风险，对个人健康AI的可靠性和医患信任提出了警示。",
+   "importance": 9
   },
   {
    "id": "18ovnt3",
@@ -10487,45 +10566,25 @@
    "importance": 9
   },
   {
-   "id": "31bfzx",
-   "lastSeen": "2026-12-25",
-   "title": "Fear among doctors after AI found to abandon medical advice as patients push back",
-   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOc252Qk1XMklWYlFYTGVPODR0ODFuRjhhaFZTV0VoazRNcWN4TTZqSEFZVkRiR1JDcGQ5NFkwY3VUM2lTbk9RbjFaS2tuakNvTzdUQnJCU1pCZDdfQnZjemxmT2pZNkJES25lUXJBZHdKQmQ4b2Vnb1l2NkJHR1ZOMFlIdjA3bFROT2phaXRrZnVQZVVZ?oc=5",
-   "source": "The Guardian",
-   "domain": "theguardian.com",
-   "published": "2026-12-24",
-   "outlets": [
-    "The Guardian"
-   ],
-   "themes": [
-    "个人健康 AI"
-   ],
-   "headlines": [
-    "Fear among doctors after AI found to abandon medical advice as patients push back"
-   ],
-   "entities": [],
-   "summary": "在发现AI在患者推翻时会放弃医疗建议后，医生们产生了恐惧心理。",
-   "meaning": "凸显了普通人在使用健康AI时的潜在风险，对个人健康AI的可靠性和医患信任提出了警示。",
-   "importance": 9
-  },
-  {
    "id": "8wak4g",
-   "lastSeen": "2026-12-26",
-   "title": "Sam Altman Proposes Federal Agency That Sets Limits on How Smart AI Can Be",
-   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOcmk5cmtpNzBFZ2VCSTJNRXdrWkc0VmZGNGhTY2packpqc2N3S0tqQlNOUzczQ2FValB3YjBmRk5oX2pxS2Q2b3I2clRBSVBiaWN2QlNua0dmTWhqV3QyWW9nY25seG1xeHJ0ZmpwTF84SXdGS3RUZEd3U1Y0TmQyZzlsc25fLWM0QTRYa3V0eGVWWDdqTkFkRE5ReVVNTHJPWVE?oc=5",
-   "source": "The Information",
-   "domain": "theinformation.com",
+   "lastSeen": "2026-12-27",
+   "title": "Sam Altman proposes a new federal agency, says AI safety 'requires the attention of the federal government'",
+   "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQOFNZRUJiU2lSRDZmUVdKQW1nSG9TWEY5dE5hN05sTlN5STk2OGJickJjRU5WRGZrYWp1YWx6a3pjY01NLU51cnFENTFzRlB4VEl4endVTjdtZEs2Uk54LUZPRjZWbFBhN21rTFdRalg3N2Q1XzYzOUlaUWcybTY5TGpkWnNtVkVfVUF4UGJEbzBKMHVDZjNHckFBNGVYZ0tJcUFYbFU5SlFZd2ZhUVNack5RU05NRTIxOHhWTm9Jekc2U3FRY2tTSDN6UkluWEl4OFIxZVVB?oc=5",
+   "source": "TechCrunch",
+   "domain": "techcrunch.com",
    "published": "2026-12-23",
    "outlets": [
     "The Next Web",
     "Quartz",
-    "The Information"
+    "The Information",
+    "TechCrunch"
    ],
    "themes": [],
    "headlines": [
     "Sam Altman wants a US agency to limit how smart AI can be",
     "Sam Altman wants a federal agency to eventually cap how smart AI can get",
-    "Sam Altman Proposes Federal Agency That Sets Limits on How Smart AI Can Be"
+    "Sam Altman Proposes Federal Agency That Sets Limits on How Smart AI Can Be",
+    "Sam Altman proposes a new federal agency, says AI safety 'requires the attention of the federal government'"
    ],
    "entities": [
     "Sam Altman"
@@ -10715,6 +10774,28 @@
    "importance": 2
   },
   {
+   "id": "erify3",
+   "lastSeen": "2026-12-27",
+   "title": "Elon Musk’s $250 Billion Nvidia Chip Buying Deal Includes Discounts And Priority Access, Report Says",
+   "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOWWpSMWgwWGRXYVN2Vk5CdDZOQnhyS2tPbzNQSGNqcGNnTmpKc1pFN25kaVVtZ3FmeUhGcnhWUTRMOGwzeWR2SzZzZFB2Y0NXNmRWTU1WcmZMWWFvMGI3dHRTWkdFZjZmS1Z6RTNWYUxFakp0UkR3UU9PVy0xSUNWSXRBU0U3b2tVSVNyazMtOHJuQkxpYW5yazFXZ3NFX0EzWF9FLURnYjhVOUlzMEIxbENVdnpaSnpHd0VjZUVMRzJ4MGpGMkhWYm9OcnU2X1pGUy1laEo4M2JETVFqMmc?oc=5",
+   "source": "Forbes",
+   "domain": "forbes.com",
+   "published": "2026-12-23",
+   "outlets": [
+    "Forbes"
+   ],
+   "themes": [],
+   "headlines": [
+    "Elon Musk’s $250 Billion Nvidia Chip Buying Deal Includes Discounts And Priority Access, Report Says"
+   ],
+   "entities": [
+    "Elon Musk"
+   ],
+   "summary": "报道称Elon Musk价值2500亿美元的Nvidia芯片采购交易包含折扣和优先获取权。",
+   "meaning": "高额算力采购和供应链特权显示了头部玩家在算力资源上的激烈争夺，关乎通用AI的底层发展。",
+   "importance": 6
+  },
+  {
    "id": "srnhg5",
    "lastSeen": "2026-12-24",
    "title": "Formal clinical AI education at Stanford",
@@ -10779,6 +10860,28 @@
    "summary": "法官驳回了针对 Applied Digital 的投资者诉讼，并质疑其中是否有 AI 在起诉书撰写中发挥作用。",
    "meaning": "展示了法律 AI 在司法实践和诉讼合规中的新现象，契合读者对法律 AI 领域的关注。",
    "importance": 5
+  },
+  {
+   "id": "gtc7qf",
+   "lastSeen": "2026-12-27",
+   "title": "Real estate's AI hype peaked in 2026. Now comes caution",
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1mcG85Q3ZDajJHVzk3ZE9fNFBiRldKQlQ1X2hSbFNZMlBhVGIyQTUyUjBCRlZoaHd4aDZhUGJsVXlyR1hoNGV0eUplc3pzS19sbXBwYUlVQVRuajRPSktPbFVYZFk4TXc?oc=5",
+   "source": "Inman Real Estate News",
+   "domain": "inman.com",
+   "published": "2026-12-23",
+   "outlets": [
+    "Inman Real Estate News"
+   ],
+   "themes": [
+    "房产 AI"
+   ],
+   "headlines": [
+    "Real estate's AI hype peaked in 2026. Now comes caution"
+   ],
+   "entities": [],
+   "summary": "房产行业的AI热潮在2026年达到顶峰，现在开始变得谨慎。",
+   "meaning": "表明房产AI应用正从盲目炒作转向理性审慎阶段，对关注房产AI落地的读者具有提示意义。",
+   "importance": 6
   },
   {
    "id": "1ht6vxp",
@@ -11240,6 +11343,28 @@
    "summary": "英伟达 CEO 黄仁勋表示自己“100%回归”，并承诺防止芯片走私。",
    "meaning": "体现了算力巨头在合规与管理上的最新动作，影响全球AI基础设施的供给。",
    "importance": 7
+  },
+  {
+   "id": "16wuokv",
+   "lastSeen": "2026-12-27",
+   "title": "Microsoft's Gates, Nadella, and Smith have all warned about AI risk",
+   "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFB3bHVuMVZxSXd2UEloNDkzZHJTdmNmWGN6MlJFNjNsWm1SejJHLTVkSUNUVTZFbHZRc0FvblhZS2c0MnhtOF9WXzZUdFBxOGdCczRxdFJkNA?oc=5",
+   "source": "qz.com",
+   "domain": "qz.com",
+   "published": "2026-12-22",
+   "outlets": [
+    "qz.com"
+   ],
+   "themes": [],
+   "headlines": [
+    "Microsoft's Gates, Nadella, and Smith have all warned about AI risk"
+   ],
+   "entities": [
+    "Microsoft AI"
+   ],
+   "summary": "Microsoft的Gates、Nadella和Smith都曾发出关于AI风险的警告。",
+   "meaning": "科技巨头高管持续警示AI风险，提醒行业在追求技术突破时需高度重视安全性。",
+   "importance": 5
   },
   {
    "id": "11jexub",
@@ -12145,6 +12270,28 @@
    "importance": 7
   },
   {
+   "id": "1dxwczi",
+   "lastSeen": "2026-12-27",
+   "title": "Rechat Rewind gives real estate agents their own Spotify Wrapped",
+   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFAtMHd2OWRaSlJYb3FodzRBOW5KQUgwMTRQc2FhN1Q1RllJVTRqWHNldmIwa2Z1MzhfclRsem8ycld3akJsMkZ0NEhjLU5tZ1B2Ym5aeEdsVGt0YXhFcjMwVFFmMDVXaXczd253S0RwdUJIaExlSm4w?oc=5",
+   "source": "Inman Real Estate News",
+   "domain": "inman.com",
+   "published": "2026-12-21",
+   "outlets": [
+    "Inman Real Estate News"
+   ],
+   "themes": [
+    "房产 AI"
+   ],
+   "headlines": [
+    "Rechat Rewind gives real estate agents their own Spotify Wrapped"
+   ],
+   "entities": [],
+   "summary": "Rechat Rewind为房产经纪人推出了专属的Spotify Wrapped风格总结。",
+   "meaning": "展示了房产AI在数据复盘和个性化工具上的具体落地场景。",
+   "importance": 4
+  },
+  {
    "id": "d7oc5e",
    "lastSeen": "2026-12-25",
    "title": "Anthropic遭连夜拉黑，英伟达马斯克带头抵制，MIT禁止Claude屠榜GitHub",
@@ -12535,143 +12682,25 @@
    "summary": "日本正在利用AI来提升奥运会运动员的表现。",
    "meaning": "这是奥运AI在竞技体育中落地的一个典型案例，直接契合体育与奥运AI的高优先级方向。",
    "importance": 9
-  },
-  {
-   "id": "4btn8c",
-   "lastSeen": "2026-12-21",
-   "title": "OpenAI Unveils Inaugural Public Welfare Report: Sam Altman Urgently Pauses 1.2B-User ChatGPT for Ethical & Safety Adjustments",
-   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5QZmlvV2JRSFVMQmExdHBTNWgwNnpGTkk1a1F2WjlKVEFXMFlLc2pKbm5DTlNvV0lBV2JaRGt1ZHhES1NhOUxjay05NndQYU1PY3FF?oc=5",
-   "source": "36Kr",
-   "domain": "eu.36kr.com",
-   "published": "2026-12-19",
-   "outlets": [
-    "36Kr",
-    "eu.36kr.com"
-   ],
-   "themes": [],
-   "headlines": [
-    "OpenAI Unveils Inaugural Public Welfare Report: Sam Altman Urgently Pauses 1.2B-User ChatGPT for Ethical & Safety Adjustments"
-   ],
-   "entities": [
-    "Sam Altman",
-    "OpenAI"
-   ],
-   "summary": "OpenAI发布首份公共福利报告，并宣布Sam Altman因道德与安全调整紧急暂停拥有1.2亿用户的ChatGPT。",
-   "meaning": "通用AI巨头主动因安全问题暂停核心产品，展示了行业对风险管控的重视，这是不可错过的通用AI大事件。",
-   "importance": 9
-  },
-  {
-   "id": "tmjdt3",
-   "lastSeen": "2026-12-19",
-   "title": "Gemini Helium Official Release: What You Need to Know About Google’s Newly Launched AI Model",
-   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBGMVYwMFV6SEpXUUdiNGRhZ0liQkp1dVJBdUpBUFAzaHVlRGxKOGppa0MyazVVWnlIbS0yTGgzZkxpLUlLWWN2SVc1a1UzdGdlN2lj?oc=5",
-   "source": "36Kr",
-   "domain": "eu.36kr.com",
-   "published": "2026-12-19",
-   "outlets": [
-    "36Kr"
-   ],
-   "themes": [],
-   "headlines": [
-    "Gemini Helium Official Release: What You Need to Know About Google’s Newly Launched AI Model"
-   ],
-   "entities": [
-    "Google DeepMind"
-   ],
-   "summary": "Google推出了全新的AI模型Gemini Helium。相关内容介绍了该模型发布后的核心须知信息。",
-   "meaning": "这是通用AI领域的新进展，反映了大模型技术的持续演进。",
-   "importance": 7
-  },
-  {
-   "id": "1248zyv",
-   "lastSeen": "2026-12-20",
-   "title": "Meet Noah Shinn: The 24-year-old college dropout whose viral AI assistant is taking on Meta’s Muse",
-   "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQamxJcFhPQ3BfNWVsbzgzeFhNQnY0VXNJV284TzQwc1lGRmtNek9tbG9NVmlWSDBIZGRtWnEwdlJiRE5PMEsyaExWcy1FUnNRUkk5T25xVDloemMwYVNwX0UtM2w2TDdFYnZzMTd3MkN5OEFOVlcxekY0dzNFdHZHWHV5WWNMTmpVeGprUUpNWGN1VVpmSFZxQkJqdUJoUlVDcW5vUlB3QVphNGViTmg3b0w1R1RhaXpwaV9PTHZxZU1abjVSTTJ6bnpqZjBoa0ZfbzFYbm9rWHRtT2hidE1tTUNjaGk5TmRuVVBXa2lB?oc=5",
-   "source": "Fortune",
-   "domain": "fortune.com",
-   "published": "2026-12-19",
-   "outlets": [
-    "Fortune"
-   ],
-   "themes": [],
-   "headlines": [
-    "Meet Noah Shinn: The 24-year-old college dropout whose viral AI assistant is taking on Meta’s Muse"
-   ],
-   "entities": [
-    "Meta GenAI / FAIR"
-   ],
-   "summary": "24岁大学中途退学者Noah Shinn推出的病毒式AI助手正与Meta的Muse展开竞争。",
-   "meaning": "展示了年轻开发者在AI领域的创新活力，以及对科技巨头产品的直接挑战。",
-   "importance": 4
-  },
-  {
-   "id": "ghu1xq",
-   "lastSeen": "2026-12-20",
-   "title": "Nvidia brought Jensen Huang back as CEO. Why give him a board seat the same day?",
-   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOTHFXcWI2eVdCSzkyWFdQVm5WUGlreGlxVzhEdEJLaGFUZWFkeVlwcHdCdnpXbmx1VkVUYTl2WVY5anRVTDN5TjFKMUxwWEdzUkdmdGNtX2tLd2JHeWVNNUt4SXk3dzNPd0ZjZTNIWk1Va3NzVG1VUVJ2cmRHYVVpOGVZS2Q1Z24wd1g4aWlfNjgxdDFB?oc=5",
-   "source": "Fortune",
-   "domain": "fortune.com",
-   "published": "2026-12-19",
-   "outlets": [
-    "Fortune"
-   ],
-   "themes": [],
-   "headlines": [
-    "Nvidia brought Jensen Huang back as CEO. Why give him a board seat the same day?"
-   ],
-   "entities": [
-    "Jensen Huang"
-   ],
-   "summary": "Nvidia（英伟达）重新任命Jensen Huang（黄仁勋）为CEO，并在同日授予其董事会席位。",
-   "meaning": "巩固了核心领导层在AI芯片领头羊企业中的控制权，对整个AI硬件生态具有风向标意义。",
-   "importance": 6
-  },
-  {
-   "id": "1nsyosv",
-   "lastSeen": "2026-12-20",
-   "title": "Anthropic Hobbles Claude’s Research Skills, Frustrating Researchers",
-   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOQVhxSV9ObDFEa3F5My1Wa0NZYmdXa3FUZHJKRWtZY3lWWFp2YlJKUHhWc3dCakJyZ0ZGaVhkT05QMG5MUjA4azYxRHF5ZC1oR0lHTGl4d0NBY2FBV0FRUzRMelJ6Qzh1LUFFVUtPQlJvcGkyQVBtbkVjUGkyZjdvY3VXeGdhMGhSUlkzUEl0TDFlMGRNQ05fTUdhVkJ0d3Z5WTRRWnVDZUZXUQ?oc=5",
-   "source": "The Information",
-   "domain": "theinformation.com",
-   "published": "2026-12-19",
-   "outlets": [
-    "The Information"
-   ],
-   "themes": [],
-   "headlines": [
-    "Anthropic Hobbles Claude’s Research Skills, Frustrating Researchers"
-   ],
-   "entities": [
-    "Anthropic"
-   ],
-   "summary": "Anthropic削弱了Claude的研究技能，引发了研究人员的不满。",
-   "meaning": "体现了头部模型厂商在能力开放与安全限制之间的艰难平衡，可能影响科研人员的使用体验。",
-   "importance": 5
-  },
-  {
-   "id": "2hryxr",
-   "lastSeen": "2026-12-24",
-   "title": "How do you police AI in Formula 1? For the FIA, the answer involves a stopwatch - The Athletic",
-   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPX0tzLXhtZWdpNmFSNlFURXJxUGxVYmthQTdEdnlxajhXQkdBc21zby1Fb0ZHVXk1TVVRTDRic1NZSUVpVkdHWFd2NkZsZngxYzd4cmhvYURtQzdJLXl3YW5mczJpWVNhV3c2bFV6cVA2VHBsczA3WDQxenN3Y3B2Q0k1d0dNckFqZm5wcVliSFFfZURndlhuSUF5WkpKZw?oc=5",
-   "source": "The New York Times",
-   "domain": "nytimes.com",
-   "published": "2026-12-19",
-   "outlets": [
-    "The New York Times"
-   ],
-   "themes": [
-    "体育 AI"
-   ],
-   "headlines": [
-    "How do you police AI in Formula 1? For the FIA, the answer involves a stopwatch - The Athletic"
-   ],
-   "entities": [],
-   "summary": "The Athletic报道了FIA如何在一级方程式赛车中监管AI，其答案涉及秒表。这展示了AI技术在体育赛事监管中的应用尝试。",
-   "meaning": "这体现了体育AI在专业竞技规则和监管层面的具体落地，对于关注体育科技进展的读者来说是一个有趣的观察切入点。",
-   "importance": 4
   }
  ],
  "digests": [
+  {
+   "date": "2026-12-27",
+   "ids": [
+    "189u1eb",
+    "gtc7qf",
+    "1uccrwp",
+    "erify3",
+    "40pjbw",
+    "9ieg5x",
+    "n6vwo9",
+    "16wuokv",
+    "1byqhdn"
+   ],
+   "scanned": 122,
+   "events": 97
+  },
   {
    "date": "2026-12-26",
    "ids": [
@@ -12767,29 +12796,13 @@
    ],
    "scanned": 143,
    "events": 116
-  },
-  {
-   "date": "2026-12-20",
-   "ids": [
-    "4btn8c",
-    "ulelr0",
-    "q8do1d",
-    "1adcddk",
-    "qfbv66",
-    "tmjdt3",
-    "1xpxri7",
-    "13qa8jc",
-    "ghu1xq"
-   ],
-   "scanned": 146,
-   "events": 116
   }
  ],
  "weekly": [
-  "16axkly",
-  "d7oc5e",
-  "jallm9",
+  "31bfzx",
   "1ebkpd",
-  "1wfiu5k"
+  "8wak4g",
+  "16axkly",
+  "d7oc5e"
  ]
 }

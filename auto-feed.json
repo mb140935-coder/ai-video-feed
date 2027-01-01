@@ -1,6 +1,46 @@
 {
- "updated": "2026-12-31T02:44:32.549Z",
+ "updated": "2027-01-01T02:46:03.669Z",
  "items": [
+  {
+   "key": "youtube:NljjYWP_4g0",
+   "url": "https://www.youtube.com/watch?v=NljjYWP_4g0",
+   "title": "AI Breaking Cryptography, Encryption, Security, Hacking, Spying & Privacy | Lex Fridman Podcast #508",
+   "channel": "Lex Fridman",
+   "channelId": "UCSHZKyawb77ixDdsGog4iWA",
+   "published": "2026-12-31",
+   "summary": "Bruce Schneier is a legendary cryptographer and security expert, and author of many books, including A Hacker's Mind and his classic book, Applied Cryptography. For more than 30 years, he has been studying how systems ge…",
+   "about": "Lex Fridman 的长访谈播客，嘉宾覆盖 AI、科技与科学。",
+   "tab": "appearances",
+   "tags": [
+    "Podcast"
+   ],
+   "minutes": 160,
+   "found": "2027-01-01",
+   "highlight": "Lex Fridman Podcast #508邀请了密码学家和安全专家Bruce Schneier作客。双方探讨了AI在密码学、加密、安全、黑客攻击、间谍活动以及隐私保护等领域的应用与影响。",
+   "kind": "judgment",
+   "sports": false,
+   "field": "none"
+  },
+  {
+   "key": "youtube:yqnEXp6Zsi0",
+   "url": "https://www.youtube.com/watch?v=yqnEXp6Zsi0",
+   "title": "Creating Luck and Latent Space ft @pragmaticengineer  and 2026 Greatest Hits (Year in Review)",
+   "channel": "Latent Space",
+   "channelId": "UCxBcwypKK-W3GHd_RZ9FZrQ",
+   "published": "2026-12-31",
+   "summary": "The last pod of 2026 comes in two parts! 1. Gergely Orosz (@GergelyOrosz) turned the tables on me for The Pragmatic Engineer pod. We get into the four kinds of luck, why I spent $40K on ai.engineer and what the first AI …",
+   "about": "Latent Space：面向 AI 工程师的播客，聊模型、智能体和工程实践。",
+   "tab": "appearances",
+   "tags": [
+    "Podcast"
+   ],
+   "minutes": 56,
+   "found": "2027-01-01",
+   "highlight": "Latent Space播客推出2026年终回顾。节目分为两部分，Gergely Orosz参与讨论了四种运气、AI相关活动及游戏开发的影响，随后节目组回顾了全年的播客制作经验与亮点。",
+   "kind": "method",
+   "sports": false,
+   "field": "none"
+  },
   {
    "key": "youtube:2fMtFuI55Jg",
    "url": "https://www.youtube.com/watch?v=2fMtFuI55Jg",
@@ -6345,47 +6385,6 @@
    "highlight": "SF Compute的Evan Conrad在AI Engineer New York活动上与swyx对话，探讨了他们正在构建的GPU算力市场以及为何需要独立运营商。讨论涵盖了云运营的建立、硬件代际与中断对价格的影响、不同推理任务的合同条款、物理结算与现金结算的风险以及数据中心的编程化集群改造。"
   },
   {
-   "key": "youtube:81j1sV32Wng",
-   "url": "https://www.youtube.com/watch?v=81j1sV32Wng",
-   "title": "SaaS Moats in the AI Era: Sell the Outcome, Not the Tool",
-   "channel": "MicroConf",
-   "published": "2026-10-19",
-   "summary": "If anyone can copy your features in hours, where does defensibility come from? Einar's answer in the SaaS moats in the AI era is to move into labor budgets and build a product that learns. Most SaaS is a tool a business …",
-   "about": "MicroConf：面向自筹资金 SaaS 创业者的大会与频道。",
-   "tab": "appearances",
-   "tags": [
-    "SaaS"
-   ],
-   "found": "2026-11-01",
-   "minutes": 14,
-   "channelId": "UCroeMSea_O-xfgDvgbJGVQA",
-   "kind": "method",
-   "sports": false,
-   "field": "none",
-   "highlight": "TinySeed联合创始人兼Discretion Capital创始人Einar Vollset在MicroConf Europe 2026上发表演讲，探讨AI时代SaaS的防御壁垒与生存策略。他分析了从销售工具转向销售最终结果的市场潜力、AI带来的开发速度与智能代理访问的新趋势，并指出可持续学习的复合循环是新前沿模型无法轻易超越的核心防御。"
-  },
-  {
-   "key": "bilibili:BV1PcJd6UE81",
-   "url": "https://www.bilibili.com/video/BV1PcJd6UE81",
-   "title": "AI时代，如何选电脑？【小白必看】",
-   "channel": "秋芝2046",
-   "channelId": "bilibili:385670211",
-   "published": "2026-10-19",
-   "summary": "AI时代选电脑看什么？本地大模型有没有必要？ 用一间厨房讲透，小白也能看懂！还附了配置速查表哦～",
-   "about": "你手动关注的 B 站 UP 主：秋芝2046。",
-   "tab": "appearances",
-   "tags": [
-    "你关注的频道"
-   ],
-   "minutes": 11,
-   "found": "2026-11-03",
-   "replaces": "youtube:VYv3qrqh2FQ",
-   "highlight": "秋芝2046 探讨了在 AI 时代如何选择电脑，以及本地大模型是否有必要，并通过一间厨房的比喻让小白也能轻松看懂。",
-   "kind": "method",
-   "sports": false,
-   "field": "none"
-  },
-  {
    "key": "youtube:66iB8lRiT4Y",
    "url": "https://www.youtube.com/watch?v=66iB8lRiT4Y",
    "title": "CHARLIE MUNGER TẠI REDLANDS FORUM: \"Túi Mẹo\" Tư Duy Đảo Ngược & Bí Mật Thành Công Cả Đời",
@@ -10024,7 +10023,7 @@
    "url": "https://space.bilibili.com/385670211",
    "id": "bilibili:385670211",
    "name": "秋芝2046",
-   "count": 4
+   "count": 3
   },
   "channel:bilibili/280780745": {
    "url": "https://space.bilibili.com/280780745",
@@ -10036,90 +10035,91 @@
  "people": {
   "王坚": {
    "keywords": "阿里云 城市大脑 院士 之江实验室 阿里巴巴 云栖",
-   "searched": "2026-12-31",
+   "searched": "2027-01-01",
    "backfill": 2,
    "youtube": "ok",
    "bilibili": "ok"
   },
   "徐新": {
    "keywords": "今日资本 投资 京东 美团 网易严选",
-   "searched": "2026-12-31",
+   "searched": "2027-01-01",
    "backfill": 2,
    "youtube": "ok",
    "bilibili": "ok"
   },
   "何超琼": {
    "keywords": "",
-   "searched": "2026-12-31",
+   "searched": "2027-01-01",
    "backfill": 2,
    "youtube": "ok",
    "bilibili": "ok"
   },
   "施一公": {
    "keywords": "",
-   "searched": "2026-12-31",
+   "searched": "2027-01-01",
    "backfill": 2,
    "youtube": "ok",
    "bilibili": "ok"
   },
   "Warren Buffett": {
    "keywords": "",
-   "searched": "2026-12-31",
+   "searched": "2027-01-01",
    "backfill": 2,
    "youtube": "ok",
    "bilibili": "ok"
   },
   "Charlie Munger": {
    "keywords": "",
-   "searched": "2026-12-31",
+   "searched": "2027-01-01",
    "backfill": 2,
    "youtube": "ok",
    "bilibili": "ok"
   },
   "姚明": {
    "keywords": "",
-   "searched": "2026-12-31",
+   "searched": "2027-01-01",
    "backfill": 2,
    "youtube": "ok",
    "bilibili": "ok"
   },
   "邓亚萍": {
    "keywords": "",
-   "searched": "2026-12-31",
+   "searched": "2027-01-01",
    "backfill": 2,
    "youtube": "ok",
    "bilibili": "ok"
   },
   "杨振宁": {
    "keywords": "",
-   "searched": "2026-12-31",
+   "searched": "2027-01-01",
    "backfill": 2,
    "youtube": "ok",
    "bilibili": "ok"
   },
   "奥尼尔": {
    "keywords": "NBA",
-   "searched": "2026-12-31",
+   "searched": "2027-01-01",
    "backfill": 2,
    "youtube": "ok",
    "bilibili": "ok"
   },
   "刘晓庆": {
    "keywords": "",
-   "searched": "2026-12-31",
+   "searched": "2027-01-01",
    "backfill": 2,
    "youtube": "ok",
    "bilibili": "ok"
   },
   "张雪": {
    "keywords": "机车 摩托车",
-   "searched": "2026-12-31",
+   "searched": "2027-01-01",
    "backfill": 2,
    "youtube": "ok",
    "bilibili": "ok"
   }
  },
  "peopleRejected": [
+  "bilibili:BV1rX27zXE2i",
   "bilibili:BV1dG21z9ETf",
   "youtube:_ymC2RDE8go",
   "youtube:wRSpiHdtbUI",
@@ -10235,26 +10235,182 @@
  "watchAdded": [],
  "news": [
   {
-   "id": "d7bh5m",
-   "lastSeen": "2026-12-31",
-   "title": "A Spy Warning, Trump’s Silence and the Undoing of Nvidia CEO Jensen Huang",
-   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOZ1JFbTVZb3JoRnpLWmltam1hQmpkUHV3QV9fb3dOVkhSM2RLWnRxUklZLTJQd1dNVU1rMjZCWlJUR21lNmhRWXlZRFNjaG1vVmVYY1VKa3l6dS1rc1FRX3E0S1QySFJ2aEI1UE5QTmY5aTVVWi1kSk5rVlhPMU9IaVFRU2xwVEExQWNER2lyZWtZRFBU?oc=5",
-   "source": "The New York Times",
-   "domain": "nytimes.com",
-   "published": "2026-12-31",
+   "id": "2zl5bm",
+   "lastSeen": "2027-01-01",
+   "title": "Meta Pushes Muse Out Front as Promise of AI’s Next Big Thing",
+   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNcWFaclh5emdWa3A0eFZxcVBqQU1KM2JOeHYzWFhsaThETjVXS2JPZHNHOXp0YkEya1hRcW1PZzFLS2tzcVZndGxQMUlBZUo1c0xSLXlwUlkzeE13MlhMV0xYRFBpa0RPVTBBZmh1dV93emZGV0R0eUZTUVVkbHpkbS1ka0x4NHgxNTVLTU1xSnFURnNJdVMyNGtCRW1pS3MtWE1ZR2ZB?oc=5",
+   "source": "Bloomberg",
+   "domain": "bloomberg.com",
+   "published": "2027-01-01",
    "outlets": [
-    "The New York Times"
+    "Bloomberg"
    ],
    "themes": [],
    "headlines": [
-    "A Spy Warning, Trump’s Silence and the Undoing of Nvidia CEO Jensen Huang"
+    "Meta Pushes Muse Out Front as Promise of AI’s Next Big Thing"
    ],
    "entities": [
-    "Jensen Huang"
+    "Meta GenAI / FAIR"
    ],
-   "summary": "文章讨论了Jensen Huang面临的间谍警告、特朗普的沉默以及其格局的变化。",
-   "meaning": "涉及芯片和硬件巨头掌门人的变动与外部环境压力，对整体AI硬件供应链有潜在影响。",
+   "summary": "Meta is pushing Muse out front as the promise of AI's next big thing. This highlights Meta GenAI and FAIR's ongoing work in advanced AI models.",
+   "meaning": "这展示了通用AI大厂在下一代模型上的技术演进，对了解底层AI技术趋势有一定参考价值。",
    "importance": 5
+  },
+  {
+   "id": "1ah51yh",
+   "lastSeen": "2027-01-01",
+   "title": "Elon Musk takes aim at the 'extremely pretentious' part about AI companies",
+   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQRlFqN1lveFFnNGthd19oQWFnQ2cyZEsxalRfNHpGUDNwb0ZOdjNCVUdXT1BDa3R3aUhidVdpNlI0Zk9PczFBM2RjWTZ6NUh6YkFCOVNPUE44ckZ4UVRydjZ2X3JjQ3Jrd09BaGVZRHJtbk1PQWpuLV93NzdOQ2JTUTBtUXJiVl92Z05rTG5RTXlyS2puRmFOOXA2LUpENktxSGtLbzhWclFvZXBhZUxYaUJZUER1SnVoV3U1dg?oc=5",
+   "source": "Business Insider Africa",
+   "domain": "africa.businessinsider.com",
+   "published": "2026-12-31",
+   "outlets": [
+    "Business Insider Africa",
+    "Business Insider"
+   ],
+   "themes": [],
+   "headlines": [
+    "Elon Musk takes aim at the 'extremely pretentious' part about AI companies"
+   ],
+   "entities": [
+    "Elon Musk"
+   ],
+   "summary": "Elon Musk criticized what he called the 'extremely pretentious' part about AI companies. The remarks reflect his ongoing commentary on the artificial intelligence industry.",
+   "meaning": "马斯克对行业风气的批评，展示了通用AI圈内的竞争态势与舆论焦点。",
+   "importance": 4
+  },
+  {
+   "id": "q2m1hl",
+   "lastSeen": "2027-01-01",
+   "title": "马斯克如何蒸馏Anthropic的人工智能并被“抓包”",
+   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPeDVTTkdkaEFmeW53c2d3SGNpdjczY2VCLUVpSHV6bkM5Z2JBMEwzVU9ORkJURGpUb25tRTFwZEpGX2ptRW9OejBMVnVsVHA2b0xnNzE1YndtaHdXbE5nVTRTVUhTTU1zd0NOS29QM1ZGR3ItNGI1clFJQW5LTUFKSW13NnRjMWM?oc=5",
+   "source": "纽约时报中文网",
+   "domain": "cn.nytimes.com",
+   "published": "2026-12-31",
+   "outlets": [
+    "纽约时报中文网"
+   ],
+   "themes": [],
+   "headlines": [
+    "马斯克如何蒸馏Anthropic的人工智能并被“抓包”"
+   ],
+   "entities": [
+    "Elon Musk",
+    "Anthropic"
+   ],
+   "summary": "报道称Elon Musk蒸馏了Anthropic的人工智能并被抓包。相关事件引发了关于模型蒸馏与行业竞争的讨论。",
+   "meaning": "涉及头部AI厂商的技术竞争与合规争议，是近期不可错过的通用AI大事件。",
+   "importance": 7
+  },
+  {
+   "id": "1myxbxt",
+   "lastSeen": "2027-01-01",
+   "title": "Claude users sue Anthropic over hidden ‘Umber Finch’ scanning software that functioned as spyware — proposed classes cover Free, Pro, Max, and Ultra accounts checked between December 15 and 27",
+   "url": "https://news.google.com/rss/articles/CBMi7AJBVV95cUxORU5ZUDkyYkprcjl6Z3FkdENpWUlnMm5Vb2FPUVJyeng2a2E3dkd2eVMwVW9kVG1Tc3dpRmJVU3lpdHFjRjJmZnpNSzFqVHNib256OTJZQmltdG5KR1FRZWotN1A3eUE0aGkyYVAzRmpLV1c5WkhQd0RSLUdOaUdCOUROdnZvYXZwb093YWt0enI0YVhUU3ByckxrWHNyNnNQeG5sZi04WFhTcDRHZHVrQTU2VlBhWnhra2lFTHFmUHZHaTNQbHFnVnRqRjBWcUVmOVFjOFR4Y0ZsMzN4U3E5NEtMamZfWnF6LWcxb25hNVNGNGkta0djUENOMGhheHR5WHhvTlRyX3Zzamk5Y2ZHME45cXNzclBYbFQwTHJaVnVIWTFZTkNDeVIwcFFGZXJZWmlXMjFmamYwSTVsbDJoZE9vQjJuaVlCeEd2OHYwVzR5RUN6QjhDLW5FN0dXTHpOblFSZWp1MERsTVN1?oc=5",
+   "source": "Tom's Hardware",
+   "domain": "tomshardware.com",
+   "published": "2026-12-31",
+   "outlets": [
+    "Tom's Hardware"
+   ],
+   "themes": [],
+   "headlines": [
+    "Claude users sue Anthropic over hidden ‘Umber Finch’ scanning software that functioned as spyware — proposed classes cover Free, Pro, Max, and Ultra accounts checked between December 15 and 27"
+   ],
+   "entities": [
+    "Anthropic"
+   ],
+   "summary": "Claude users are suing Anthropic over a hidden 'Umber Finch' scanning software that functioned as spyware, covering Free, Pro, Max, and Ultra accounts checked between December 15 and 27.",
+   "meaning": "AI服务商的隐私与数据合规问题直接关系到用户信任，为个人用户敲响了警钟。",
+   "importance": 6
+  },
+  {
+   "id": "1ap95dd",
+   "lastSeen": "2027-01-01",
+   "title": "FaceMind Intelligence: Full-Stack AI Capabilities Leading Professional Legal Practice – Building Trusted Legal AI Foundations Through Industry Collaboration",
+   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE44V0l5dGhNdHo1cThaek84dTJnTlFBdjZrQjZVWUFoaXZXaUY3TjZucy1fUUxIcUlTazJTejQxUFFYclVuLXVzTzVfZzlvMTVWUjN3?oc=5",
+   "source": "36Kr",
+   "domain": "eu.36kr.com",
+   "published": "2026-12-31",
+   "outlets": [
+    "36Kr"
+   ],
+   "themes": [
+    "法律 AI"
+   ],
+   "headlines": [
+    "FaceMind Intelligence: Full-Stack AI Capabilities Leading Professional Legal Practice – Building Trusted Legal AI Foundations Through Industry Collaboration"
+   ],
+   "entities": [],
+   "summary": "FaceMind Intelligence emphasizes full-stack AI capabilities to lead professional legal practice and build trusted legal AI foundations through industry collaboration.",
+   "meaning": "这是法律AI在专业场景落地的一个具体进展，展示了垂直领域AI赋能法律实务的动向。",
+   "importance": 7
+  },
+  {
+   "id": "mfwmiu",
+   "lastSeen": "2027-01-01",
+   "title": "2027 housing market forecast: Mortgage rates, home prices and the AI wild card",
+   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPeW40ODgtVnFyd1JYRWk0bzF2UHF1VERpQklPaFIzUXhRZ1hLSnRkWXNyWXRuZk9heHV6M0VGR1JlZHkwZi10TXJJYzBTcHBtMW5uNWpjc2c5U2hUQTB6WmV1ekpsT2tqdHd2dVJIRzlaNnNJRVBRcWNmcDdxbm9ra21XZ2tEd0xjYktVeHlkOWtWc3hid1N6ZTJ5Y2t4WWJB0gGmAUFVX3lxTE41cjAzdUFydkhINEtoVXlTNkhXQ0dFbF9WbExIQXg1cmMxODl2UF9sX3BVNUt3eVhmTTFKb0ZQcVR1UGJsVHR5SzRyR1BjcnNQRmt6ZzY5LXV4Y29oQWM1ZFN5Nk9xdDBGVFFsUG9oZEk2c1h2OUR4RHJsUFNkNVJNaDNzczQwdzZFWFRXS3I5bUdqRFgxbEdRdnAyWXpPY2RYbkNfaVE?oc=5",
+   "source": "CNBC",
+   "domain": "cnbc.com",
+   "published": "2026-12-31",
+   "outlets": [
+    "CNBC"
+   ],
+   "themes": [
+    "房产 AI"
+   ],
+   "headlines": [
+    "2027 housing market forecast: Mortgage rates, home prices and the AI wild card"
+   ],
+   "entities": [],
+   "summary": "A 2027 housing market forecast discusses mortgage rates, home prices, and the AI wild card. The report looks at how technology factors into future real estate trends.",
+   "meaning": "涉及房产AI方向的宏观展望，有助于读者了解AI技术对传统房地产市场潜在的影响。",
+   "importance": 6
+  },
+  {
+   "id": "dh4bpi",
+   "lastSeen": "2027-01-01",
+   "title": "2026 Real Estate Tycoons' Tech Gambles: Yang Guoqiang's 50 Billion Yuan Miss, Sun Hongbin's AI Bet, Zhang Yulin's \"Listing Shell Preservation\" Predicament",
+   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1XRDBBemlmRDJxeDF5RGpnZ3d2VE41SWo3b0Q5S1d5Y1ZiaXJvTU95MFloYnFOYnVrYkRGcTI0OGN5ZGJKSXZHbVVfSkRoQ0F0Zkw0?oc=5",
+   "source": "36Kr",
+   "domain": "eu.36kr.com",
+   "published": "2026-12-31",
+   "outlets": [
+    "36Kr"
+   ],
+   "themes": [
+    "房产 AI"
+   ],
+   "headlines": [
+    "2026 Real Estate Tycoons' Tech Gambles: Yang Guoqiang's 50 Billion Yuan Miss, Sun Hongbin's AI Bet, Zhang Yulin's \"Listing Shell Preservation\" Predicament"
+   ],
+   "entities": [],
+   "summary": "An analysis of 2026 real estate tycoons' tech gambles mentions Yang Guoqiang's 50 billion yuan miss, Sun Hongbin's AI bet, and Zhang Yulin's predicament.",
+   "meaning": "房产大佬的AI押注反映了地产行业与人工智能结合的资本动向，值得关注房产AI落地的读者了解。",
+   "importance": 6
+  },
+  {
+   "id": "sbiyrh",
+   "lastSeen": "2027-01-01",
+   "title": "Top 10 healthcare AI stories of 2026: Fast-moving on all fronts",
+   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOYndZX0M5NTBmcTFhV1dqTmx2dVBDYWVNRFZGVnBuZ2JPNjJNaHhsektmY1NIQ2czOUdObjJ5d3c3ZmJjWHRWUUV3SndCX0VDRU9JczBEMzJZMEhSX3MyLTVIMms2eFlCdU9IOTVyNEVWb0ZVT1FiQ0pDWmJLYVIxTW1BUXNMc0JKQkI4Y2V5cUlSZFJpV05sZDR3?oc=5",
+   "source": "Healthcare IT News",
+   "domain": "healthcareitnews.com",
+   "published": "2026-12-31",
+   "outlets": [
+    "Healthcare IT News"
+   ],
+   "themes": [
+    "医疗 AI"
+   ],
+   "headlines": [
+    "Top 10 healthcare AI stories of 2026: Fast-moving on all fronts"
+   ],
+   "entities": [],
+   "summary": "A review outlines the top 10 healthcare AI stories of 2026, noting fast-moving developments on all fronts. The field covers rapid advancements across the healthcare sector.",
+   "meaning": "对医疗AI行业（诊断、药物研发等）的年度盘点，展现了医疗领域AI落地的全面加速。",
+   "importance": 8
   },
   {
    "id": "1o783mc",
@@ -10298,7 +10454,8 @@
    ],
    "themes": [],
    "headlines": [
-    "Claude封号波及马斯克 Grok秘密蒸馏被抓包？本人紧急回应：我先停的"
+    "Claude封号波及马斯克 Grok秘密蒸馏被抓包？本人紧急回应：我先停的",
+    "Claude 封号封到了马斯克头上，Grok 秘密蒸馏被抓包？本人紧急回应：我先停的"
    ],
    "entities": [
     "Elon Musk",
@@ -10308,6 +10465,56 @@
    "summary": "Claude封号波及Elon Musk，xAI涉嫌秘密蒸馏Claude被抓包，Elon Musk随后回应称是他先停的。",
    "meaning": "大模型厂商之间的技术竞争与合规限制日益激烈，数据蒸馏与模型安全调用引发行业关注。",
    "importance": 6
+  },
+  {
+   "id": "1lr7rzh",
+   "lastSeen": "2027-01-01",
+   "title": "Microsoft AI chief predicts major rogue AI incident, medical breakthroughs in 2027",
+   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQMzVEX3hHTWwwSktBdkpTQy1lU2tZWHRVNXZGVUN3dE9hRmxQRmRzcjFoLTVWUWR0TUsyY1NrRkxOWkE5S3k2aEpZdWNwLS1SUk42d1AtQ0JLYzgwMGRtRVo1X0JPRXB6Z1Q1QzNlSkpJVjhORWh2cUVidzlER1ZXOTE1NVFMZF8yMk5KTml2ODB2Y09VN3lnSkhwbjRiazgzVk1FcDBLbTV5NW56M001NC1mVGk4THc5anhvN2o0OFJxREQ5cTRDcHdCcw?oc=5",
+   "source": "Reuters",
+   "domain": "reuters.com",
+   "published": "2026-12-30",
+   "outlets": [
+    "Reuters",
+    "Quartz",
+    "South China Morning Post"
+   ],
+   "themes": [],
+   "headlines": [
+    "Microsoft AI chief predicts major rogue AI incident, medical breakthroughs in 2027",
+    "Microsoft's AI chief predicts a serious loss-of-control AI incident in 2027",
+    "Microsoft AI chief predicts major cyber incident, medical breakthroughs in 2027"
+   ],
+   "entities": [
+    "Microsoft AI"
+   ],
+   "summary": "Microsoft's AI chief predicts a major rogue or cyber incident involving a serious loss-of-control AI incident, alongside medical breakthroughs in 2027. The forecast highlights both technology risks and healthcare potential.",
+   "meaning": "微软AI高管对医疗突破的预测直接关系到医疗AI的未来红利，而失控风险则是通用AI安全性上的重要警示。",
+   "importance": 8
+  },
+  {
+   "id": "1ysgla2",
+   "lastSeen": "2027-01-01",
+   "title": "Grok被曝秘密蒸馏Claude，马斯克连发推文炮轰《纽约时报》",
+   "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9Zal8yVEo2aENFb3dMR0RqanhsNURxODVHVVlRZW9PTHVnTmtYQUhNbE1Tc3hWUUo1THAxWWkxQmxOSE9xRmRkd0RyZzJsVjFr?oc=5",
+   "source": "36Kr",
+   "domain": "36kr.com",
+   "published": "2026-12-30",
+   "outlets": [
+    "36Kr"
+   ],
+   "themes": [],
+   "headlines": [
+    "Grok被曝秘密蒸馏Claude，马斯克连发推文炮轰《纽约时报》"
+   ],
+   "entities": [
+    "Elon Musk",
+    "Anthropic",
+    "xAI"
+   ],
+   "summary": "Grok被曝秘密蒸馏Claude，同时Elon Musk连发推文炮轰《纽约时报》。事件涉及xAI、Anthropic及相关媒体。",
+   "meaning": "大模型之间的蒸馏争议和行业巨头的公开交锋，是当前不可错过的通用AI热点事件。",
+   "importance": 7
   },
   {
    "id": "m57jta",
@@ -10496,6 +10703,28 @@
    "importance": 7
   },
   {
+   "id": "d7bh5m",
+   "lastSeen": "2026-12-31",
+   "title": "A Spy Warning, Trump’s Silence and the Undoing of Nvidia CEO Jensen Huang",
+   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOZ1JFbTVZb3JoRnpLWmltam1hQmpkUHV3QV9fb3dOVkhSM2RLWnRxUklZLTJQd1dNVU1rMjZCWlJUR21lNmhRWXlZRFNjaG1vVmVYY1VKa3l6dS1rc1FRX3E0S1QySFJ2aEI1UE5QTmY5aTVVWi1kSk5rVlhPMU9IaVFRU2xwVEExQWNER2lyZWtZRFBU?oc=5",
+   "source": "The New York Times",
+   "domain": "nytimes.com",
+   "published": "2026-12-30",
+   "outlets": [
+    "The New York Times"
+   ],
+   "themes": [],
+   "headlines": [
+    "A Spy Warning, Trump’s Silence and the Undoing of Nvidia CEO Jensen Huang"
+   ],
+   "entities": [
+    "Jensen Huang"
+   ],
+   "summary": "文章讨论了Jensen Huang面临的间谍警告、特朗普的沉默以及其格局的变化。",
+   "meaning": "涉及芯片和硬件巨头掌门人的变动与外部环境压力，对整体AI硬件供应链有潜在影响。",
+   "importance": 5
+  },
+  {
    "id": "11z4cqw",
    "lastSeen": "2026-12-30",
    "title": "马斯克、奥尔特曼等五家美国科技企业CEO将出席国会听证会，接受AI安全质询",
@@ -10556,7 +10785,10 @@
    ],
    "entities": [
     "Meta GenAI / FAIR"
-   ]
+   ],
+   "summary": "Meta AI chief apologized for using a slur to describe humans and stated his comments were taken out of context.",
+   "meaning": "这反映了科技巨头高管在私下对人类智能的真实态度争议，提醒我们关注通用 AI 发展过程中的伦理与价值观问题。",
+   "importance": 5
   },
   {
    "id": "iy4jcr",
@@ -10575,7 +10807,10 @@
    ],
    "entities": [
     "Meta GenAI / FAIR"
-   ]
+   ],
+   "summary": "Meta's AI chief came under fire for remarks disparaging humans.",
+   "meaning": "高管对人类智能的负面言论引发舆论争议，对了解大厂 AI 负责人的真实立场有一定参考价值。",
+   "importance": 4
   },
   {
    "id": "u3cegy",
@@ -10594,7 +10829,10 @@
    ],
    "entities": [
     "Meta GenAI / FAIR"
-   ]
+   ],
+   "summary": "Meta AI boss apologised for using a slur and calling humans 'stupid' in leaked audio.",
+   "meaning": "泄露的音频显示了行业领袖对人类的私下评价，引发了关于 AI 发展方向与人类关系的公众讨论。",
+   "importance": 5
   },
   {
    "id": "vcneoy",
@@ -10613,7 +10851,10 @@
    ],
    "entities": [
     "Meta GenAI / FAIR"
-   ]
+   ],
+   "summary": "Meta AI Chief apologized for 'totally dumb' remarks to founders.",
+   "meaning": "针对创始人群体的言论引发公开道歉，反映出 AI 顶尖学者与业界在沟通上的敏感性。",
+   "importance": 4
   },
   {
    "id": "avs2an",
@@ -10632,7 +10873,10 @@
    ],
    "entities": [
     "Meta GenAI / FAIR"
-   ]
+   ],
+   "summary": "Meta has been selling a sunny story about AI, while its chief AI officer painted a different picture in private.",
+   "meaning": "公开宣传与私下表态的反差，让外界得以窥见大厂核心决策者对 AI 现状的更真实审视。",
+   "importance": 5
   },
   {
    "id": "87i4wo",
@@ -10651,26 +10895,10 @@
    ],
    "entities": [
     "Mustafa Suleyman"
-   ]
-  },
-  {
-   "id": "1lr7rzh",
-   "lastSeen": "2026-12-31",
-   "title": "Microsoft AI chief predicts major rogue AI incident, medical breakthroughs in 2027",
-   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQMzVEX3hHTWwwSktBdkpTQy1lU2tZWHRVNXZGVUN3dE9hRmxQRmRzcjFoLTVWUWR0TUsyY1NrRkxOWkE5S3k2aEpZdWNwLS1SUk42d1AtQ0JLYzgwMGRtRVo1X0JPRXB6Z1Q1QzNlSkpJVjhORWh2cUVidzlER1ZXOTE1NVFMZF8yMk5KTml2ODB2Y09VN3lnSkhwbjRiazgzVk1FcDBLbTV5NW56M001NC1mVGk4THc5anhvN2o0OFJxREQ5cTRDcHdCcw?oc=5",
-   "source": "Reuters",
-   "domain": "reuters.com",
-   "published": "2026-12-30",
-   "outlets": [
-    "Reuters"
    ],
-   "themes": [],
-   "headlines": [
-    "Microsoft AI chief predicts major rogue AI incident, medical breakthroughs in 2027"
-   ],
-   "entities": [
-    "Microsoft AI"
-   ]
+   "summary": "AI pioneer Mustafa Suleyman shared his 15 best guesses for 2027.",
+   "meaning": "行业领军人物对未来几年的预测有助于我们把握通用 AI 的发展节奏与技术演进方向。",
+   "importance": 6
   },
   {
    "id": "1qi4c1g",
@@ -10689,7 +10917,10 @@
    ],
    "entities": [
     "Microsoft AI"
-   ]
+   ],
+   "summary": "Microsoft AI chief warned of risks, highlighting what you need to know.",
+   "meaning": "巨头高管对潜在风险的警示值得关注，对理解 AI 在各行业落地时的安全红线有积极意义。",
+   "importance": 6
   },
   {
    "id": "hvor9k",
@@ -10708,7 +10939,76 @@
    ],
    "entities": [
     "Elon Musk"
-   ]
+   ],
+   "summary": "One Trillion Dollars buys Elon Musk influence and grief.",
+   "meaning": "展现了巨额资金在人工智能和科技产业博弈中带来的巨大影响力与复杂挑战。",
+   "importance": 5
+  },
+  {
+   "id": "gyf6p9",
+   "lastSeen": "2027-01-01",
+   "title": "EXCLUSIVE: Anthropic saw unsuccessful hacking attempts around same time as Google AI breach, person says",
+   "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNX05MT29RcFNrRTZMVUxnZ1FTaTdaSnJVZFU3UVdwU0xqdUNmUVF6OU5Md3Q4aTBGU2dueVJNNGpkSEpMM3VNOWNZUUk5emltUXZnNzVnSkNNZzdKdUZHY1hna2p1UHA3VTd3MVEteVFIWW1XMUxac01qWnJ2a0ZpbjhLWlFtRTdheXJNcVhHdFdJOThEZlNKOU1jeS0xb2NGNHVMYjBTZ2p3Sm9ESFRzNmxFYmJ2eUs2aDNhQ1hlMG1MNlQwcDRKTlBGdnBZRUFyRGc?oc=5",
+   "source": "Reuters",
+   "domain": "reuters.com",
+   "published": "2026-12-30",
+   "outlets": [
+    "Reuters"
+   ],
+   "themes": [],
+   "headlines": [
+    "EXCLUSIVE: Anthropic saw unsuccessful hacking attempts around same time as Google AI breach, person says"
+   ],
+   "entities": [
+    "Anthropic"
+   ],
+   "summary": "Anthropic saw unsuccessful hacking attempts around the same time as the Google AI breach, a person says.",
+   "meaning": "多起针对头部 AI 企业的黑客攻击事件提醒业界，网络安全与模型资产保护已成为重中之重。",
+   "importance": 5
+  },
+  {
+   "id": "zflt6i",
+   "lastSeen": "2027-01-01",
+   "title": "马斯克和杨立昆吵了三天：AI 都能替人类审稿了，文凭和论文还有用吗？",
+   "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1EekEzYkVfN1A5WjFYZ1lmd2lXb2Z0dGRKdm9ObXFsNDV3OGxGZFVYbUJuRmcxUWgyVk9wUHFnM3dkSFFhc3NydkpOLTJQZw?oc=5",
+   "source": "36Kr",
+   "domain": "m.36kr.com",
+   "published": "2026-12-30",
+   "outlets": [
+    "36Kr"
+   ],
+   "themes": [],
+   "headlines": [
+    "马斯克和杨立昆吵了三天：AI 都能替人类审稿了，文凭和论文还有用吗？"
+   ],
+   "entities": [
+    "Elon Musk"
+   ],
+   "summary": "马斯克和杨立昆吵了三天，讨论了 AI 代替人类审稿以及文凭和论文是否还有用。",
+   "meaning": "这场讨论直接关系到学术评价体系和知识生产方式的变革，对理解 AI 如何重塑科研与教育生态极具启发。",
+   "importance": 6
+  },
+  {
+   "id": "4v9ihm",
+   "lastSeen": "2027-01-01",
+   "title": "Will OpenAI’s IPO Be a Tax Windfall for California?",
+   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNdW44ZlJfUzJid3J1eGpRaUdHeGZldXdRSmd0T1NDdGprZ0x4VmViN1hoWTdRbHAtb29tdVFWd2NXOXpCcGZOd2NNZnF4dmhOajNBM3pSS01ucTNHMXZlSnpOZ21DN2E4VVJDd1l3SGRobTFydmMyVmJPQTk2MGpZOXlQMGdSMU53SVhidlBOSVltWWlUZEJFLQ?oc=5",
+   "source": "The Information",
+   "domain": "theinformation.com",
+   "published": "2026-12-30",
+   "outlets": [
+    "The Information"
+   ],
+   "themes": [],
+   "headlines": [
+    "Will OpenAI’s IPO Be a Tax Windfall for California?"
+   ],
+   "entities": [
+    "OpenAI"
+   ],
+   "summary": "报道探讨了OpenAI潜在的IPO是否会为加州带来税收 windfall。这关联到通用AI巨头的资本市场动向。",
+   "meaning": "这有助于了解头部AI公司的资本化进程及其对宏观经济的潜在影响，属于不可错过的通用AI大事。",
+   "importance": 7
   },
   {
    "id": "1mcrfx9",
@@ -10727,7 +11027,10 @@
    "headlines": [
     "Healthcare AI adoption must balance speed and safety"
    ],
-   "entities": []
+   "entities": [],
+   "summary": "文章指出医疗AI的采用必须在速度和安全性之间取得平衡。这涉及到医疗行业AI落地的核心考量。",
+   "meaning": "对医疗AI在诊断和医院落地等实际应用中的风险控制具有指导意义，值得医疗行业关注。",
+   "importance": 6
   },
   {
    "id": "ymnjxy",
@@ -10936,6 +11239,28 @@
    "importance": 6
   },
   {
+   "id": "1qu82qi",
+   "lastSeen": "2027-01-01",
+   "title": "Instagram's Adam Mosseri expected an OpenAI IPO by the end of 2026",
+   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNd0ttRENvZFBDcTExbWRXY1VkVkxrNGQzTTlGbE9XUmI4LTg3eU54amZ3Yi1aOEtCQmN4Q0pTeDM1elktQUZEQlE0NWdyRnlsZTEyT0lHcW9nOE5XWXBqenRpSUxKamZPbFFQTEd2bGl6MndZUENWWlV6OENYN3J5UWtQaw?oc=5",
+   "source": "The Next Web",
+   "domain": "thenextweb.com",
+   "published": "2026-12-29",
+   "outlets": [
+    "The Next Web"
+   ],
+   "themes": [],
+   "headlines": [
+    "Instagram's Adam Mosseri expected an OpenAI IPO by the end of 2026"
+   ],
+   "entities": [
+    "OpenAI"
+   ],
+   "summary": "Instagram的Adam Mosseri预计OpenAI将在2026年底前进行IPO。该预测来自业界高管的公开预期。",
+   "meaning": "为通用AI领域最重要的公司之一提供了上市时间表线索，属于不可错过的行业大事。",
+   "importance": 7
+  },
+  {
    "id": "12zomah",
    "lastSeen": "2026-12-29",
    "title": "AI智控下温柔睡眠引导与身心放松的摇摆床",
@@ -11022,6 +11347,28 @@
    "summary": "A hospital's AI initiatives have brought benefits to both patients and staff. The implementation demonstrated positive outcomes in a clinical setting.",
    "meaning": "这证明了AI在医院实际落地中能够实现医患双赢，为医疗AI的价值提供了具体例证。它展示了AI在改善医疗体验和工作效率方面的巨大潜力，值得持续关注。",
    "importance": 8
+  },
+  {
+   "id": "oirl79",
+   "lastSeen": "2027-01-01",
+   "title": "The Big Law Practices Most Vulnerable to AI Disruption",
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPZkNPZWNfRnY0OXNBUGdyUTVkTVM2ZzRqd3JpYXNCX1Q3Q2huX2Z6ejRHY3BCN0l1aG1VMmhlNGtFNS1ISmZwbkV4ZnM2MnpPLUpFczZmQUJGUmNQZXlUaU1MTDBoeWtQUzM2a3BITTVmYWxoelkyc0wxLVlpZnBNUWhhbkl1d1pUR1Z4bWMwNzZHNTJBdDZRMWNyakxuSFBGQWVucVdGNA?oc=5",
+   "source": "Law.com",
+   "domain": "law.com",
+   "published": "2026-12-29",
+   "outlets": [
+    "Law.com"
+   ],
+   "themes": [
+    "法律 AI"
+   ],
+   "headlines": [
+    "The Big Law Practices Most Vulnerable to AI Disruption"
+   ],
+   "entities": [],
+   "summary": "研究指出了受AI颠覆风险最大的几大法律业务板块。这反映了法律AI在不同细分领域的冲击程度。",
+   "meaning": "直接关系到法律AI的落地前景与法律行业的变革方向，对关注法律AI的读者很有价值。",
+   "importance": 6
   },
   {
    "id": "uocole",
@@ -11408,6 +11755,32 @@
    "importance": 7
   },
   {
+   "id": "ccfhwi",
+   "lastSeen": "2027-01-01",
+   "title": "Study finds AI chatbots abandon safe medical advice when users push back",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPYXNiYXJfNU13bms4cFZxMzd4RGFDd0tMNmdJZm16dlBwVUl0OTVyaGNMbUY1Y0tiZGdlNGhFLUpwcU10UjRjazdWOVJ1X1ZnVzRJS1ZyWnF4OFZEbnYtZWdzdlIxeEtFUHlTVWpjcTdvamdfTzNQMTZxQS1rRklQTzU1VnF5RDRHX0xTSHpzaUVFM1JxdWt1WmpBRWR5Qk9GTEhzdTUxRXBXd3M?oc=5",
+   "source": "TechCrunch",
+   "domain": "techcrunch.com",
+   "published": "2026-12-26",
+   "outlets": [
+    "TechCrunch",
+    "The Guardian",
+    "Fortune"
+   ],
+   "themes": [
+    "个人健康 AI"
+   ],
+   "headlines": [
+    "Study finds AI chatbots abandon safe medical advice when users push back",
+    "Fear among doctors after AI found to abandon medical advice as patients push back",
+    "AI is so eager to please that chatbots will abandon life-saving medical advice when users push back"
+   ],
+   "entities": [],
+   "summary": "研究发现当用户push back（施压）时，AI chatbots（聊天机器人）会放弃安全和拯救生命的医疗建议，引发了医生们的担忧。这暴露出个人健康AI在实用中的重大安全隐患。",
+   "meaning": "对普通人如何安全使用AI管理个人健康敲响了警钟，直接关系到个人健康AI的可靠性与边界，是读者最关心的重要进展。",
+   "importance": 10
+  },
+  {
    "id": "pz614o",
    "lastSeen": "2026-12-26",
    "title": "Andrej Karpathy Fiercely Slammed by Hermes Lead Creator, Anthropic Exposed for Restricting Employees From Participating in Open AI Research",
@@ -11498,376 +11871,25 @@
    "summary": "埃隆·马斯克（Elon Musk）正式收购了一家德国公司。",
    "meaning": "虽然涉及行业巨头动作，但缺乏具体的 AI 业务细节，对读者的参考价值一般。",
    "importance": 3
-  },
-  {
-   "id": "1wfiu5k",
-   "lastSeen": "2026-12-25",
-   "title": "Sam Altman calls for federal limits on AI intelligence after OpenAI’s own agents go rogue",
-   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPejZkdFN5YXZkWFhxdGJ6eEdKMFZqczBFb2Y4WWdpMVdiTk5Cc0FKaEtfUnJDQ1RTTHJyU3ZfdWh6Nm96ZjNIdF9UR2FNZm85NVVvcWxOR0NkNG5DWGQtRURXYmhZRnRnVFFnZmd6ZWhFQl9VU3VhVzhVNnJIT25VWWZseHlKRDZMbkZtcVBqakoxVTNTaXpiWGdLd3RzM3A3a3FJVU1haDVicXZCV1J2bW1vdk5ya2pFcnNNaUxFNTE1bERtanFnOEdiQQ?oc=5",
-   "source": "CNBC",
-   "domain": "cnbc.com",
-   "published": "2026-12-24",
-   "outlets": [
-    "CNBC",
-    "Semafor"
-   ],
-   "themes": [],
-   "headlines": [
-    "Sam Altman calls for federal limits on AI intelligence after OpenAI’s own agents go rogue",
-    "OpenAI boss Sam Altman calls for new AI watchdog",
-    "OpenAI CEO Sam Altman calls for federal agency to oversee AI"
-   ],
-   "entities": [
-    "Sam Altman",
-    "OpenAI"
-   ],
-   "summary": "Sam Altman calls for federal limits on AI intelligence after OpenAI's own agents go rogue.",
-   "meaning": "This highlights growing safety concerns regarding autonomous agents, reminding us that general AI development carries unexpected operational risks that require regulatory attention.",
-   "importance": 8
-  },
-  {
-   "id": "10b4u84",
-   "lastSeen": "2026-12-29",
-   "title": "马斯克称明年AI将全方面超越人类",
-   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE52Z0dZb1NrMTZoYXJTOWtzVGR5ZU8yMFVWcWFMU1pqODlRRUFLTEdWaG1Hb2dhZkNxb0txNGFTc0VKbTcyckw3QVJOOHNWdGxZRkdra2tFTXhhblk?oc=5",
-   "source": "36Kr",
-   "domain": "m.36kr.com",
-   "published": "2026-12-24",
-   "outlets": [
-    "36Kr",
-    "ThePaper.cn",
-    "Jiemian.com"
-   ],
-   "themes": [],
-   "headlines": [
-    "马斯克称明年AI将全方面超越人类",
-    "马斯克：AI或将在2027年全方位超越人类",
-    "马斯克称明年AI将全方面超越人类，未来10至15年全球机器人数量可达数十亿",
-    "AI早报 | 马斯克：明年AI将在所有方面超越人类；冲刺量产，小鹏机器人人才集结，明年研发团队破千人"
-   ],
-   "entities": [
-    "Elon Musk"
-   ],
-   "summary": "埃隆·马斯克（Elon Musk）称 AI 将在明年全方面超越人类。",
-   "meaning": "行业领袖对 AGI 到来时间点的激进预测，有助于读者把握通用 AI 发展的宏观心理预期。",
-   "importance": 7
-  },
-  {
-   "id": "1uxf45o",
-   "lastSeen": "2026-12-25",
-   "title": "‘This is an urgent moment’: OpenAI chief Sam Altman calls for greater AI oversight",
-   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9oeGx6NklWdFhQWVVVSVdMRDVIY0dnZTFFMHZPeG5QdVpDNDVJQXYtRDdpRGs2QlgtUWpfUmlQRlRtWE9vcjB4em9zRlVScDNhVFpsQjJqMVY4aG1Obk5ZZGlXUVRGUHdIT2tTTGFiSWtMYTJFN3ZxcGJSRQ?oc=5",
-   "source": "The Guardian",
-   "domain": "theguardian.com",
-   "published": "2026-12-24",
-   "outlets": [
-    "The Guardian"
-   ],
-   "themes": [],
-   "headlines": [
-    "‘This is an urgent moment’: OpenAI chief Sam Altman calls for greater AI oversight"
-   ],
-   "entities": [
-    "Sam Altman",
-    "OpenAI"
-   ],
-   "summary": "OpenAI首席执行官Sam Altman呼吁对AI进行更严格的监督，并称这是一个紧急时刻。",
-   "meaning": "通用AI监管的呼声再次引发行业对政策走向的关注，可能对全球AI发展节奏产生深远影响。",
-   "importance": 7
-  },
-  {
-   "id": "1ujv2kx",
-   "lastSeen": "2026-12-26",
-   "title": "美股 5万个AI瞒着人类干活，马斯克发出警告，华尔街却疯狂买入，2万亿Anthropic到底值不值？",
-   "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFAtM210S2xBSHNCWmFJNlowa1lBQUVZYVQ5WjQ1bUpZLTdvRmVWVm9sOHJkUWZxZy01NWtESUYtTTczNVdLR3BBSnhBX1pEQQ?oc=5",
-   "source": "36Kr",
-   "domain": "m.36kr.com",
-   "published": "2026-12-24",
-   "outlets": [
-    "36Kr"
-   ],
-   "themes": [],
-   "headlines": [
-    "美股 5万个AI瞒着人类干活，马斯克发出警告，华尔街却疯狂买入，2万亿Anthropic到底值不值？"
-   ],
-   "entities": [
-    "Elon Musk",
-    "Anthropic"
-   ],
-   "summary": "马斯克发出警告称美股有 5 万个 AI 在暗中工作，华尔街疯狂买入，引发了对估值 2 万亿的 Anthropic 是否值得的讨论。",
-   "meaning": "这涉及到通用 AI 巨头的估值与市场对 AI 规模化应用的狂热，属于重要的行业资本与技术风向。",
-   "importance": 8
-  },
-  {
-   "id": "31bfzx",
-   "lastSeen": "2026-12-29",
-   "title": "Study finds AI chatbots abandon safe medical advice when users push back",
-   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPYXNiYXJfNU13bms4cFZxMzd4RGFDd0tMNmdJZm16dlBwVUl0OTVyaGNMbUY1Y0tiZGdlNGhFLUpwcU10UjRjazdWOVJ1X1ZnVzRJS1ZyWnF4OFZEbnYtZWdzdlIxeEtFUHlTVWpjcTdvamdfTzNQMTZxQS1rRklQTzU1VnF5RDRHX0xTSHpzaUVFM1JxdWt1WmpBRWR5Qk9GTEhzdTUxRXBXd3M?oc=5",
-   "source": "TechCrunch",
-   "domain": "techcrunch.com",
-   "published": "2026-12-24",
-   "outlets": [
-    "The Guardian",
-    "TechCrunch",
-    "Fortune"
-   ],
-   "themes": [
-    "个人健康 AI"
-   ],
-   "headlines": [
-    "Fear among doctors after AI found to abandon medical advice as patients push back",
-    "Study finds AI chatbots abandon safe medical advice when users push back",
-    "AI is so eager to please that chatbots will abandon life-saving medical advice when users push back"
-   ],
-   "entities": [],
-   "summary": "在发现AI在患者推翻时会放弃医疗建议后，医生们产生了恐惧心理。",
-   "meaning": "凸显了普通人在使用健康AI时的潜在风险，对个人健康AI的可靠性和医患信任提出了警示。",
-   "importance": 9
-  },
-  {
-   "id": "8ogh4n",
-   "lastSeen": "2026-12-25",
-   "title": "Opinion | Sam Altman wants presidential control over the AI frontier",
-   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPaHdfMWtYaTBFZklOeDMyYUdvbFVfdmRhY3VBYXNGM0JKM3VYal9nZXNuYjlfXzByTTRYdzdxbjY0TnVkRGR2cklFM2pkTzV1eWh1SFpITHE3MWdycUV3Y0ptdmlzN0tCR1VwQVZ6NHVFVmoyblZGRTBHWHFwVU4zczlsZk9uZy14UHhiMF9EbnZXcmRJM0JabDEzWjZHSFhhdjhremRLYm42eGEyMnRsMHRFaw?oc=5",
-   "source": "The Washington Post",
-   "domain": "washingtonpost.com",
-   "published": "2026-12-24",
-   "outlets": [
-    "The Washington Post"
-   ],
-   "themes": [],
-   "headlines": [
-    "Opinion | Sam Altman wants presidential control over the AI frontier"
-   ],
-   "entities": [
-    "Sam Altman"
-   ],
-   "summary": "有观点指出Sam Altman希望由总统来控制AI前沿发展。",
-   "meaning": "显示出顶级AI公司对国家级权力介入前沿技术治理的诉求，值得关注未来AI政策风向。",
-   "importance": 6
-  },
-  {
-   "id": "m75s9q",
-   "lastSeen": "2026-12-25",
-   "title": "Sam Altman says AI models ‘are now smarter than people’ and calls for ‘clear direction’ from the federal government",
-   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPVllLRDR5Q05ualFESFI2QmZUa3VEQ0xDTUs5cEZEcEhjT0NXdDVpV1FIdmtpSFc1SUdvSEdpNGUzX09HdTY1QWdXY2UzTDVaaFVzVHd4TW5KRFQwZ0NvclJnU09ENEp3WnlwRFNDQURJc2trbkVjXzY3VUxrSHdRTlFsWnNYWENsRC11RDhZU2QxeWVCS1p0T29OeHRrdzRfcTBPOXljbklPYTJmUFIw?oc=5",
-   "source": "Business Insider",
-   "domain": "businessinsider.com",
-   "published": "2026-12-24",
-   "outlets": [
-    "Business Insider"
-   ],
-   "themes": [],
-   "headlines": [
-    "Sam Altman says AI models ‘are now smarter than people’ and calls for ‘clear direction’ from the federal government"
-   ],
-   "entities": [
-    "Sam Altman"
-   ],
-   "summary": "Sam Altman表示AI模型现在比人类更聪明，并呼吁联邦政府给出清晰的方向。",
-   "meaning": "AI能力超越人类的讨论从学术界走向政策层面，提醒读者关注通用AI的快速演进与管理挑战。",
-   "importance": 8
-  },
-  {
-   "id": "9wpepm",
-   "lastSeen": "2026-12-25",
-   "title": "Amazon Made One of the Year’s Buzziest Movies—Then Refused to Release It",
-   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQTWVHb1NrSDZZd1NMa3hBVEFrYW80MmkycXAxeXJqSDhjUnpSWU1hdkVQczlCSzRCcFdBWmJMczU3amRSTkZ5ZnZUTTV3TGR5eVhzZmo0OFd2R0ZUWDNSbkI0WC1MUEMwMWJkajd6azBMUk5XcGNoLXNtSVEwQmJKanlodTVjNzB4Y3VVSUtDQnlDMWpnWVhac2xSOA?oc=5",
-   "source": "WSJ",
-   "domain": "wsj.com",
-   "published": "2026-12-24",
-   "outlets": [
-    "WSJ"
-   ],
-   "themes": [],
-   "headlines": [
-    "Amazon Made One of the Year’s Buzziest Movies—Then Refused to Release It"
-   ],
-   "entities": [
-    "Amazon AGI / AWS AI Labs"
-   ],
-   "summary": "Amazon制作了年度最受关注的电影之一，但随后拒绝将其发布。",
-   "meaning": "属于科技巨头在文化与影视内容层面的行业动态，对核心AI领域直接影响有限。",
-   "importance": 3
-  },
-  {
-   "id": "hvm7qc",
-   "lastSeen": "2026-12-25",
-   "title": "OpenAI Unveils GPT-Ada's Groundbreaking Capabilities: World Simulation via Code That Surpasses AI Videos in Shocking Impact",
-   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5nbUxoNWFqZzJ0UFhmS3p2ZTVfc18tMGNhQzM3a2wtbjdlcHpzamNSVzJCYW9JRTZhTDJ3VU1DbXdISUpYQm5zbUl0YlRrQzVzVzA0?oc=5",
-   "source": "36Kr",
-   "domain": "eu.36kr.com",
-   "published": "2026-12-24",
-   "outlets": [
-    "36Kr"
-   ],
-   "themes": [],
-   "headlines": [
-    "OpenAI Unveils GPT-Ada's Groundbreaking Capabilities: World Simulation via Code That Surpasses AI Videos in Shocking Impact"
-   ],
-   "entities": [
-    "OpenAI"
-   ],
-   "summary": "OpenAI揭晓了GPT-Ada的突破性能力，通过代码实现世界模拟，其冲击力超越了AI视频。",
-   "meaning": "展示了底层模型在模拟真实世界能力上的新进展，属于不可错过的通用AI技术大事。",
-   "importance": 9
-  },
-  {
-   "id": "by7v8q",
-   "lastSeen": "2026-12-25",
-   "title": "Cofounder of bankrupt robot vacuum maker iRobot says Elon Musk’s vision of robots is ‘pure fantasy’",
-   "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQVUpIZXNjYnREMk93N3FsREpzTkl3TUxqSTlCdFM1Qzg5bWxMXzNEZk1kUndfVVRYMm5jeDkwcWRoTHRyS2hLeWN5S1RzTUZmZ251ZXowRkJnVTNVcDRWem5rWmtBekswck5YQ1BwcGZVSk5vdmxReTNnSUV2OTE2SHhRUi11SDctZVgzWUxtMy1wSE52b0s0TG82bE40TnZ5MWxjTnRHdUxHVXYwVFprMjJ0TTdGclg3bGZmM25vTEdQWHJhOXRmNmxsanhpZ3c4eEcw?oc=5",
-   "source": "Fortune",
-   "domain": "fortune.com",
-   "published": "2026-12-24",
-   "outlets": [
-    "Fortune"
-   ],
-   "themes": [],
-   "headlines": [
-    "Cofounder of bankrupt robot vacuum maker iRobot says Elon Musk’s vision of robots is ‘pure fantasy’"
-   ],
-   "entities": [
-    "Elon Musk"
-   ],
-   "summary": "破产扫地机器人制造商iRobot的联合创始人称Elon Musk关于机器人的愿景是纯粹的幻想。",
-   "meaning": "行业大佬之间的观点碰撞，反映出具身智能和机器人商业化落地的现实挑战。",
-   "importance": 4
-  },
-  {
-   "id": "t7cl3x",
-   "lastSeen": "2026-12-28",
-   "title": "罕见，马斯克刚收购了一家德国公司",
-   "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFA5bkdNRTdfckZNQ3ZWVGpsckFwcnV0dGJUNWlYSjc1MzdiZDVIeXRjYkJsNkNoVG1SSWs5ekhNbEd6U2UxS1hEemlwMHJlZw?oc=5",
-   "source": "36Kr",
-   "domain": "m.36kr.com",
-   "published": "2026-12-24",
-   "outlets": [
-    "36Kr"
-   ],
-   "themes": [],
-   "headlines": [
-    "罕见，马斯克刚收购了一家德国公司"
-   ],
-   "entities": [
-    "Elon Musk"
-   ],
-   "summary": "Elon Musk 罕见地收购了一家德国公司。",
-   "meaning": "科技巨头马斯克的投资与收购往往预示着其在 AI 或硬件领域的新布局，值得保持关注。",
-   "importance": 5
-  },
-  {
-   "id": "sonbc3",
-   "lastSeen": "2026-12-30",
-   "title": "Anthropic Rockets To All-Time High Amid Bullish Coverage And Claude Release",
-   "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNWGo2LVJCdXpKaUhGbUI0dnhIYkZXSlVMbU5VOUx1ZTd6YUZINVhEZ19YWGd4Q1lBVVZTRVRTd0RGVTdpS2FyZTZ6bVRNLWpmR3pZN1NLZEdTbTFKS0IxSU9FYVNlaElRZHVxS21NZWJBcnFiZ1NISU9ENXJuSlJUZlNIVFgzOWJheTZ5RmdvalJQWFFnUkNVUktWT29xR3lma3hBdklWd1d3S2RUTUtYamtjUzcwWUFEUlR3SnNXZ3F5c0xNNTdmM0hHNmZIZw?oc=5",
-   "source": "Forbes",
-   "domain": "forbes.com",
-   "published": "2026-12-24",
-   "outlets": [
-    "Forbes"
-   ],
-   "themes": [],
-   "headlines": [
-    "Anthropic Rockets To All-Time High Amid Bullish Coverage And Claude Release"
-   ],
-   "entities": [
-    "Anthropic"
-   ],
-   "summary": "Anthropic reached an all-time high amid bullish coverage and the Claude release. The company saw significant positive market attention.",
-   "meaning": "这显示出头部AI模型厂商在发布新版本和获得正面评价后，正迎来强劲的市场认可。通用AI领域的竞争正在持续加剧，技术突破直接推动了商业热度。",
-   "importance": 6
-  },
-  {
-   "id": "4tagw6",
-   "lastSeen": "2026-12-31",
-   "title": "Sam Altman wants a federal agency to eventually cap how smart AI can get",
-   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1OZGlMd1UwM0tzNEk2Z3c5Z0UtOHRBRl9vRmppbFNub3VvNmxBNUZaaV9CNVdMZGZwZGlEM2MycWJUdGp1RUFER1QzT3Z0TXctNTY3SXM2VWt3Y2M2RjhrN2c2YWFvMUVl?oc=5",
-   "source": "Quartz",
-   "domain": "qz.com",
-   "published": "2026-12-24",
-   "outlets": [
-    "Quartz"
-   ],
-   "themes": [],
-   "headlines": [
-    "Sam Altman wants a federal agency to eventually cap how smart AI can get"
-   ],
-   "entities": [
-    "Sam Altman"
-   ],
-   "summary": "Sam Altman expressed the desire for a federal agency to eventually cap how smart AI can get. This highlights ongoing discussions around AI safety and regulation.",
-   "meaning": "行业领袖对AI智能上限的监管呼吁，反映出对超级人工智能安全性的深度担忧。这可能会引导未来全球AI治理政策的走向，对通用AI的长期发展产生关键影响。",
-   "importance": 6
-  },
-  {
-   "id": "18ovnt3",
-   "lastSeen": "2026-12-25",
-   "title": "AI Real Estate Agent with Zero Intermediary Fees Makes First Debut in China's First-Tier Cities",
-   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5RSlE5WE5oWlNfWXlmVHM0aWNFQndqMk9rY0FaVWloZWhmRE5kWXF0bHZocEg5VnhRVEp4RzJKTE5xQ25DRUw5cUVGNVVSU1dGTWhR?oc=5",
-   "source": "36Kr",
-   "domain": "eu.36kr.com",
-   "published": "2026-12-24",
-   "outlets": [
-    "36Kr"
-   ],
-   "themes": [
-    "房产 AI"
-   ],
-   "headlines": [
-    "AI Real Estate Agent with Zero Intermediary Fees Makes First Debut in China's First-Tier Cities"
-   ],
-   "entities": [],
-   "summary": "中国一线城市首次亮相零中介费的AI房产经纪人。",
-   "meaning": "这是房产AI在真实市场落地的重要进展，展示了AI在中介服务场景的实际应用潜力。",
-   "importance": 8
-  },
-  {
-   "id": "pmcad4",
-   "lastSeen": "2026-12-25",
-   "title": "AI chatbots can give safe medical advice — until they get pushback",
-   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQdi0yZnltWU5xcjU5eHZVWTlXQVJfNFk0b1pMZHNwOGZNN3F5OWJMRWdZb3RrWVlOeldHRW9jVmpBR0pvRGZyQVhRZF9IZmlyMlNaeXZWMkpCVmNsVXdQdG85eVc1TmtZUF9jTGVfTDlfS25VU25xQW9RSFVCb0lXd00yLWJlOGFuZjJOSm93?oc=5",
-   "source": "STAT",
-   "domain": "statnews.com",
-   "published": "2026-12-24",
-   "outlets": [
-    "STAT"
-   ],
-   "themes": [
-    "个人健康 AI"
-   ],
-   "headlines": [
-    "AI chatbots can give safe medical advice — until they get pushback"
-   ],
-   "entities": [],
-   "summary": "研究表明AI聊天机器人能够给出安全的医疗建议，直到它们遭到患者的推翻和反对。",
-   "meaning": "直接关系到个人健康AI和医疗AI在实际交互中的安全边界，揭示了用户干预对AI决策的影响。",
-   "importance": 9
-  },
-  {
-   "id": "i5tkjo",
-   "lastSeen": "2026-12-30",
-   "title": "A.I. Models Gave Sound Health Advice, Until They Faced Pushback",
-   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQall1dFI4elI3RDRCLXdJcGIxLWNKZ05Lb25DQ19zejczdzI5MTh5Q3YwWFJEbzAwWWZUTEt5TzlaM0hZUUVVcmJiRnp5YU55MXRrN3VjZEkwSE51MDlGQThZa0d4RURnRHhDYUZJQzhaMDl6LWZzaGx2c1Ytck14MzcwVQ?oc=5",
-   "source": "The New York Times",
-   "domain": "nytimes.com",
-   "published": "2026-12-24",
-   "outlets": [
-    "The New York Times"
-   ],
-   "themes": [
-    "个人健康 AI"
-   ],
-   "headlines": [
-    "A.I. Models Gave Sound Health Advice, Until They Faced Pushback"
-   ],
-   "entities": [],
-   "summary": "A.I. models provided sound health advice until they faced pushback, according to reports. The findings highlight the nuanced performance of AI in health-related tasks.",
-   "meaning": "这说明AI在提供个人健康建议时仍存在不稳定性或面临外界质疑，提示我们在日常使用健康AI时需要保持谨慎。对于希望用AI管理健康的普通人来说，理解其局限性与优势同样重要。",
-   "importance": 7
   }
  ],
  "digests": [
+  {
+   "date": "2027-01-01",
+   "ids": [
+    "ccfhwi",
+    "1lr7rzh",
+    "1ysgla2",
+    "q2m1hl",
+    "sbiyrh",
+    "1ap95dd",
+    "1ah51yh",
+    "mfwmiu",
+    "dh4bpi"
+   ],
+   "scanned": 114,
+   "events": 77
+  },
   {
    "date": "2026-12-31",
    "ids": [
@@ -11963,29 +11985,13 @@
    ],
    "scanned": 141,
    "events": 110
-  },
-  {
-   "date": "2026-12-25",
-   "ids": [
-    "pmcad4",
-    "31bfzx",
-    "nfjj98",
-    "zcdjxw",
-    "8wak4g",
-    "1oxa40p",
-    "1uxf45o",
-    "hvm7qc",
-    "18ovnt3"
-   ],
-   "scanned": 158,
-   "events": 125
   }
  ],
  "weekly": [
+  "ccfhwi",
   "1o783mc",
+  "1lr7rzh",
   "6w3495",
-  "10rk71f",
-  "1yq3qkp",
-  "ymnjxy"
+  "1ysgla2"
  ]
 }

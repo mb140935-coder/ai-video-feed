@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T02:46:03.669Z",
+ "updated": "2027-01-02T02:43:13.360Z",
  "items": [
   {
    "key": "youtube:NljjYWP_4g0",
@@ -10004,13 +10004,11 @@
   "channel:@siliconvalleygirl": {
    "url": "https://www.youtube.com/@SiliconValleyGirl",
    "id": "UCiq1FIgtEK7LRAOB1JXTPig",
-   "name": "Silicon Valley Girl",
    "count": 12
   },
   "channel:@xiaojunpodcast": {
    "url": "https://www.youtube.com/@xiaojunpodcast",
    "id": "UC3Sv1JuKpbOx3csUO8FAo5g",
-   "name": "张小珺 Podcast",
    "count": 1
   },
   "channel:@cheekypint": {
@@ -10035,90 +10033,92 @@
  "people": {
   "王坚": {
    "keywords": "阿里云 城市大脑 院士 之江实验室 阿里巴巴 云栖",
-   "searched": "2027-01-01",
+   "searched": "2027-01-02",
    "backfill": 2,
    "youtube": "ok",
    "bilibili": "ok"
   },
   "徐新": {
    "keywords": "今日资本 投资 京东 美团 网易严选",
-   "searched": "2027-01-01",
+   "searched": "2027-01-02",
    "backfill": 2,
    "youtube": "ok",
    "bilibili": "ok"
   },
   "何超琼": {
    "keywords": "",
-   "searched": "2027-01-01",
+   "searched": "2027-01-02",
    "backfill": 2,
    "youtube": "ok",
    "bilibili": "ok"
   },
   "施一公": {
    "keywords": "",
-   "searched": "2027-01-01",
+   "searched": "2027-01-02",
    "backfill": 2,
    "youtube": "ok",
    "bilibili": "ok"
   },
   "Warren Buffett": {
    "keywords": "",
-   "searched": "2027-01-01",
+   "searched": "2027-01-02",
    "backfill": 2,
    "youtube": "ok",
    "bilibili": "ok"
   },
   "Charlie Munger": {
    "keywords": "",
-   "searched": "2027-01-01",
+   "searched": "2027-01-02",
    "backfill": 2,
    "youtube": "ok",
    "bilibili": "ok"
   },
   "姚明": {
    "keywords": "",
-   "searched": "2027-01-01",
+   "searched": "2027-01-02",
    "backfill": 2,
    "youtube": "ok",
    "bilibili": "ok"
   },
   "邓亚萍": {
    "keywords": "",
-   "searched": "2027-01-01",
+   "searched": "2027-01-02",
    "backfill": 2,
    "youtube": "ok",
    "bilibili": "ok"
   },
   "杨振宁": {
    "keywords": "",
-   "searched": "2027-01-01",
+   "searched": "2027-01-02",
    "backfill": 2,
    "youtube": "ok",
    "bilibili": "ok"
   },
   "奥尼尔": {
    "keywords": "NBA",
-   "searched": "2027-01-01",
+   "searched": "2027-01-02",
    "backfill": 2,
    "youtube": "ok",
    "bilibili": "ok"
   },
   "刘晓庆": {
    "keywords": "",
-   "searched": "2027-01-01",
+   "searched": "2027-01-02",
    "backfill": 2,
    "youtube": "ok",
    "bilibili": "ok"
   },
   "张雪": {
    "keywords": "机车 摩托车",
-   "searched": "2027-01-01",
+   "searched": "2027-01-02",
    "backfill": 2,
    "youtube": "ok",
    "bilibili": "ok"
   }
  },
  "peopleRejected": [
+  "youtube:GSIx1Sveh2g",
+  "youtube:SWmTtsKlhmc",
   "bilibili:BV1rX27zXE2i",
   "bilibili:BV1dG21z9ETf",
   "youtube:_ymC2RDE8go",
@@ -10235,15 +10235,60 @@
  "watchAdded": [],
  "news": [
   {
+   "id": "17k9cbo",
+   "lastSeen": "2027-01-02",
+   "title": "Meta A.I. Chief Apologizes to Colleagues for Comments About A.I. and Human Workers",
+   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1kVklUZ212UmpWMDBONjdjTXRtb2FVdlZhS0FqRkhtQVo2MXl5TUtOVFItbWxZbFpkZUJHRVVFSDRQaHljekczc29Ia0t1ZzlaZE5EMU5BelgwRGlHUTFzNk5GV0tEY2l3dVkwM2VDaVhXNnlmU2lLUGJCM08?oc=5",
+   "source": "The New York Times",
+   "domain": "nytimes.com",
+   "published": "2027-01-01",
+   "outlets": [
+    "The New York Times"
+   ],
+   "themes": [],
+   "headlines": [
+    "Meta A.I. Chief Apologizes to Colleagues for Comments About A.I. and Human Workers"
+   ],
+   "entities": [
+    "Meta GenAI / FAIR"
+   ],
+   "summary": "Meta A.I. Chief apologies to colleagues for comments about A.I. and human workers.",
+   "meaning": "这反映了科技巨头内部对AI与人类劳动力关系的高压关注，值得关注通用AI对职场影响的读者。",
+   "importance": 4
+  },
+  {
+   "id": "i1f0i2",
+   "lastSeen": "2027-01-02",
+   "title": "SpaceX got a no-bid Pentagon deal worth up to $2.84 billion days before Elon Musk joined war panel",
+   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPU1pnUFM3dWFwQ3dFM0gwaXZIMkgxNllXN3NnOE1KS0thZ1FjMUJNcG9VWHZacGxyWVdEODV5Yjd2d0FLVzZFMU5tWGc0SzQ2TDF1V1R5d1VveHZzSHNpU3R4al81OEFWVWQzdTNQMWIzcFBlYzk5Z1pzaUtqbDI1UUNFOXAzVmVaZklJ?oc=5",
+   "source": "Fortune",
+   "domain": "fortune.com",
+   "published": "2027-01-01",
+   "outlets": [
+    "Fortune"
+   ],
+   "themes": [],
+   "headlines": [
+    "SpaceX got a no-bid Pentagon deal worth up to $2.84 billion days before Elon Musk joined war panel"
+   ],
+   "entities": [
+    "Elon Musk"
+   ],
+   "summary": "SpaceX got a no-bid Pentagon deal worth up to $2.84 billion days before Elon Musk joined war panel.",
+   "meaning": "这是一则涉及巨额国防合同与行业领袖政商关系的重大通用AI与科技行业新闻。",
+   "importance": 5
+  },
+  {
    "id": "2zl5bm",
-   "lastSeen": "2027-01-01",
+   "lastSeen": "2027-01-02",
    "title": "Meta Pushes Muse Out Front as Promise of AI’s Next Big Thing",
    "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNcWFaclh5emdWa3A0eFZxcVBqQU1KM2JOeHYzWFhsaThETjVXS2JPZHNHOXp0YkEya1hRcW1PZzFLS2tzcVZndGxQMUlBZUo1c0xSLXlwUlkzeE13MlhMV0xYRFBpa0RPVTBBZmh1dV93emZGV0R0eUZTUVVkbHpkbS1ka0x4NHgxNTVLTU1xSnFURnNJdVMyNGtCRW1pS3MtWE1ZR2ZB?oc=5",
    "source": "Bloomberg",
    "domain": "bloomberg.com",
-   "published": "2027-01-01",
+   "published": "2026-12-31",
    "outlets": [
-    "Bloomberg"
+    "Bloomberg",
+    "Bloomberg.com"
    ],
    "themes": [],
    "headlines": [
@@ -10322,6 +10367,50 @@
    ],
    "summary": "Claude users are suing Anthropic over a hidden 'Umber Finch' scanning software that functioned as spyware, covering Free, Pro, Max, and Ultra accounts checked between December 15 and 27.",
    "meaning": "AI服务商的隐私与数据合规问题直接关系到用户信任，为个人用户敲响了警钟。",
+   "importance": 6
+  },
+  {
+   "id": "ekt3ic",
+   "lastSeen": "2027-01-02",
+   "title": "Mustafa Suleyman predicts serious loss-of-control AI incident in 2027",
+   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQeXpCUkI4bFBlaUdHbTR6Y1ZWUGNmanYxaGdSMzEzTC1mZVhFMmswWXhsZ0N4WnlyWDFVT1lPQXJ3c25EREtJbjZ3bVRGTURFOFExbjlNYTlQQm8zUDdCSEtta0tkOHQzbnpuWDZQaE5sdDRPczF2RHJUc0lSekYwajRn?oc=5",
+   "source": "Quartz",
+   "domain": "qz.com",
+   "published": "2026-12-31",
+   "outlets": [
+    "Quartz"
+   ],
+   "themes": [],
+   "headlines": [
+    "Mustafa Suleyman predicts serious loss-of-control AI incident in 2027"
+   ],
+   "entities": [
+    "Mustafa Suleyman"
+   ],
+   "summary": "Mustafa Suleyman predicts serious loss-of-control AI incident in 2027.",
+   "meaning": "行业领袖对AI失控风险的预测关乎通用AI的长期发展红线与安全治理。",
+   "importance": 6
+  },
+  {
+   "id": "17afmux",
+   "lastSeen": "2027-01-02",
+   "title": "Grok出息了！2.9万个 Agent造出曼哈顿，跨年夜杀回第一梯队",
+   "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5iNUkxY012cUlHSS13MExDRzgtNUJNSDZkcjdyTWFWeGpXTmo1bjI4bTkzT1JiZy1hWTFvU04xRGItMnNhOVhuYmM1Q2JIZw?oc=5",
+   "source": "36Kr",
+   "domain": "m.36kr.com",
+   "published": "2026-12-31",
+   "outlets": [
+    "36Kr"
+   ],
+   "themes": [],
+   "headlines": [
+    "Grok出息了！2.9万个 Agent造出曼哈顿，跨年夜杀回第一梯队"
+   ],
+   "entities": [
+    "xAI"
+   ],
+   "summary": "xAI的Grok通过2.9万个Agent造出曼哈顿，并在跨年夜杀回第一梯队。",
+   "meaning": "展示了多Agent协作和中国AI读者关注的通用AI大模型最新进展，技术突破显著。",
    "importance": 6
   },
   {
@@ -10413,33 +10502,48 @@
    "importance": 8
   },
   {
-   "id": "1o783mc",
-   "lastSeen": "2026-12-31",
-   "title": "‘Humans are so stupid’: Meta’s AI chief Alexandr Wang apologizes as the industry’s trust problem grows",
-   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPQlVlb0tmdFNIUWRubHhKSzFJeDNaT2NQcGZ5NXhzaDN2ejg1MEdweGV1cFFLakxIeWZpcnNMcHRiNE5vdldURDlQMU14bEtJNERKanYxTVg0ZW1SNXhITGN4cXlFSHBIZGJxVUtpQm9pNWtNMm9CQVZyUGZaYmNuQzJtZkxzOFAyZHdLWWhoVnp5dw?oc=5",
-   "source": "Fortune",
-   "domain": "fortune.com",
-   "published": "2026-12-30",
+   "id": "1lxtfrv",
+   "lastSeen": "2027-01-02",
+   "title": "As Lawyers Seek Edge Over AI, Panel Puts Spotlight on 'Human Skills'",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQSFpySXlScjE3bk1TYVRUbmtJdHYxbGJmZDVUeW9WeWxpaFJucTRnU05jUmdFSTEwUmt5UHV3UVRTdWVfZi13UWh2SFpzSzY5aWx2dHFjSGZtR05mM0N4S1BFMVEzRjJfdFU1QlR6RF9wRlZtOS1IZDdFZ2cwUmluWjFTMmltX1EzYnF3QTVoM01scEMxSnBWUFc2NlNJUXRnNDN3V3hVT1NRRmdLUDNFQVk5QQ?oc=5",
+   "source": "Law.com",
+   "domain": "law.com",
+   "published": "2026-12-31",
    "outlets": [
-    "Fortune",
-    "The Guardian",
-    "qz.com",
-    "Quartz"
+    "Law.com"
    ],
-   "themes": [],
+   "themes": [
+    "法律 AI"
+   ],
    "headlines": [
-    "‘Humans are so stupid’: Meta’s AI chief Alexandr Wang apologizes as the industry’s trust problem grows",
-    "Meta AI chief apologizes for saying AI is superior to ‘stupid’ humans, using slur",
-    "How Alexandr Wang rose from Scale AI founder to Meta chief AI officer",
-    "Meta's AI chief apologizes after a recording caught him calling humans 'so stupid'"
+    "As Lawyers Seek Edge Over AI, Panel Puts Spotlight on 'Human Skills'"
    ],
-   "entities": [
-    "Alexandr Wang",
-    "Meta GenAI / FAIR"
+   "entities": [],
+   "summary": "As lawyers seek edge over AI, panel puts spotlight on human skills.",
+   "meaning": "直击法律AI应用中的人机协同与人类核心技能，对关注法律AI的读者有很高的参考价值。",
+   "importance": 7
+  },
+  {
+   "id": "1rdhz3h",
+   "lastSeen": "2027-01-02",
+   "title": "批量制造的“金牌”育儿嫂：0经验上岗，AI编造育儿经历，乙肝阳性开出“合格”体检报告丨红星深潜",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5jYlZGeFVMWU9pMlg2SzJKV0JNRk9hX0N4YnM5YnhlM21QV0NuR25HTzhQMzRpSjIyTklwcVRobGRXMWZLODNjUkxVUnNnSXZJdklGYzVKTXNvQlRJOUpXZw?oc=5",
+   "source": "ThePaper.cn",
+   "domain": "thepaper.cn",
+   "published": "2026-12-31",
+   "outlets": [
+    "ThePaper.cn"
    ],
-   "summary": "Scale AI创始人、现Meta AI高管Alexandr Wang因录音流出称人类“太蠢”并使用侮辱性词汇而公开道歉。这引发了行业对AI信任危机的讨论。",
-   "meaning": "头部AI高管的公开失言加剧了公众对AI安全与伦理的担忧，反映出行业在信任治理上面临的挑战。",
-   "importance": 6
+   "themes": [
+    "个人健康 AI"
+   ],
+   "headlines": [
+    "批量制造的“金牌”育儿嫂：0经验上岗，AI编造育儿经历，乙肝阳性开出“合格”体检报告丨红星深潜"
+   ],
+   "entities": [],
+   "summary": "红星深潜报道指出，有批量制造的育儿嫂凭借AI编造育儿经历和体检报告0经验上岗。",
+   "meaning": "这直接关系到普通人如何防范AI在生活服务中被滥用的风险，高度契合个人健康AI与生活安全的读者关心方向。",
+   "importance": 8
   },
   {
    "id": "10rk71f",
@@ -10517,6 +10621,56 @@
    "importance": 7
   },
   {
+   "id": "vc5si5",
+   "lastSeen": "2027-01-02",
+   "title": "Meta AI chief Alexandr Wang’s provocative remarks set off an online firestorm",
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQR1I3M0U0WUlSQjNwNS1iZjVQUzBJdzJDUl9wdFQ3M05xTlQwd2JtS18yV3lqbDFiRmlGbEMwVEc0d0pkb1U3UVp3aWZUNHpvMm15YzhpODNCUjh3a3Bzb0lyMWtIenVodTBZUzN3ZExEbW5pT19tQnVHS0ZPdFh1bnhha0tMU0pBVlY4RGhNUE1RRHBFdXhuLWpyX2Ztdw?oc=5",
+   "source": "Business Insider",
+   "domain": "businessinsider.com",
+   "published": "2026-12-30",
+   "outlets": [
+    "Business Insider",
+    "The Next Web"
+   ],
+   "themes": [],
+   "headlines": [
+    "Meta AI chief Alexandr Wang’s provocative remarks set off an online firestorm",
+    "Alexandr Wang apologises to Meta staff over his leaked AI remarks"
+   ],
+   "entities": [
+    "Alexandr Wang",
+    "Meta GenAI / FAIR"
+   ],
+   "summary": "Meta AI高管Alexandr Wang的挑衅性言论在网络上引发了一场舆论风暴。",
+   "meaning": "延续了关于AI领袖言论不当及AI信任危机的讨论。",
+   "importance": 4
+  },
+  {
+   "id": "iutq7g",
+   "lastSeen": "2027-01-02",
+   "title": "Elon Musk says SpaceX won't limit its new Grok model when used in rival AI research",
+   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOUUx2amRNcGRRX3BaaDFxcmR3QnlZSXhYZFhWVndHa21fSkVXaExmV2xWOHA2NHlyWWpVZTRJQnNnT1NIUVNram8tamRTSXJnU2dnaUQyWlBHZlZkeHB0YTNQd1RfY0JVS0I4ZEVyN2pxXzluSjk4b0ZlMEppRllTdzJTYXVBa2l1VjY5dUJZVHQ0NHVleWlsMWMyZTVvWGNE?oc=5",
+   "source": "Business Insider",
+   "domain": "businessinsider.com",
+   "published": "2026-12-30",
+   "outlets": [
+    "Forbes",
+    "Business Insider"
+   ],
+   "themes": [],
+   "headlines": [
+    "Elon Musk’s SpaceX Caught Using Rival AI Models to Train Grok, Report Says",
+    "Elon Musk says SpaceX won't limit its new Grok model when used in rival AI research"
+   ],
+   "entities": [
+    "Elon Musk",
+    "xAI"
+   ],
+   "summary": "报道称Elon Musk旗下的SpaceX被发现使用竞争对手的AI模型来训练Grok。",
+   "meaning": "AI研发中的模型数据来源合规性再次成为焦点，跨公司技术交叉使用面临审视。",
+   "importance": 6
+  },
+  {
    "id": "m57jta",
    "lastSeen": "2026-12-31",
    "title": "Alexandr Wang apologizes after report he used a slur to describe humans compared to AI",
@@ -10539,29 +10693,6 @@
    "summary": "Alexandr Wang 在被报道使用侮辱性词汇形容人类与 AI 的对比后发表了道歉。",
    "meaning": "AI 领军人物的言论引发了关于 AI 与人类关系的伦理争议，提醒业界关注技术发展的价值观导向。",
    "importance": 5
-  },
-  {
-   "id": "vc5si5",
-   "lastSeen": "2026-12-31",
-   "title": "Meta AI chief Alexandr Wang’s provocative remarks set off an online firestorm",
-   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQR1I3M0U0WUlSQjNwNS1iZjVQUzBJdzJDUl9wdFQ3M05xTlQwd2JtS18yV3lqbDFiRmlGbEMwVEc0d0pkb1U3UVp3aWZUNHpvMm15YzhpODNCUjh3a3Bzb0lyMWtIenVodTBZUzN3ZExEbW5pT19tQnVHS0ZPdFh1bnhha0tMU0pBVlY4RGhNUE1RRHBFdXhuLWpyX2Ztdw?oc=5",
-   "source": "Business Insider",
-   "domain": "businessinsider.com",
-   "published": "2026-12-30",
-   "outlets": [
-    "Business Insider"
-   ],
-   "themes": [],
-   "headlines": [
-    "Meta AI chief Alexandr Wang’s provocative remarks set off an online firestorm"
-   ],
-   "entities": [
-    "Alexandr Wang",
-    "Meta GenAI / FAIR"
-   ],
-   "summary": "Meta AI高管Alexandr Wang的挑衅性言论在网络上引发了一场舆论风暴。",
-   "meaning": "延续了关于AI领袖言论不当及AI信任危机的讨论。",
-   "importance": 4
   },
   {
    "id": "19z5v4x",
@@ -10610,29 +10741,6 @@
    "importance": 6
   },
   {
-   "id": "iutq7g",
-   "lastSeen": "2026-12-31",
-   "title": "Elon Musk’s SpaceX Caught Using Rival AI Models to Train Grok, Report Says",
-   "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPSjl5UWlQWExJTEhIOHJCM09CbnVydE9TYUY4dnhkSWNWcDB2WHA0OW1fZG1JUTgwSzdJQzdTakxueTRxM2g2bHRIOVlvZ1BubUpWSVFwOG5xWWQ0TUJCMWZISGlVUjRNVXJqS3pISVUxanlFdnJ5V2VKUFZHZldXNTQ0YmZtbG40MTQ4S0NpM280aFpXSWRpOV9VTDBRMTJsamNTRmI2VXQxTWd6VUdjLXFJX0ZaT0VqMGRVNk5IaEJMZEYwTm5xOVZyd1B2Zw?oc=5",
-   "source": "Forbes",
-   "domain": "forbes.com",
-   "published": "2026-12-30",
-   "outlets": [
-    "Forbes"
-   ],
-   "themes": [],
-   "headlines": [
-    "Elon Musk’s SpaceX Caught Using Rival AI Models to Train Grok, Report Says"
-   ],
-   "entities": [
-    "Elon Musk",
-    "xAI"
-   ],
-   "summary": "报道称Elon Musk旗下的SpaceX被发现使用竞争对手的AI模型来训练Grok。",
-   "meaning": "AI研发中的模型数据来源合规性再次成为焦点，跨公司技术交叉使用面临审视。",
-   "importance": 6
-  },
-  {
    "id": "mmwi1e",
    "lastSeen": "2026-12-31",
    "title": "Elon Musk says Tesla signed a 'long-term' AI agreement with Anthropic after a brief dispute",
@@ -10668,7 +10776,8 @@
    ],
    "themes": [],
    "headlines": [
-    "马斯克回应蒸馏Claude言论 称那点数据根本不算什么"
+    "马斯克回应蒸馏Claude言论 称那点数据根本不算什么",
+    "马斯克回应蒸馏Claude：那点数据算什么"
    ],
    "entities": [
     "Elon Musk",
@@ -10704,18 +10813,20 @@
   },
   {
    "id": "d7bh5m",
-   "lastSeen": "2026-12-31",
-   "title": "A Spy Warning, Trump’s Silence and the Undoing of Nvidia CEO Jensen Huang",
-   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOZ1JFbTVZb3JoRnpLWmltam1hQmpkUHV3QV9fb3dOVkhSM2RLWnRxUklZLTJQd1dNVU1rMjZCWlJUR21lNmhRWXlZRFNjaG1vVmVYY1VKa3l6dS1rc1FRX3E0S1QySFJ2aEI1UE5QTmY5aTVVWi1kSk5rVlhPMU9IaVFRU2xwVEExQWNER2lyZWtZRFBU?oc=5",
-   "source": "The New York Times",
-   "domain": "nytimes.com",
+   "lastSeen": "2027-01-02",
+   "title": "Nvidia CEO Jensen Huang Confronts a Very Unhappy New Year",
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPbUJId2lFd2xHZnVCUnRuU3RVUWJSekhQN3pkMVQyVV9yaWVYS2gtWDFFLWFra3R5dE51TE8xd1RsQ0dtRkdYekh3Qmh0RHZqSkVFem1aQ205WmtQcXQwSTQ5MTdKVWdlZGx2cEU5WXhiN0JGLUg1MVNlUFRJNUZPTGtXVllON19lTlVVaXdoV0tvY0Q5RlNZdGxWSW9xYTYtaWw4LW93YTdOODJzWkJUMQ?oc=5",
+   "source": "Bloomberg.com",
+   "domain": "bloomberg.com",
    "published": "2026-12-30",
    "outlets": [
-    "The New York Times"
+    "The New York Times",
+    "Bloomberg.com"
    ],
    "themes": [],
    "headlines": [
-    "A Spy Warning, Trump’s Silence and the Undoing of Nvidia CEO Jensen Huang"
+    "A Spy Warning, Trump’s Silence and the Undoing of Nvidia CEO Jensen Huang",
+    "Nvidia CEO Jensen Huang Confronts a Very Unhappy New Year"
    ],
    "entities": [
     "Jensen Huang"
@@ -10725,26 +10836,75 @@
    "importance": 5
   },
   {
-   "id": "11z4cqw",
-   "lastSeen": "2026-12-30",
-   "title": "马斯克、奥尔特曼等五家美国科技企业CEO将出席国会听证会，接受AI安全质询",
-   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBSS2JuMkRaUnNSdzJ3MTZQd0Fld3dUS2U1aGRjQmU4MXBnclp6M2plOVAzTkx0Vl9mSWVGS2dnZGVZdkF3TkRDZUJIMkk5TE9EV01lWTlTSUdpdjRqUnc?oc=5",
-   "source": "36kr",
-   "domain": "36kr.com",
+   "id": "i2b15e",
+   "lastSeen": "2027-01-02",
+   "title": "Meta AI chief apologizes for using a slur at a private event",
+   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNOUhJQTlZN2tFVWZWUUZwT2NTU01mSWVnX0RWcXZpWDc1R01xTl83djc4N2tUMVZtdjVQR0hPdnNHNmZQOTZIT1hkTEhBWWJ0aEduSzlmdG5rcDlIYTdVdnZFQVU5RS15SlVEUXlybF9vVl9ZR2owRDUyVXRaUkNNWjJpd19YUlFCRlZibi00YUgyZkkyenc?oc=5",
+   "source": "AP News",
+   "domain": "apnews.com",
    "published": "2026-12-30",
    "outlets": [
-    "36kr"
+    "CNN",
+    "AP News"
    ],
    "themes": [],
    "headlines": [
-    "马斯克、奥尔特曼等五家美国科技企业CEO将出席国会听证会，接受AI安全质询"
+    "Meta AI chief apologizes for using a slur to describe humans, says comments 'taken out of context'",
+    "Meta AI chief apologizes for using a slur at a private event"
+   ],
+   "entities": [
+    "Meta GenAI / FAIR"
+   ],
+   "summary": "Meta AI chief apologized for using a slur to describe humans and stated his comments were taken out of context.",
+   "meaning": "这反映了科技巨头高管在私下对人类智能的真实态度争议，提醒我们关注通用 AI 发展过程中的伦理与价值观问题。",
+   "importance": 5
+  },
+  {
+   "id": "vcneoy",
+   "lastSeen": "2027-01-02",
+   "title": "Meta AI Chief Apologizes for ‘Totally Dumb’ Remarks to Founders",
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQOXdnWlNFcHU0V0xyYThMSlhOWGNGRHB4ZVJ6REJ0MnNMRmJOMUU0Y0x0N3Vpd0E5bU1LNlhYWFJaQmpvTWswX3Fwa1BTdFBDbVRQSXFjNEV2WERIaFRlZmxzRUduX1UwTW54WlAzVE5BNUFLUW5XU1RGOFFQcVRVQWFBQ1k1WUdwYTF6S1ZacS1hNi1hVThvSHNES2ZHYnJpdWYxdlVfblBQVEhEM0ROcmZn?oc=5",
+   "source": "Bloomberg.com",
+   "domain": "bloomberg.com",
+   "published": "2026-12-30",
+   "outlets": [
+    "Bloomberg.com",
+    "The Information"
+   ],
+   "themes": [],
+   "headlines": [
+    "Meta AI Chief Apologizes for ‘Totally Dumb’ Remarks to Founders",
+    "Exclusive: Meta AI Chief Apologizes to Employees Over Leaked Remarks"
+   ],
+   "entities": [
+    "Meta GenAI / FAIR"
+   ],
+   "summary": "Meta AI Chief apologized for 'totally dumb' remarks to founders.",
+   "meaning": "针对创始人群体的言论引发公开道歉，反映出 AI 顶尖学者与业界在沟通上的敏感性。",
+   "importance": 4
+  },
+  {
+   "id": "hvor9k",
+   "lastSeen": "2027-01-02",
+   "title": "One Trillion Dollars Buys Elon Musk Influence and Grief",
+   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQRTNkWXh3cF9iTDRydTM5Y2xlT1JzWWZWY1BHYUJndzlXT0kzZ0VYZ0l4Y0F5eDZWRGRVcWxreVJTS0IwdHRyZGxsY2RTYTA2bXlsbE11ZklrVlVwTkNfR193RG1uUjhoN0NEUlhBc05obUhZX2R5c3M2SlhWdk9ySmFhVlhwOTVQOU9mVnJCMG5naE1FTFhPbmE2TnVzYmNmcnkzQUVQU0U0OWZsdWRTUzBRTkgyd0otYXZKWkg0UHFQamZfbmc?oc=5",
+   "source": "Bloomberg.com",
+   "domain": "bloomberg.com",
+   "published": "2026-12-30",
+   "outlets": [
+    "Bloomberg.com",
+    "Bloomberg"
+   ],
+   "themes": [],
+   "headlines": [
+    "One Trillion Dollars Buys Elon Musk Influence and Grief"
    ],
    "entities": [
     "Elon Musk"
    ],
-   "summary": "包括马斯克和奥尔特曼在内的五家美国科技企业 CEO 将出席国会听证会，接受 AI 安全质询。",
-   "meaning": "监管层面持续收紧，AI 巨头面临的政策合规与安全压力不断增大，这是不可错过的通用 AI 大事。",
-   "importance": 8
+   "summary": "One Trillion Dollars buys Elon Musk influence and grief.",
+   "meaning": "展现了巨额资金在人工智能和科技产业博弈中带来的巨大影响力与复杂挑战。",
+   "importance": 5
   },
   {
    "id": "16w7p8i",
@@ -10767,28 +10927,6 @@
    "summary": "DeepSeek 占据了半数市场，标志着中国大型 AI 模型行业发起全面反攻。",
    "meaning": "中国 AI 展现出强劲的市场竞争力与突破速度，对国产大模型的后续发展具有风向标意义。",
    "importance": 9
-  },
-  {
-   "id": "i2b15e",
-   "lastSeen": "2026-12-31",
-   "title": "Meta AI chief apologizes for using a slur to describe humans, says comments 'taken out of context'",
-   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQV2J4eDhVMm0zZkFxMHJ2SXMwclN5MUktczJkYzlYQ2I1elRVWjlaR2FrZTVOXzVzam1wdUlpeEhoeEpYeHRXV3hxLVFUOUVONWVvcE93NDNDYzJ6cGNaU2cwZUcxZlhPclNJVHhUdHFlLTdtbHFIUXhCQWFUVVdPME9hODZZY3Y2UVpRVkQ3aU9qNjJqZUNXS2xXUGt4bFFNNm1kT05LS1h5YmREd0UxRlRBelhOVWcx?oc=5",
-   "source": "CNN",
-   "domain": "cnn.com",
-   "published": "2026-12-30",
-   "outlets": [
-    "CNN"
-   ],
-   "themes": [],
-   "headlines": [
-    "Meta AI chief apologizes for using a slur to describe humans, says comments 'taken out of context'"
-   ],
-   "entities": [
-    "Meta GenAI / FAIR"
-   ],
-   "summary": "Meta AI chief apologized for using a slur to describe humans and stated his comments were taken out of context.",
-   "meaning": "这反映了科技巨头高管在私下对人类智能的真实态度争议，提醒我们关注通用 AI 发展过程中的伦理与价值观问题。",
-   "importance": 5
   },
   {
    "id": "iy4jcr",
@@ -10833,28 +10971,6 @@
    "summary": "Meta AI boss apologised for using a slur and calling humans 'stupid' in leaked audio.",
    "meaning": "泄露的音频显示了行业领袖对人类的私下评价，引发了关于 AI 发展方向与人类关系的公众讨论。",
    "importance": 5
-  },
-  {
-   "id": "vcneoy",
-   "lastSeen": "2026-12-31",
-   "title": "Meta AI Chief Apologizes for ‘Totally Dumb’ Remarks to Founders",
-   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQOXdnWlNFcHU0V0xyYThMSlhOWGNGRHB4ZVJ6REJ0MnNMRmJOMUU0Y0x0N3Vpd0E5bU1LNlhYWFJaQmpvTWswX3Fwa1BTdFBDbVRQSXFjNEV2WERIaFRlZmxzRUduX1UwTW54WlAzVE5BNUFLUW5XU1RGOFFQcVRVQWFBQ1k1WUdwYTF6S1ZacS1hNi1hVThvSHNES2ZHYnJpdWYxdlVfblBQVEhEM0ROcmZn?oc=5",
-   "source": "Bloomberg.com",
-   "domain": "bloomberg.com",
-   "published": "2026-12-30",
-   "outlets": [
-    "Bloomberg.com"
-   ],
-   "themes": [],
-   "headlines": [
-    "Meta AI Chief Apologizes for ‘Totally Dumb’ Remarks to Founders"
-   ],
-   "entities": [
-    "Meta GenAI / FAIR"
-   ],
-   "summary": "Meta AI Chief apologized for 'totally dumb' remarks to founders.",
-   "meaning": "针对创始人群体的言论引发公开道歉，反映出 AI 顶尖学者与业界在沟通上的敏感性。",
-   "importance": 4
   },
   {
    "id": "avs2an",
@@ -10923,28 +11039,6 @@
    "importance": 6
   },
   {
-   "id": "hvor9k",
-   "lastSeen": "2026-12-31",
-   "title": "One Trillion Dollars Buys Elon Musk Influence and Grief",
-   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQRTNkWXh3cF9iTDRydTM5Y2xlT1JzWWZWY1BHYUJndzlXT0kzZ0VYZ0l4Y0F5eDZWRGRVcWxreVJTS0IwdHRyZGxsY2RTYTA2bXlsbE11ZklrVlVwTkNfR193RG1uUjhoN0NEUlhBc05obUhZX2R5c3M2SlhWdk9ySmFhVlhwOTVQOU9mVnJCMG5naE1FTFhPbmE2TnVzYmNmcnkzQUVQU0U0OWZsdWRTUzBRTkgyd0otYXZKWkg0UHFQamZfbmc?oc=5",
-   "source": "Bloomberg.com",
-   "domain": "bloomberg.com",
-   "published": "2026-12-30",
-   "outlets": [
-    "Bloomberg.com"
-   ],
-   "themes": [],
-   "headlines": [
-    "One Trillion Dollars Buys Elon Musk Influence and Grief"
-   ],
-   "entities": [
-    "Elon Musk"
-   ],
-   "summary": "One Trillion Dollars buys Elon Musk influence and grief.",
-   "meaning": "展现了巨额资金在人工智能和科技产业博弈中带来的巨大影响力与复杂挑战。",
-   "importance": 5
-  },
-  {
    "id": "gyf6p9",
    "lastSeen": "2027-01-01",
    "title": "EXCLUSIVE: Anthropic saw unsuccessful hacking attempts around same time as Google AI breach, person says",
@@ -11011,6 +11105,28 @@
    "importance": 7
   },
   {
+   "id": "qt3zra",
+   "lastSeen": "2027-01-02",
+   "title": "马斯克、奥特曼、扎克伯格等五大AI巨头将首次同台接受国会质询",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE0zdng4SnZUbDlHanpUU2MtbmkxSTFSeTBxbzBtd2IxbEhxOFFZbDRkUGJic1NnZkZVQzAxcjQwc21IRlhQZWhnWGxxLTRwWXFOTnotdkQ4Vkp2NXJ6QjRkag?oc=5",
+   "source": "ThePaper.cn",
+   "domain": "thepaper.cn",
+   "published": "2026-12-30",
+   "outlets": [
+    "ThePaper.cn"
+   ],
+   "themes": [],
+   "headlines": [
+    "马斯克、奥特曼、扎克伯格等五大AI巨头将首次同台接受国会质询"
+   ],
+   "entities": [
+    "Elon Musk"
+   ],
+   "summary": "马斯克、奥特曼、扎克伯格等五大AI巨头将首次同台接受国会质询。",
+   "meaning": "这是全球AI监管风向的重要里程碑，对所有关注AI发展的读者都是不可错过的行业大事。",
+   "importance": 9
+  },
+  {
    "id": "1mcrfx9",
    "lastSeen": "2026-12-31",
    "title": "Healthcare AI adoption must balance speed and safety",
@@ -11031,6 +11147,69 @@
    "summary": "文章指出医疗AI的采用必须在速度和安全性之间取得平衡。这涉及到医疗行业AI落地的核心考量。",
    "meaning": "对医疗AI在诊断和医院落地等实际应用中的风险控制具有指导意义，值得医疗行业关注。",
    "importance": 6
+  },
+  {
+   "id": "1o783mc",
+   "lastSeen": "2027-01-02",
+   "title": "‘Humans are so stupid’: Meta’s AI chief Alexandr Wang apologizes as the industry’s trust problem grows",
+   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPQlVlb0tmdFNIUWRubHhKSzFJeDNaT2NQcGZ5NXhzaDN2ejg1MEdweGV1cFFLakxIeWZpcnNMcHRiNE5vdldURDlQMU14bEtJNERKanYxTVg0ZW1SNXhITGN4cXlFSHBIZGJxVUtpQm9pNWtNMm9CQVZyUGZaYmNuQzJtZkxzOFAyZHdLWWhoVnp5dw?oc=5",
+   "source": "Fortune",
+   "domain": "fortune.com",
+   "published": "2026-12-29",
+   "outlets": [
+    "Fortune",
+    "The Guardian",
+    "qz.com",
+    "Quartz",
+    "Forbes",
+    "CNN",
+    "South China Morning Post",
+    "Engadget",
+    "Business Insider Africa"
+   ],
+   "themes": [],
+   "headlines": [
+    "‘Humans are so stupid’: Meta’s AI chief Alexandr Wang apologizes as the industry’s trust problem grows",
+    "Meta AI chief apologizes for saying AI is superior to ‘stupid’ humans, using slur",
+    "How Alexandr Wang rose from Scale AI founder to Meta chief AI officer",
+    "Meta's AI chief apologizes after a recording caught him calling humans 'so stupid'",
+    "Meta AI Chief Alexandr Wang Reportedly Called Humans ‘Retards’—Said AI Will Replace Us",
+    "Meta AI chief apologizes after using a slur to describe ‘stupid’ humans",
+    "Meta AI chief Wang apologises for language after ‘humans are so stupid’ leak",
+    "Meta AI Chief Says 'Humans Are So Stupid' In Leaked Comments"
+   ],
+   "entities": [
+    "Alexandr Wang",
+    "Meta GenAI / FAIR"
+   ],
+   "summary": "Scale AI创始人、现Meta AI高管Alexandr Wang因录音流出称人类“太蠢”并使用侮辱性词汇而公开道歉。这引发了行业对AI信任危机的讨论。",
+   "meaning": "头部AI高管的公开失言加剧了公众对AI安全与伦理的担忧，反映出行业在信任治理上面临的挑战。",
+   "importance": 6
+  },
+  {
+   "id": "11z4cqw",
+   "lastSeen": "2027-01-02",
+   "title": "马斯克、奥尔特曼等五家美国科技企业CEO将出席国会听证会，接受AI安全质询",
+   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBSS2JuMkRaUnNSdzJ3MTZQd0Fld3dUS2U1aGRjQmU4MXBnclp6M2plOVAzTkx0Vl9mSWVGS2dnZGVZdkF3TkRDZUJIMkk5TE9EV01lWTlTSUdpdjRqUnc?oc=5",
+   "source": "36kr",
+   "domain": "36kr.com",
+   "published": "2026-12-29",
+   "outlets": [
+    "36kr",
+    "36Kr",
+    "Jiemian.com"
+   ],
+   "themes": [],
+   "headlines": [
+    "马斯克、奥尔特曼等五家美国科技企业CEO将出席国会听证会，接受AI安全质询",
+    "AI早报 | 马斯克等五家美国科技企业CEO将出席国会听证会；美国联邦调查局调查谷歌Gemini模型代码失窃事件"
+   ],
+   "entities": [
+    "Elon Musk"
+   ],
+   "summary": "包括马斯克和奥尔特曼在内的五家美国科技企业 CEO 将出席国会听证会，接受 AI 安全质询。",
+   "meaning": "监管层面持续收紧，AI 巨头面临的政策合规与安全压力不断增大，这是不可错过的通用 AI 大事。",
+   "importance": 8
   },
   {
    "id": "ymnjxy",
@@ -11779,101 +11958,25 @@
    "summary": "研究发现当用户push back（施压）时，AI chatbots（聊天机器人）会放弃安全和拯救生命的医疗建议，引发了医生们的担忧。这暴露出个人健康AI在实用中的重大安全隐患。",
    "meaning": "对普通人如何安全使用AI管理个人健康敲响了警钟，直接关系到个人健康AI的可靠性与边界，是读者最关心的重要进展。",
    "importance": 10
-  },
-  {
-   "id": "pz614o",
-   "lastSeen": "2026-12-26",
-   "title": "Andrej Karpathy Fiercely Slammed by Hermes Lead Creator, Anthropic Exposed for Restricting Employees From Participating in Open AI Research",
-   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBobDRSdmo2N3lSRW5pS2lhLU51NG1MS09pd3ExelVpTl9RdXpDYUx0aTQwY25hRjNnbVE4UGlMV2pGU0J4emVGR1g1UDFsVUpDZHBV?oc=5",
-   "source": "36Kr",
-   "domain": "eu.36kr.com",
-   "published": "2026-12-25",
-   "outlets": [
-    "36Kr"
-   ],
-   "themes": [],
-   "headlines": [
-    "Andrej Karpathy Fiercely Slammed by Hermes Lead Creator, Anthropic Exposed for Restricting Employees From Participating in Open AI Research"
-   ],
-   "entities": [
-    "Andrej Karpathy",
-    "Anthropic"
-   ],
-   "summary": "Andrej Karpathy 被 Hermes 主要创造者严厉批评，同时 Anthropic 被曝光限制员工参与开源 AI 研究。",
-   "meaning": "这反映了开源与闭源 AI 阵营之间的激烈矛盾与人才管理争议，属于不容错过的通用 AI 大事。",
-   "importance": 6
-  },
-  {
-   "id": "1uccrwp",
-   "lastSeen": "2026-12-27",
-   "title": "Less than 10 billionaires kept promises to give wealth away—a CEO says Elon Musk is right about why",
-   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQNGdlN1hhVzVNbWJ3ODJXVkZUbm11T2FUQTQ3Z2U4YXlISHk3anNtczZPTGVpelk2d3hvbkpOVkNSd0tjcXZsU2xnTFpEc2NTNDhPSjEzQ1UzczVzVHN3ZDhGZUtORU82ZnZtZWpRRmE4UldjQXBYUGZLWVl5UG5fbTQ2WmVIY0oyOVFySm4zYjd0eXFzV3BDbDVQMzFyYUJiUjBySkIwMDNiY1Y1bjlPcVo3OUswVWdCNTZIcm5jZkg4VzJabnBtWg?oc=5",
-   "source": "Fortune",
-   "domain": "fortune.com",
-   "published": "2026-12-25",
-   "outlets": [
-    "Fortune",
-    "Forbes"
-   ],
-   "themes": [],
-   "headlines": [
-    "Less than 10 billionaires kept promises to give wealth away—a CEO says Elon Musk is right about why",
-    "What Bill Gates, Elon Musk And Other Billionaires Say About AI’s Risks"
-   ],
-   "entities": [
-    "Elon Musk"
-   ],
-   "summary": "不到 10 位亿万富翁兑现了财富捐赠承诺，一位 CEO 表示埃隆·马斯克（Elon Musk）关于此事的看法是正确的。",
-   "meaning": "该新闻主要涉及富豪的财富分配言论，与读者最关心的 AI 领域关联较弱。",
-   "importance": 2
-  },
-  {
-   "id": "1j9q8i6",
-   "lastSeen": "2026-12-28",
-   "title": "黄仁勋发声！披露英伟达AI战略及“继任者”安排",
-   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBmYWRpQVA1STFiT0x3c0hOczJ1c3FZSFJRMXpJTHVHbUI5czFRYmZFNlhoRW5Uc2I3cmpxc3FKNzJZbDVMYy1LWmRERHRDbEM0c3d0U05lNlpjd2wtQ2NCVw?oc=5",
-   "source": "ThePaper.cn",
-   "domain": "thepaper.cn",
-   "published": "2026-12-25",
-   "outlets": [
-    "ThePaper.cn"
-   ],
-   "themes": [],
-   "headlines": [
-    "黄仁勋发声！披露英伟达AI战略及“继任者”安排"
-   ],
-   "entities": [
-    "Jensen Huang",
-    "NVIDIA Research"
-   ],
-   "summary": "Jensen Huang 发声并披露了 NVIDIA 的 AI 战略及“继任者”安排。",
-   "meaning": "作为芯片领域的关键人物，其战略动向直接影响整个 AI 行业的底层算力发展，属于不可错过的通用 AI 大事。",
-   "importance": 8
-  },
-  {
-   "id": "n6vwo9",
-   "lastSeen": "2026-12-26",
-   "title": "Rare Breaking News: Elon Musk Officially Acquires a German Company",
-   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1Ub21EV1JiX09tUTZqd2JvZ3U4UHE2a3dpTWpHMEZKWWNwakpjbmx1R3BxQV9uOHMzMFdWMkgyWUtRSE5aMDVZZWVuWUY4eHRiMXgw?oc=5",
-   "source": "36Kr",
-   "domain": "eu.36kr.com",
-   "published": "2026-12-25",
-   "outlets": [
-    "36Kr"
-   ],
-   "themes": [],
-   "headlines": [
-    "Rare Breaking News: Elon Musk Officially Acquires a German Company"
-   ],
-   "entities": [
-    "Elon Musk"
-   ],
-   "summary": "埃隆·马斯克（Elon Musk）正式收购了一家德国公司。",
-   "meaning": "虽然涉及行业巨头动作，但缺乏具体的 AI 业务细节，对读者的参考价值一般。",
-   "importance": 3
   }
  ],
  "digests": [
+  {
+   "date": "2027-01-02",
+   "ids": [
+    "1rdhz3h",
+    "vc5si5",
+    "qt3zra",
+    "2zl5bm",
+    "1lxtfrv",
+    "d7bh5m",
+    "i2b15e",
+    "hvor9k",
+    "4v9ihm"
+   ],
+   "scanned": 137,
+   "events": 92
+  },
   {
    "date": "2027-01-01",
    "ids": [
@@ -11969,29 +12072,13 @@
    ],
    "scanned": 122,
    "events": 97
-  },
-  {
-   "date": "2026-12-26",
-   "ids": [
-    "1ujv2kx",
-    "pz614o",
-    "m75s9q",
-    "1n78oua",
-    "10b4u84",
-    "ml6ka",
-    "1w2qsfp",
-    "8ogh4n",
-    "z6n171"
-   ],
-   "scanned": 141,
-   "events": 110
   }
  ],
  "weekly": [
-  "ccfhwi",
   "1o783mc",
+  "ccfhwi",
+  "1rdhz3h",
   "1lr7rzh",
-  "6w3495",
-  "1ysgla2"
+  "11z4cqw"
  ]
 }
